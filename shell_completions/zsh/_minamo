@@ -6,7 +6,7 @@ _arguments -s -S \
     '--connection-timeout=[How long to wait for a connection, in seconds (1-300, default: 5)]:seconds:' \
     '--download-timeout=[How long to wait for a download, in seconds (1-600, default: 5)]:seconds:' \
     '--list-countries[Show the countries and how many mirrors each has]' \
-    '--cache-timeout=[How long the cached mirror status is valid, in seconds (60-86400, default: 300)]:seconds:' \
+    '--cache-timeout=[How long the cached mirror status is valid, in seconds (0 or 60-86400, default: 300)]:seconds:' \
     '--url=[The HTTPS address of the mirror status (default: https://archlinux.org/api/v1/mirrors/status/)]:url:' \
     '--save=[Save the mirrorlist to a file instead of printing it]:file:_files' \
     '--sort=[Sort by age, rate (tested download speed), score, country, delay, duration (response time) or duration-std (its variation) (default: score)]:method:(age rate country score delay duration duration-std)' \

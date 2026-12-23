@@ -128,8 +128,8 @@ msgstr "Jak dlouho čekat na stažení, v sekundách (1-600, výchozí: 5)"
 msgid "The HTTPS address of the mirror status (default: {url})"
 msgstr "Adresa HTTPS stavu zrcadel (výchozí: {url})"
 
-msgid "How long the cached mirror status is valid, in seconds (60-86400, default: 300)"
-msgstr "Jak dlouho platí stav zrcadel v mezipaměti, v sekundách (60-86400, výchozí: 300)"
+msgid "How long the cached mirror status is valid, in seconds (0 or 60-86400, default: 300)"
+msgstr "Jak dlouho platí stav zrcadel v mezipaměti, v sekundách (0, 60-86400, výchozí: 300)"
 
 msgid "Show what is in the cache and exit"
 msgstr "Zobrazit obsah mezipaměti a skončit"

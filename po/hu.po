@@ -128,8 +128,8 @@ msgstr "Várakozás a letöltésre, másodpercben (1-600, alapértelmezés: 5)"
 msgid "The HTTPS address of the mirror status (default: {url})"
 msgstr "A tükrök állapotának HTTPS-címe (alapértelmezés: {url})"
 
-msgid "How long the cached mirror status is valid, in seconds (60-86400, default: 300)"
-msgstr "Meddig érvényes a tükrök gyorsítótárazott állapota, másodpercben (60-86400, alapértelmezés: 300)"
+msgid "How long the cached mirror status is valid, in seconds (0 or 60-86400, default: 300)"
+msgstr "Meddig érvényes a tükrök gyorsítótárazott állapota, másodpercben (0, 60-86400, alapértelmezés: 300)"
 
 msgid "Show what is in the cache and exit"
 msgstr "A gyorsítótár tartalmának megjelenítése és kilépés"

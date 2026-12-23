@@ -32,20 +32,20 @@ fn help_template() -> String {
     )
 }
 
-/// The examples at the end of the help.
+/// The examples at the end of the help. Each command fits into 80 columns, so that it can be copied.
 fn examples() -> String {
     let styles = Styles::default();
     let header = styles.get_header();
     format!(
         "{header}{}:{header:#}
-  # {}
-  minamo --country Germany --protocol https --age 12 --fastest 10
+  {}:
+    minamo --country Germany --protocol https --age 12 --fastest 10
 
-  # {}
-  minamo --protocol https --sort score --number 20 --save /etc/pacman.d/mirrorlist
+  {}:
+    minamo --protocol https --number 20 --save /etc/pacman.d/mirrorlist
 
-  # {}
-  minamo --list-countries",
+  {}:
+    minamo --list-countries",
         tr("Examples"),
         tr("The ten fastest HTTPS mirrors in Germany that synchronized in the last 12 hours"),
         tr("Save a mirrorlist for pacman"),
@@ -243,7 +243,7 @@ pub fn build_cli() -> Command {
         .arg(
             Arg::new("cache-timeout")
                 .long("cache-timeout")
-                .help(tr("How long the cached mirror status is valid, in seconds (60-86400, default: 300)"))
+                .help(tr("How long the cached mirror status is valid, in seconds (0 or 60-86400, default: 300)"))
                 .value_name("SECONDS")
                 .value_parser(value_parser!(u32))
         )

@@ -128,8 +128,8 @@ msgstr "Cât să se aștepte o descărcare, în secunde (1-600, implicit: 5)"
 msgid "The HTTPS address of the mirror status (default: {url})"
 msgstr "Adresa HTTPS a stării oglinzilor (implicit: {url})"
 
-msgid "How long the cached mirror status is valid, in seconds (60-86400, default: 300)"
-msgstr "Cât timp este valabilă starea oglinzilor din cache, în secunde (60-86400, implicit: 300)"
+msgid "How long the cached mirror status is valid, in seconds (0 or 60-86400, default: 300)"
+msgstr "Cât timp este valabilă starea oglinzilor din cache, în secunde (0, 60-86400, implicit: 300)"
 
 msgid "Show what is in the cache and exit"
 msgstr "Afișează conținutul cache-ului și ieși"

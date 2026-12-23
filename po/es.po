@@ -128,8 +128,8 @@ msgstr "Cuánto esperar una descarga, en segundos (1-600, predeterminado: 5)"
 msgid "The HTTPS address of the mirror status (default: {url})"
 msgstr "La dirección HTTPS del estado de las réplicas (predeterminada: {url})"
 
-msgid "How long the cached mirror status is valid, in seconds (60-86400, default: 300)"
-msgstr "Cuánto tiempo es válido el estado de las réplicas en la caché, en segundos (60-86400, predeterminado: 300)"
+msgid "How long the cached mirror status is valid, in seconds (0 or 60-86400, default: 300)"
+msgstr "Cuánto tiempo es válido el estado de las réplicas en la caché, en segundos (0, 60-86400, predeterminado: 300)"
 
 msgid "Show what is in the cache and exit"
 msgstr "Mostrar el contenido de la caché y salir"

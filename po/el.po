@@ -128,8 +128,8 @@ msgstr "Χρόνος αναμονής για λήψη, σε δευτερόλεπ
 msgid "The HTTPS address of the mirror status (default: {url})"
 msgstr "Η διεύθυνση HTTPS της κατάστασης των καθρεφτών (προεπιλογή: {url})"
 
-msgid "How long the cached mirror status is valid, in seconds (60-86400, default: 300)"
-msgstr "Πόσο ισχύει η κατάσταση των καθρεφτών στην κρυφή μνήμη, σε δευτερόλεπτα (60-86400, προεπιλογή: 300)"
+msgid "How long the cached mirror status is valid, in seconds (0 or 60-86400, default: 300)"
+msgstr "Πόσο ισχύει η κατάσταση των καθρεφτών στην κρυφή μνήμη, σε δευτερόλεπτα (0, 60-86400, προεπιλογή: 300)"
 
 msgid "Show what is in the cache and exit"
 msgstr "Εμφάνιση των περιεχομένων της κρυφής μνήμης και έξοδος"

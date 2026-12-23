@@ -128,8 +128,8 @@ msgstr "Kuinka kauan latausta odotetaan, sekunteina (1-600, oletus: 5)"
 msgid "The HTTPS address of the mirror status (default: {url})"
 msgstr "Peilipalvelinten tilan HTTPS-osoite (oletus: {url})"
 
-msgid "How long the cached mirror status is valid, in seconds (60-86400, default: 300)"
-msgstr "Kuinka kauan välimuistissa oleva peilipalvelinten tila on voimassa, sekunteina (60-86400, oletus: 300)"
+msgid "How long the cached mirror status is valid, in seconds (0 or 60-86400, default: 300)"
+msgstr "Kuinka kauan välimuistissa oleva peilipalvelinten tila on voimassa, sekunteina (0, 60-86400, oletus: 300)"
 
 msgid "Show what is in the cache and exit"
 msgstr "Näytä välimuistin sisältö ja lopeta"

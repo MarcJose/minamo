@@ -6,7 +6,7 @@ complete -c minamo -f
 complete -c minamo -l connection-timeout -r -d 'How long to wait for a connection, in seconds (1-300, default: 5)'
 complete -c minamo -l download-timeout -r -d 'How long to wait for a download, in seconds (1-600, default: 5)'
 complete -c minamo -l list-countries -d 'Show the countries and how many mirrors each has'
-complete -c minamo -l cache-timeout -r -d 'How long the cached mirror status is valid, in seconds (60-86400, default: 300)'
+complete -c minamo -l cache-timeout -r -d 'How long the cached mirror status is valid, in seconds (0 or 60-86400, default: 300)'
 complete -c minamo -l url -r -d 'The HTTPS address of the mirror status (default: https://archlinux.org/api/v1/mirrors/status/)'
 complete -c minamo -l save -r -F -d 'Save the mirrorlist to a file instead of printing it'
 complete -c minamo -l sort -r -a 'age rate country score delay duration duration-std' -d 'Sort by age, rate (tested download speed), score, country, delay, duration (response time) or duration-std (its variation) (default: score)'

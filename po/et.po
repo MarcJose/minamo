@@ -128,8 +128,8 @@ msgstr "Kui kaua oodatakse allalaadimist, sekundites (1-600, vaikimisi: 5)"
 msgid "The HTTPS address of the mirror status (default: {url})"
 msgstr "Peegelserverite oleku HTTPS-aadress (vaikimisi: {url})"
 
-msgid "How long the cached mirror status is valid, in seconds (60-86400, default: 300)"
-msgstr "Kui kaua vahemälus olev peegelserverite olek kehtib, sekundites (60-86400, vaikimisi: 300)"
+msgid "How long the cached mirror status is valid, in seconds (0 or 60-86400, default: 300)"
+msgstr "Kui kaua vahemälus olev peegelserverite olek kehtib, sekundites (0, 60-86400, vaikimisi: 300)"
 
 msgid "Show what is in the cache and exit"
 msgstr "Näita vahemälu sisu ja välju"
