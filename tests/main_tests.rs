@@ -475,6 +475,43 @@ fn test_main_help_command() {
 }
 
 #[test]
+fn the_examples_can_be_copied_from_a_narrow_terminal() {
+    let po = Path::new(env!("CARGO_MANIFEST_DIR")).join("po");
+    let mut languages: Vec<_> = fs::read_dir(po)
+        .unwrap()
+        .map(|entry| entry.unwrap().path())
+        .filter(|path| path.extension().is_some_and(|extension| extension == "po"))
+        .map(|path| path.file_stem().unwrap().to_str().unwrap().to_owned())
+        .collect();
+    assert!(languages.len() > 20, "{languages:?}");
+    languages.push("en".to_owned());
+    for language in languages {
+        let output = Command::new(env!("CARGO_BIN_EXE_minamo"))
+            .arg("--help")
+            .env("LC_ALL", format!("{language}.UTF-8"))
+            .env_remove("LANGUAGE")
+            .env("COLUMNS", "80")
+            .output()
+            .unwrap();
+        let help = text(&output.stdout);
+        assert_eq!(help.contains("\nExamples:"), language == "en", "{help}");
+        let examples: Vec<_> = help
+            .lines()
+            .filter_map(|line| line.strip_prefix("    minamo "))
+            .collect();
+        assert_eq!(
+            examples,
+            [
+                "--country Germany --protocol https --age 12 --fastest 10",
+                "--protocol https --number 20 --save /etc/pacman.d/mirrorlist",
+                "--list-countries",
+            ],
+            "{help}"
+        );
+    }
+}
+
+#[test]
 fn test_main_version_command() {
     let output = run_minamo_command(&["--version"]).unwrap();
 

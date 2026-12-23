@@ -128,8 +128,8 @@ msgstr "Колко да се чака за изтегляне, в секунди
 msgid "The HTTPS address of the mirror status (default: {url})"
 msgstr "HTTPS адресът на състоянието на огледалата (по подразбиране: {url})"
 
-msgid "How long the cached mirror status is valid, in seconds (60-86400, default: 300)"
-msgstr "Колко време е валидно състоянието на огледалата в кеша, в секунди (60-86400, по подразбиране: 300)"
+msgid "How long the cached mirror status is valid, in seconds (0 or 60-86400, default: 300)"
+msgstr "Колко време е валидно състоянието на огледалата в кеша, в секунди (0, 60-86400, по подразбиране: 300)"
 
 msgid "Show what is in the cache and exit"
 msgstr "Показва съдържанието на кеша и приключва"

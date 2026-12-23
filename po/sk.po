@@ -128,8 +128,8 @@ msgstr "Ako dlho čakať na stiahnutie, v sekundách (1-600, predvolené: 5)"
 msgid "The HTTPS address of the mirror status (default: {url})"
 msgstr "Adresa HTTPS stavu zrkadiel (predvolená: {url})"
 
-msgid "How long the cached mirror status is valid, in seconds (60-86400, default: 300)"
-msgstr "Ako dlho platí stav zrkadiel vo vyrovnávacej pamäti, v sekundách (60-86400, predvolené: 300)"
+msgid "How long the cached mirror status is valid, in seconds (0 or 60-86400, default: 300)"
+msgstr "Ako dlho platí stav zrkadiel vo vyrovnávacej pamäti, v sekundách (0, 60-86400, predvolené: 300)"
 
 msgid "Show what is in the cache and exit"
 msgstr "Zobraziť obsah vyrovnávacej pamäte a skončiť"

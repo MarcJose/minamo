@@ -128,8 +128,8 @@ msgstr "Durée d’attente d’un téléchargement, en secondes (1-600, par déf
 msgid "The HTTPS address of the mirror status (default: {url})"
 msgstr "L’adresse HTTPS de l’état des miroirs (par défaut : {url})"
 
-msgid "How long the cached mirror status is valid, in seconds (60-86400, default: 300)"
-msgstr "Durée de validité de l’état des miroirs en cache, en secondes (60-86400, par défaut : 300)"
+msgid "How long the cached mirror status is valid, in seconds (0 or 60-86400, default: 300)"
+msgstr "Durée de validité de l’état des miroirs en cache, en secondes (0, 60-86400, par défaut : 300)"
 
 msgid "Show what is in the cache and exit"
 msgstr "Afficher le contenu du cache et quitter"

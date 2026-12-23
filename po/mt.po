@@ -128,8 +128,8 @@ msgstr "Kemm tistenna għal tniżżil, f’sekondi (1-600, awtomatiku: 5)"
 msgid "The HTTPS address of the mirror status (default: {url})"
 msgstr "L-indirizz HTTPS tal-istat tal-mirja (awtomatiku: {url})"
 
-msgid "How long the cached mirror status is valid, in seconds (60-86400, default: 300)"
-msgstr "Kemm idum validu l-istat tal-mirja fil-cache, f’sekondi (60-86400, awtomatiku: 300)"
+msgid "How long the cached mirror status is valid, in seconds (0 or 60-86400, default: 300)"
+msgstr "Kemm idum validu l-istat tal-mirja fil-cache, f’sekondi (0, 60-86400, awtomatiku: 300)"
 
 msgid "Show what is in the cache and exit"
 msgstr "Uri x’hemm fil-cache u oħroġ"

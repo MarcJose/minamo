@@ -128,8 +128,8 @@ msgstr "Hvor længe der ventes på en download, i sekunder (1-600, standard: 5)"
 msgid "The HTTPS address of the mirror status (default: {url})"
 msgstr "HTTPS-adressen på spejlstatus (standard: {url})"
 
-msgid "How long the cached mirror status is valid, in seconds (60-86400, default: 300)"
-msgstr "Hvor længe spejlstatus i cachen er gyldig, i sekunder (60-86400, standard: 300)"
+msgid "How long the cached mirror status is valid, in seconds (0 or 60-86400, default: 300)"
+msgstr "Hvor længe spejlstatus i cachen er gyldig, i sekunder (0, 60-86400, standard: 300)"
 
 msgid "Show what is in the cache and exit"
 msgstr "Vis indholdet af cachen, og afslut"

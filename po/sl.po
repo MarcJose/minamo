@@ -128,8 +128,8 @@ msgstr "Kako dolgo čakati na prenos, v sekundah (1-600, privzeto: 5)"
 msgid "The HTTPS address of the mirror status (default: {url})"
 msgstr "Naslov HTTPS stanja zrcal (privzeto: {url})"
 
-msgid "How long the cached mirror status is valid, in seconds (60-86400, default: 300)"
-msgstr "Kako dolgo velja stanje zrcal v predpomnilniku, v sekundah (60-86400, privzeto: 300)"
+msgid "How long the cached mirror status is valid, in seconds (0 or 60-86400, default: 300)"
+msgstr "Kako dolgo velja stanje zrcal v predpomnilniku, v sekundah (0, 60-86400, privzeto: 300)"
 
 msgid "Show what is in the cache and exit"
 msgstr "Prikaži vsebino predpomnilnika in končaj"

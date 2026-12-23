@@ -128,8 +128,8 @@ msgstr "Cik ilgi gaidīt lejupielādi, sekundēs (1-600, noklusējums: 5)"
 msgid "The HTTPS address of the mirror status (default: {url})"
 msgstr "Spoguļserveru stāvokļa HTTPS adrese (noklusējums: {url})"
 
-msgid "How long the cached mirror status is valid, in seconds (60-86400, default: 300)"
-msgstr "Cik ilgi ir derīgs kešatmiņā esošais spoguļserveru stāvoklis, sekundēs (60-86400, noklusējums: 300)"
+msgid "How long the cached mirror status is valid, in seconds (0 or 60-86400, default: 300)"
+msgstr "Cik ilgi ir derīgs kešatmiņā esošais spoguļserveru stāvoklis, sekundēs (0, 60-86400, noklusējums: 300)"
 
 msgid "Show what is in the cache and exit"
 msgstr "Rādīt kešatmiņas saturu un iziet"

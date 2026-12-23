@@ -128,8 +128,8 @@ msgstr "Jak długo czekać na pobranie, w sekundach (1-600, domyślnie: 5)"
 msgid "The HTTPS address of the mirror status (default: {url})"
 msgstr "Adres HTTPS stanu serwerów lustrzanych (domyślnie: {url})"
 
-msgid "How long the cached mirror status is valid, in seconds (60-86400, default: 300)"
-msgstr "Jak długo jest ważny stan serwerów w pamięci podręcznej, w sekundach (60-86400, domyślnie: 300)"
+msgid "How long the cached mirror status is valid, in seconds (0 or 60-86400, default: 300)"
+msgstr "Jak długo jest ważny stan serwerów w pamięci podręcznej, w sekundach (0, 60-86400, domyślnie: 300)"
 
 msgid "Show what is in the cache and exit"
 msgstr "Pokaż zawartość pamięci podręcznej i zakończ"
