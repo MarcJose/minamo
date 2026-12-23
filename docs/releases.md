@@ -35,8 +35,10 @@ gh attestation verify minamo-0.1.0.tar.xz --repo MarcJose/minamo --bundle minamo
 
 ## The packages for Arch Linux
 
-Two packages are meant for the AUR, which exclude each other. `minamo-bin` installs the package of a
-release, as the release workflow built it. `minamo-git` builds the newest state of `main` from source.
+The AUR has two packages, which exclude each other.
+[minamo-bin](https://aur.archlinux.org/packages/minamo-bin) installs the package of a release, as the
+release workflow built it. [minamo-git](https://aur.archlinux.org/packages/minamo-git) builds the newest
+state of `main` from source.
 
 ## Rebuilding the package
 
