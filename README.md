@@ -25,8 +25,8 @@ Server = https://ftp.halifax.rwth-aachen.de/archlinux/$repo/os/$arch
 - **Filters.** By country, protocol, age of the last sync, delay, completion, IPv4, IPv6, ISO
   images, and regular expressions on the URL.
 - **Sorts.** By last sync, delay, response time, score or country.
-- **Tests.** `--fastest` downloads a small file from each mirror and keeps those that are quickest
-  from where you are.
+- **Tests.** `--fastest` downloads a small file from each mirror and part of a large one from the
+  best, and keeps those that are quickest from where you are.
 - **Writes a mirrorlist.** To the terminal or to a file. It can also show the details of each
   mirror, or the number of mirrors in each country.
 - **Remembers.** The mirror status stays in a cache for five minutes, or as long as you set, so
@@ -69,9 +69,25 @@ test the mirrors from your computer.
 
 ## Install
 
-There is no release yet, so build minamo from source.
+Both ways build minamo from source, with Rust 1.100 or newer.
 
-This needs Rust 1.100 or newer and a C compiler:
+### As a package
+
+This way, pacman knows the files and can remove them again. It builds the newest state of `main`:
+
+```sh
+git clone https://github.com/MarcJose/minamo.git
+cd minamo/packaging/aur/minamo-git
+makepkg --syncdeps --install
+```
+
+The package has the program, the man page, the [shell completions](shell_completions/README.md) for
+Bash, Zsh and fish, the service and timer of systemd, which stay off until you turn them on, and
+their configuration in `/etc/minamo/config`.
+
+### Without a package
+
+This needs a C compiler as well:
 
 ```sh
 git clone https://github.com/MarcJose/minamo.git
@@ -80,9 +96,10 @@ cargo build --release --locked
 sudo tools/install.sh
 ```
 
-The last command installs the program below `/usr/local`, with the man page, the
-[shell completions](shell_completions/README.md) for Bash, Zsh and fish, and the service and timer
-of systemd, which stay off until you turn them on.
+The last command installs the same below `/usr/local`, except for the configuration of the service.
+
+[docs/releases.md](docs/releases.md) says what a [release](https://github.com/MarcJose/minamo/releases)
+contains and how to check its files.
 
 ### The first mirrorlist
 

@@ -1,6 +1,7 @@
 # Releases
 
-There is no release yet. This page describes what one contains, with version 0.1.0 as the example.
+This page describes what a [release](https://github.com/MarcJose/minamo/releases) of minamo contains,
+with version 0.1.0 as the example.
 Versions follow [Semantic Versioning](https://semver.org). How a release is made is in
 [RELEASING.md](../RELEASING.md).
 

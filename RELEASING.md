@@ -39,9 +39,6 @@ git push origin release/1.2.0
 gh pr create --base main --title 'chore(release): 1.2.0'
 ```
 
-With the first release, the README and `docs/releases.md` also have to stop saying that there is
-none, and the README gets the way to install it.
-
 ## Tagging the release
 
 Once the checks pass and the pull request is merged:
