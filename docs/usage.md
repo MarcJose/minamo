@@ -157,11 +157,12 @@ minamo --config /etc/xdg/reflector/reflector.conf
 ```
 
 It usually has `--save`, so the call replaces that file. To move the service over, copy the
-configuration and change the timers. Two of them would overwrite the list of each other:
+configuration and turn off both units of reflector. Its timer runs weekly, its service at each
+start of the computer if it is enabled, and both would overwrite the list of minamo:
 
 ```sh
 sudo install -Dm644 /etc/xdg/reflector/reflector.conf /etc/minamo/config
-sudo systemctl disable --now reflector.timer
+sudo systemctl disable --now reflector.timer reflector.service
 sudo systemctl enable --now minamo.timer
 ```
 
