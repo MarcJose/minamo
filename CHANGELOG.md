@@ -2,7 +2,7 @@
 
 All notable changes to minamo. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.1.0] - unreleased
+## [0.1.0] - 2026-12-23
 
 The first release. minamo reads the mirror status of Arch Linux, filters and sorts the mirrors,
 and writes a mirrorlist for pacman.
