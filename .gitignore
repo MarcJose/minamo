@@ -1,0 +1,26 @@
+# Build output. Cargo.lock stays in the repository, as minamo is a program, not a library.
+/target/
+
+# Backups, logs and what desktops and editors leave behind
+*~
+*.orig
+*.rej
+*.log
+.directory
+.DS_Store
+.idea/
+.vscode/
+
+# Releases built locally
+/releases/
+
+# The grammars of Vale 3.27 and later, which vale sync downloads
+/.vale/styles/config/grammars/
+
+# Python
+__pycache__/
+
+# AI tools and local working notes
+/.claude/
+/CLAUDE.md
+/TODO.md

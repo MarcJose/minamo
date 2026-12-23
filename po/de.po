@@ -1,0 +1,300 @@
+# SPDX-FileCopyrightText: 2026 Marc Jose <marc@hahn-jose.de>
+# SPDX-License-Identifier: MIT
+msgid ""
+msgstr ""
+"Project-Id-Version: minamo\n"
+"PO-Revision-Date: 2026-12-22 00:00+0100\n"
+"Last-Translator: Marc Jose <marc@hahn-jose.de>\n"
+"Language-Team: German\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Neither XDG_CACHE_HOME nor HOME is set, so there is no place for the cache"
+msgstr "Weder XDG_CACHE_HOME noch HOME ist gesetzt, daher gibt es keinen Ort für den Cache"
+
+msgid "Cannot create the directory {path}: {error}"
+msgstr "Das Verzeichnis {path} lässt sich nicht anlegen: {error}"
+
+msgid "Cannot read {path}: {error}"
+msgstr "{path} lässt sich nicht lesen: {error}"
+
+msgid "The cache {path} is damaged; minamo --clear-cache deletes it: {error}"
+msgstr "Der Cache {path} ist beschädigt, minamo --clear-cache löscht ihn: {error}"
+
+msgid "Cannot write {path}: {error}"
+msgstr "{path} lässt sich nicht schreiben: {error}"
+
+msgid "Cannot delete {path}: {error}"
+msgstr "{path} lässt sich nicht löschen: {error}"
+
+msgid "Usage"
+msgstr "Aufruf"
+
+msgid "Examples"
+msgstr "Beispiele"
+
+msgid "The ten fastest HTTPS mirrors in Germany that synchronized in the last 12 hours"
+msgstr "Die zehn schnellsten HTTPS-Mirrors in Deutschland, die in den letzten 12 Stunden synchronisiert wurden"
+
+msgid "Save a mirrorlist for pacman"
+msgstr "Eine Mirrorlist für pacman speichern"
+
+msgid "Show the countries and how many mirrors each has"
+msgstr "Die Länder und die Anzahl ihrer Mirrors anzeigen"
+
+msgid "Retrieve and filter a list of the latest Arch Linux mirrors"
+msgstr "Ruft eine Liste der aktuellen Mirrors von Arch Linux ab und filtert sie"
+
+msgid "Filter"
+msgstr "Filter"
+
+msgid "Only mirrors in this country, by name or code; can be repeated"
+msgstr "Nur Mirrors in diesem Land, als Name oder Code; mehrfach möglich"
+
+msgid "Only these protocols: http, https, ftp or rsync; can be repeated (default: all but rsync, which pacman cannot use)"
+msgstr "Nur diese Protokolle: http, https, ftp oder rsync; mehrfach möglich (Standard: alle außer rsync, das pacman nicht nutzen kann)"
+
+msgid "Only mirrors whose last sync is at most this many hours ago (0-8760, default: 24)"
+msgstr "Nur Mirrors, deren letzte Synchronisierung höchstens so viele Stunden her ist (0-8760, Standard: 24)"
+
+msgid "Only mirrors that are at most this many hours behind (0-720)"
+msgstr "Nur Mirrors, die höchstens so viele Stunden im Rückstand sind (0-720)"
+
+msgid "How complete a mirror must be at least, in percent (0-100, default: 100)"
+msgstr "Wie vollständig ein Mirror mindestens sein muss, in Prozent (0-100, Standard: 100)"
+
+msgid "Only mirrors whose address matches this regular expression"
+msgstr "Nur Mirrors, deren Adresse zu diesem regulären Ausdruck passt"
+
+msgid "No mirrors whose address matches this regular expression"
+msgstr "Keine Mirrors, deren Adresse zu diesem regulären Ausdruck passt"
+
+msgid "Only mirrors with {version}"
+msgstr "Nur Mirrors mit {version}"
+
+msgid "Only mirrors with ISO images"
+msgstr "Nur Mirrors mit ISO-Abbildern"
+
+msgid "Order and number"
+msgstr "Reihenfolge und Anzahl"
+
+msgid "Sort by age, rate (tested download speed), score, country, delay, duration (response time) or duration-std (its variation) (default: score)"
+msgstr "Sortieren nach age (letzte Synchronisierung), rate (gemessene Geschwindigkeit), score (Bewertung), country (Land), delay (Verzögerung), duration (Antwortzeit) oder duration-std (deren Schwankung) (Standard: score)"
+
+msgid "Return at most this many mirrors (1-1000)"
+msgstr "Höchstens so viele Mirrors ausgeben (1-1000)"
+
+msgid "Test the mirrors and keep only this many of the fastest (1-1000)"
+msgstr "Die Mirrors testen und nur so viele der schnellsten behalten (1-1000)"
+
+msgid "Keep only this many mirrors with the most recent sync (1-1000)"
+msgstr "Nur so viele Mirrors mit der neuesten Synchronisierung behalten (1-1000)"
+
+msgid "Keep only this many mirrors with the best score (1-1000)"
+msgstr "Nur so viele Mirrors mit der besten Bewertung behalten (1-1000)"
+
+msgid "How many mirrors to test at the same time (1-100, default: 5)"
+msgstr "Wie viele Mirrors gleichzeitig getestet werden (1-100, Standard: 5)"
+
+msgid "Output"
+msgstr "Ausgabe"
+
+msgid "Save the mirrorlist to a file instead of printing it"
+msgstr "Die Mirrorlist in einer Datei speichern, statt sie auszugeben"
+
+msgid "Show the details of each mirror instead of a mirrorlist"
+msgstr "Die Details jedes Mirrors statt einer Mirrorlist anzeigen"
+
+msgid "Print only the mirrorlist and errors"
+msgstr "Nur die Mirrorlist und Fehler ausgeben"
+
+msgid "Report each step on standard error"
+msgstr "Jeden Schritt auf der Standardfehlerausgabe melden"
+
+msgid "Network and cache"
+msgstr "Netzwerk und Cache"
+
+msgid "How long to wait for a connection, in seconds (1-300, default: 5)"
+msgstr "Wie lange auf eine Verbindung gewartet wird, in Sekunden (1-300, Standard: 5)"
+
+msgid "How long to wait for a download, in seconds (1-600, default: 5)"
+msgstr "Wie lange auf einen Download gewartet wird, in Sekunden (1-600, Standard: 5)"
+
+msgid "The HTTPS address of the mirror status (default: {url})"
+msgstr "Die HTTPS-Adresse des Mirror-Status (Standard: {url})"
+
+msgid "How long the cached mirror status is valid, in seconds (60-86400, default: 300)"
+msgstr "Wie lange der Mirror-Status im Cache gültig ist, in Sekunden (60-86400, Standard: 300)"
+
+msgid "Show what is in the cache and exit"
+msgstr "Den Inhalt des Caches anzeigen und beenden"
+
+msgid "Delete the cache and exit"
+msgstr "Den Cache löschen und beenden"
+
+msgid "Options"
+msgstr "Optionen"
+
+msgid "Read the options from this file instead of the usual ones"
+msgstr "Die Optionen aus dieser Datei statt aus der üblichen lesen"
+
+msgid "Read no configuration file"
+msgstr "Keine Konfigurationsdatei lesen"
+
+msgid "Print this help"
+msgstr "Diese Hilfe ausgeben"
+
+msgid "Print the version"
+msgstr "Die Version ausgeben"
+
+msgid "--help, --version, --config, --no-config, --cache-info and --clear-cache work only on the command line"
+msgstr "--help, --version, --config, --no-config, --cache-info und --clear-cache gehen nur auf der Kommandozeile"
+
+msgid "A quote does not end"
+msgstr "Ein Anführungszeichen wird nicht geschlossen"
+
+msgid "Line {line}: {error}"
+msgstr "Zeile {line}: {error}"
+
+msgid "The configuration file {path} cannot be used: {error}"
+msgstr "Die Konfigurationsdatei {path} ist nicht verwendbar: {error}"
+
+msgid "Network error: {error}"
+msgstr "Netzwerkfehler: {error}"
+
+msgid "File error: {error}"
+msgstr "Dateifehler: {error}"
+
+msgid "Invalid regular expression '{pattern}': {error}"
+msgstr "Ungültiger regulärer Ausdruck „{pattern}“: {error}"
+
+msgid "The clock of the computer is wrong: {error}"
+msgstr "Die Uhr des Computers geht falsch: {error}"
+
+msgid "Invalid JSON: {error}"
+msgstr "Ungültiges JSON: {error}"
+
+msgid "It is a symbolic link in a directory where everybody can write"
+msgstr "Es ist ein symbolischer Link in einem Verzeichnis, in das alle schreiben können"
+
+msgid "The address of the mirror status must start with https://"
+msgstr "Die Adresse des Mirror-Status muss mit https:// beginnen"
+
+msgid "{option} must be between {min} and {max}"
+msgstr "{option} muss zwischen {min} und {max} liegen"
+
+msgid "'{value}' is not possible for {option}, only: {values}"
+msgstr "„{value}“ ist für {option} nicht möglich, nur: {values}"
+
+msgid "--save needs the name of a file"
+msgstr "--save braucht den Namen einer Datei"
+
+msgid "The directory {path} does not exist"
+msgstr "Das Verzeichnis {path} gibt es nicht"
+
+msgid "The file {path} is read-only"
+msgstr "Die Datei {path} ist schreibgeschützt"
+
+msgid "There is no mirror in '{country}', --list-countries shows all countries"
+msgstr "In „{country}“ gibt es keinen Mirror, --list-countries zeigt alle Länder"
+
+msgid "{error}. The mirror status from {hours} h ago is used instead."
+msgstr "{error}. Stattdessen gilt der Mirror-Status von vor {hours} h."
+
+msgid "Warning"
+msgstr "Warnung"
+
+msgid "The answer of the server has no mirrors"
+msgstr "Die Antwort des Servers enthält keine Mirrors"
+
+msgid "The answer of the server is too large"
+msgstr "Die Antwort des Servers ist zu groß"
+
+msgid "Testing mirrors..."
+msgstr "Mirrors werden getestet …"
+
+msgid "None of the {count} mirrors could be tested"
+msgstr "Keiner der {count} Mirrors ließ sich testen"
+
+msgid "The previous list is in {path}"
+msgstr "Die bisherige Liste liegt in {path}"
+
+msgid "Unknown"
+msgstr "Unbekannt"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "No"
+msgstr "Nein"
+
+msgid "Protocol"
+msgstr "Protokoll"
+
+msgid "Country"
+msgstr "Land"
+
+msgid "{hours} h ago"
+msgstr "vor {hours} h"
+
+msgid "Last sync"
+msgstr "Letzte Synchronisierung"
+
+msgid "Completion"
+msgstr "Vollständigkeit"
+
+msgid "Delay"
+msgstr "Verzögerung"
+
+msgid "Score"
+msgstr "Bewertung"
+
+msgid "Active"
+msgstr "Aktiv"
+
+msgid "ISO images"
+msgstr "ISO-Abbilder"
+
+msgid "Average response time"
+msgstr "Mittlere Antwortzeit"
+
+msgid "Variation of the response time"
+msgstr "Schwankung der Antwortzeit"
+
+msgid "Details"
+msgstr "Details"
+
+msgid "Mirrors"
+msgstr "Mirrors"
+
+msgid "Cache deleted"
+msgstr "Cache gelöscht"
+
+msgid "Size"
+msgstr "Größe"
+
+msgid "Age"
+msgstr "Alter"
+
+msgid "Version"
+msgstr "Version"
+
+msgid "No cache found"
+msgstr "Kein Cache vorhanden"
+
+msgid "The server did not answer in time, --connection-timeout and --download-timeout give it more"
+msgstr "Der Server hat nicht rechtzeitig geantwortet, --connection-timeout und --download-timeout geben ihm mehr Zeit"
+
+msgid "Error"
+msgstr "Fehler"
+
+msgid "No mirror matches the options, {path} is unchanged"
+msgstr "Kein Mirror passt zu den Optionen, {path} bleibt unverändert"
+
+msgid "Saved {count} of {matching} matching mirrors to {path}"
+msgstr "{count} von {matching} passenden Mirrors in {path} gespeichert"
+
+msgid "No mirror matches the options"
+msgstr "Kein Mirror passt zu den Optionen"

@@ -1,0 +1,39 @@
+name: Bug
+description: Something does not work as it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+      description: What you see, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: The command
+      description: The whole command line, and your configuration file if you have one.
+      placeholder: minamo --country DE --protocol https --number 5
+      render: sh
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: What `minamo --version` says.
+      placeholder: minamo 0.1.0
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output
+      description: What the same command prints with `--verbose`.
+      render: text
+  - type: textarea
+    id: details
+    attributes:
+      label: More details
+      description: The distribution, how you installed minamo, and whether it runs from the systemd timer.

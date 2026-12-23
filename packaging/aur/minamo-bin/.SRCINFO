@@ -1,0 +1,18 @@
+pkgbase = minamo-bin
+	pkgdesc = Retrieve, filter and sort Arch Linux mirrors for pacman
+	pkgver = 0.1.0
+	pkgrel = 1
+	url = https://github.com/MarcJose/minamo
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	provides = minamo=0.1.0
+	conflicts = minamo
+	options = !debug
+	backup = etc/minamo/config
+	source_x86_64 = https://github.com/MarcJose/minamo/releases/download/v0.1.0/minamo-0.1.0-x86_64-linux.tar.xz
+	sha256sums_x86_64 = 0000000000000000000000000000000000000000000000000000000000000000
+	sha512sums_x86_64 = 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+
+pkgname = minamo-bin

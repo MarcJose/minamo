@@ -1,0 +1,303 @@
+# SPDX-FileCopyrightText: 2026 Marc Jose <marc@hahn-jose.de>
+# SPDX-License-Identifier: MIT
+#
+# Translated by machine. No speaker of the language has reviewed the texts yet: corrections
+# are welcome, see "Translations" in CONTRIBUTING.md.
+msgid ""
+msgstr ""
+"Project-Id-Version: minamo\n"
+"PO-Revision-Date: 2026-12-22 00:00+0100\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Hungarian\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Neither XDG_CACHE_HOME nor HOME is set, so there is no place for the cache"
+msgstr "Sem az XDG_CACHE_HOME, sem a HOME nincs beállítva, ezért nincs hely a gyorsítótárnak"
+
+msgid "Cannot create the directory {path}: {error}"
+msgstr "A(z) {path} könyvtár nem hozható létre: {error}"
+
+msgid "Cannot read {path}: {error}"
+msgstr "A(z) {path} nem olvasható: {error}"
+
+msgid "The cache {path} is damaged; minamo --clear-cache deletes it: {error}"
+msgstr "A(z) {path} gyorsítótár sérült; a minamo --clear-cache törli: {error}"
+
+msgid "Cannot write {path}: {error}"
+msgstr "A(z) {path} nem írható: {error}"
+
+msgid "Cannot delete {path}: {error}"
+msgstr "A(z) {path} nem törölhető: {error}"
+
+msgid "Usage"
+msgstr "Használat"
+
+msgid "Examples"
+msgstr "Példák"
+
+msgid "The ten fastest HTTPS mirrors in Germany that synchronized in the last 12 hours"
+msgstr "Németország tíz leggyorsabb HTTPS-tükre, amely az elmúlt 12 órában szinkronizált"
+
+msgid "Save a mirrorlist for pacman"
+msgstr "Tükörlista mentése a pacman számára"
+
+msgid "Show the countries and how many mirrors each has"
+msgstr "Az országok és tükreik számának megjelenítése"
+
+msgid "Retrieve and filter a list of the latest Arch Linux mirrors"
+msgstr "Lekéri és szűri az Arch Linux naprakész tükreinek listáját"
+
+msgid "Filter"
+msgstr "Szűrők"
+
+msgid "Only mirrors in this country, by name or code; can be repeated"
+msgstr "Csak az ebben az országban lévő tükrök, név vagy kód szerint; ismételhető"
+
+msgid "Only these protocols: http, https, ftp or rsync; can be repeated (default: all but rsync, which pacman cannot use)"
+msgstr "Csak ezek a protokollok: http, https, ftp vagy rsync; ismételhető (alapértelmezés: mind, kivéve az rsync, amelyet a pacman nem tud használni)"
+
+msgid "Only mirrors whose last sync is at most this many hours ago (0-8760, default: 24)"
+msgstr "Csak olyan tükrök, amelyek legfeljebb ennyi órája szinkronizáltak utoljára (0-8760, alapértelmezés: 24)"
+
+msgid "Only mirrors that are at most this many hours behind (0-720)"
+msgstr "Csak olyan tükrök, amelyek legfeljebb ennyi órával vannak lemaradva (0-720)"
+
+msgid "How complete a mirror must be at least, in percent (0-100, default: 100)"
+msgstr "Legalább mennyire legyen teljes egy tükör, százalékban (0-100, alapértelmezés: 100)"
+
+msgid "Only mirrors whose address matches this regular expression"
+msgstr "Csak olyan tükrök, amelyek címe illeszkedik erre a reguláris kifejezésre"
+
+msgid "No mirrors whose address matches this regular expression"
+msgstr "Az erre a reguláris kifejezésre illeszkedő című tükrök kihagyása"
+
+msgid "Only mirrors with {version}"
+msgstr "Csak {version}-támogatással rendelkező tükrök"
+
+msgid "Only mirrors with ISO images"
+msgstr "Csak ISO-lemezképeket tartalmazó tükrök"
+
+msgid "Order and number"
+msgstr "Sorrend és darabszám"
+
+msgid "Sort by age, rate (tested download speed), score, country, delay, duration (response time) or duration-std (its variation) (default: score)"
+msgstr "Rendezés: age (utolsó szinkronizálás), rate (mért sebesség), score (pontszám), country (ország), delay (késés), duration (válaszidő) vagy duration-std (annak ingadozása) (alapértelmezés: score)"
+
+msgid "Return at most this many mirrors (1-1000)"
+msgstr "Legfeljebb ennyi tükör visszaadása (1-1000)"
+
+msgid "Test the mirrors and keep only this many of the fastest (1-1000)"
+msgstr "A tükrök tesztelése, és csak ennyi leggyorsabb megtartása (1-1000)"
+
+msgid "Keep only this many mirrors with the most recent sync (1-1000)"
+msgstr "Csak ennyi legutóbb szinkronizált tükör megtartása (1-1000)"
+
+msgid "Keep only this many mirrors with the best score (1-1000)"
+msgstr "Csak ennyi legjobb pontszámú tükör megtartása (1-1000)"
+
+msgid "How many mirrors to test at the same time (1-100, default: 5)"
+msgstr "Egyszerre tesztelt tükrök száma (1-100, alapértelmezés: 5)"
+
+msgid "Output"
+msgstr "Kimenet"
+
+msgid "Save the mirrorlist to a file instead of printing it"
+msgstr "A tükörlista mentése fájlba a kiírása helyett"
+
+msgid "Show the details of each mirror instead of a mirrorlist"
+msgstr "Az egyes tükrök részleteinek megjelenítése tükörlista helyett"
+
+msgid "Print only the mirrorlist and errors"
+msgstr "Csak a tükörlista és a hibák kiírása"
+
+msgid "Report each step on standard error"
+msgstr "Minden lépés jelentése a szabványos hibakimeneten"
+
+msgid "Network and cache"
+msgstr "Hálózat és gyorsítótár"
+
+msgid "How long to wait for a connection, in seconds (1-300, default: 5)"
+msgstr "Várakozás a kapcsolatra, másodpercben (1-300, alapértelmezés: 5)"
+
+msgid "How long to wait for a download, in seconds (1-600, default: 5)"
+msgstr "Várakozás a letöltésre, másodpercben (1-600, alapértelmezés: 5)"
+
+msgid "The HTTPS address of the mirror status (default: {url})"
+msgstr "A tükrök állapotának HTTPS-címe (alapértelmezés: {url})"
+
+msgid "How long the cached mirror status is valid, in seconds (60-86400, default: 300)"
+msgstr "Meddig érvényes a tükrök gyorsítótárazott állapota, másodpercben (60-86400, alapértelmezés: 300)"
+
+msgid "Show what is in the cache and exit"
+msgstr "A gyorsítótár tartalmának megjelenítése és kilépés"
+
+msgid "Delete the cache and exit"
+msgstr "A gyorsítótár törlése és kilépés"
+
+msgid "Options"
+msgstr "Kapcsolók"
+
+msgid "Read the options from this file instead of the usual ones"
+msgstr "A kapcsolók beolvasása ebből a fájlból a szokásos helyett"
+
+msgid "Read no configuration file"
+msgstr "Ne olvasson be konfigurációs fájlt"
+
+msgid "Print this help"
+msgstr "E súgó kiírása"
+
+msgid "Print the version"
+msgstr "A verzió kiírása"
+
+msgid "--help, --version, --config, --no-config, --cache-info and --clear-cache work only on the command line"
+msgstr "A --help, --version, --config, --no-config, --cache-info és --clear-cache csak a parancssorban működik"
+
+msgid "A quote does not end"
+msgstr "Egy idézőjel nincs lezárva"
+
+msgid "Line {line}: {error}"
+msgstr "{line}. sor: {error}"
+
+msgid "The configuration file {path} cannot be used: {error}"
+msgstr "A(z) {path} beállítófájl nem használható: {error}"
+
+msgid "Network error: {error}"
+msgstr "Hálózati hiba: {error}"
+
+msgid "File error: {error}"
+msgstr "Fájlhiba: {error}"
+
+msgid "Invalid regular expression '{pattern}': {error}"
+msgstr "Érvénytelen reguláris kifejezés: „{pattern}”: {error}"
+
+msgid "The clock of the computer is wrong: {error}"
+msgstr "A számítógép órája rosszul jár: {error}"
+
+msgid "Invalid JSON: {error}"
+msgstr "Érvénytelen JSON: {error}"
+
+msgid "It is a symbolic link in a directory where everybody can write"
+msgstr "Ez egy szimbolikus hivatkozás egy olyan könyvtárban, ahová mindenki írhat"
+
+msgid "The address of the mirror status must start with https://"
+msgstr "A tükrök állapotának címe https:// kezdetű kell legyen"
+
+msgid "{option} must be between {min} and {max}"
+msgstr "A(z) {option} értéke {min} és {max} között kell legyen"
+
+msgid "'{value}' is not possible for {option}, only: {values}"
+msgstr "„{value}” nem lehetséges ehhez: {option}, csak: {values}"
+
+msgid "--save needs the name of a file"
+msgstr "A --save kapcsolóhoz fájlnév kell"
+
+msgid "The directory {path} does not exist"
+msgstr "A(z) {path} könyvtár nem létezik"
+
+msgid "The file {path} is read-only"
+msgstr "A(z) {path} fájl csak olvasható"
+
+msgid "There is no mirror in '{country}', --list-countries shows all countries"
+msgstr "Nincs tükör itt: „{country}”, a --list-countries minden országot megmutat"
+
+msgid "{error}. The mirror status from {hours} h ago is used instead."
+msgstr "{error}. Helyette a tükrök {hours} órával ezelőtti állapota számít."
+
+msgid "Warning"
+msgstr "Figyelmeztetés"
+
+msgid "The answer of the server has no mirrors"
+msgstr "A kiszolgáló válaszában nincsenek tükrök"
+
+msgid "The answer of the server is too large"
+msgstr "A kiszolgáló válasza túl nagy"
+
+msgid "Testing mirrors..."
+msgstr "Tükrök tesztelése…"
+
+msgid "None of the {count} mirrors could be tested"
+msgstr "A(z) {count} tükör egyikét sem sikerült tesztelni"
+
+msgid "The previous list is in {path}"
+msgstr "A korábbi lista itt van: {path}"
+
+msgid "Unknown"
+msgstr "Ismeretlen"
+
+msgid "Yes"
+msgstr "Igen"
+
+msgid "No"
+msgstr "Nem"
+
+msgid "Protocol"
+msgstr "Protokoll"
+
+msgid "Country"
+msgstr "Ország"
+
+msgid "{hours} h ago"
+msgstr "{hours} órája"
+
+msgid "Last sync"
+msgstr "Utolsó szinkronizálás"
+
+msgid "Completion"
+msgstr "Teljesség"
+
+msgid "Delay"
+msgstr "Késés"
+
+msgid "Score"
+msgstr "Pontszám"
+
+msgid "Active"
+msgstr "Aktív"
+
+msgid "ISO images"
+msgstr "ISO-lemezképek"
+
+msgid "Average response time"
+msgstr "Átlagos válaszidő"
+
+msgid "Variation of the response time"
+msgstr "A válaszidő ingadozása"
+
+msgid "Details"
+msgstr "Részletek"
+
+msgid "Mirrors"
+msgstr "Tükrök"
+
+msgid "Cache deleted"
+msgstr "A gyorsítótár törölve"
+
+msgid "Size"
+msgstr "Méret"
+
+msgid "Age"
+msgstr "Kor"
+
+msgid "Version"
+msgstr "Verzió"
+
+msgid "No cache found"
+msgstr "Nem található gyorsítótár"
+
+msgid "The server did not answer in time, --connection-timeout and --download-timeout give it more"
+msgstr "A kiszolgáló nem válaszolt időben, a --connection-timeout és a --download-timeout több időt ad neki"
+
+msgid "Error"
+msgstr "Hiba"
+
+msgid "No mirror matches the options, {path} is unchanged"
+msgstr "Egy tükör sem felel meg a kapcsolóknak, a(z) {path} változatlan"
+
+msgid "Saved {count} of {matching} matching mirrors to {path}"
+msgstr "{matching} megfelelő tükörből {count} mentve ide: {path}"
+
+msgid "No mirror matches the options"
+msgstr "Egy tükör sem felel meg a kapcsolóknak"

@@ -1,0 +1,303 @@
+# SPDX-FileCopyrightText: 2026 Marc Jose <marc@hahn-jose.de>
+# SPDX-License-Identifier: MIT
+#
+# Translated by machine. No speaker of the language has reviewed the texts yet: corrections
+# are welcome, see "Translations" in CONTRIBUTING.md.
+msgid ""
+msgstr ""
+"Project-Id-Version: minamo\n"
+"PO-Revision-Date: 2026-12-22 00:00+0100\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Greek\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Neither XDG_CACHE_HOME nor HOME is set, so there is no place for the cache"
+msgstr "Δεν έχει οριστεί ούτε το XDG_CACHE_HOME ούτε το HOME, οπότε δεν υπάρχει θέση για την κρυφή μνήμη"
+
+msgid "Cannot create the directory {path}: {error}"
+msgstr "Δεν είναι δυνατή η δημιουργία του καταλόγου {path}: {error}"
+
+msgid "Cannot read {path}: {error}"
+msgstr "Δεν είναι δυνατή η ανάγνωση του {path}: {error}"
+
+msgid "The cache {path} is damaged; minamo --clear-cache deletes it: {error}"
+msgstr "Η κρυφή μνήμη {path} είναι κατεστραμμένη· το minamo --clear-cache τη διαγράφει: {error}"
+
+msgid "Cannot write {path}: {error}"
+msgstr "Δεν είναι δυνατή η εγγραφή του {path}: {error}"
+
+msgid "Cannot delete {path}: {error}"
+msgstr "Δεν είναι δυνατή η διαγραφή του {path}: {error}"
+
+msgid "Usage"
+msgstr "Χρήση"
+
+msgid "Examples"
+msgstr "Παραδείγματα"
+
+msgid "The ten fastest HTTPS mirrors in Germany that synchronized in the last 12 hours"
+msgstr "Οι δέκα ταχύτεροι καθρέφτες HTTPS στη Γερμανία που συγχρονίστηκαν τις τελευταίες 12 ώρες"
+
+msgid "Save a mirrorlist for pacman"
+msgstr "Αποθήκευση λίστας καθρεφτών για το pacman"
+
+msgid "Show the countries and how many mirrors each has"
+msgstr "Εμφάνιση των χωρών και του πλήθους των καθρεφτών τους"
+
+msgid "Retrieve and filter a list of the latest Arch Linux mirrors"
+msgstr "Ανακτά και φιλτράρει μια λίστα με τους ενημερωμένους καθρέφτες του Arch Linux"
+
+msgid "Filter"
+msgstr "Φίλτρα"
+
+msgid "Only mirrors in this country, by name or code; can be repeated"
+msgstr "Μόνο καθρέφτες σε αυτή τη χώρα, με όνομα ή κωδικό· μπορεί να επαναληφθεί"
+
+msgid "Only these protocols: http, https, ftp or rsync; can be repeated (default: all but rsync, which pacman cannot use)"
+msgstr "Μόνο αυτά τα πρωτόκολλα: http, https, ftp ή rsync· μπορεί να επαναληφθεί (προεπιλογή: όλα εκτός από το rsync, που δεν μπορεί να χρησιμοποιήσει το pacman)"
+
+msgid "Only mirrors whose last sync is at most this many hours ago (0-8760, default: 24)"
+msgstr "Μόνο καθρέφτες που συγχρονίστηκαν τελευταία φορά το πολύ πριν από τόσες ώρες (0-8760, προεπιλογή: 24)"
+
+msgid "Only mirrors that are at most this many hours behind (0-720)"
+msgstr "Μόνο καθρέφτες που υστερούν το πολύ τόσες ώρες (0-720)"
+
+msgid "How complete a mirror must be at least, in percent (0-100, default: 100)"
+msgstr "Πόσο πλήρης πρέπει να είναι τουλάχιστον ένας καθρέφτης, σε ποσοστό (0-100, προεπιλογή: 100)"
+
+msgid "Only mirrors whose address matches this regular expression"
+msgstr "Μόνο καθρέφτες των οποίων η διεύθυνση ταιριάζει με αυτή την κανονική έκφραση"
+
+msgid "No mirrors whose address matches this regular expression"
+msgstr "Κανένας καθρέφτης του οποίου η διεύθυνση ταιριάζει με αυτή την κανονική έκφραση"
+
+msgid "Only mirrors with {version}"
+msgstr "Μόνο καθρέφτες με {version}"
+
+msgid "Only mirrors with ISO images"
+msgstr "Μόνο καθρέφτες με εικόνες ISO"
+
+msgid "Order and number"
+msgstr "Σειρά και πλήθος"
+
+msgid "Sort by age, rate (tested download speed), score, country, delay, duration (response time) or duration-std (its variation) (default: score)"
+msgstr "Ταξινόμηση κατά age (τελευταίος συγχρονισμός), rate (μετρημένη ταχύτητα), score (βαθμολογία), country (χώρα), delay (καθυστέρηση), duration (χρόνος απόκρισης) ή duration-std (η διακύμανσή του) (προεπιλογή: score)"
+
+msgid "Return at most this many mirrors (1-1000)"
+msgstr "Επιστροφή το πολύ τόσων καθρεφτών (1-1000)"
+
+msgid "Test the mirrors and keep only this many of the fastest (1-1000)"
+msgstr "Δοκιμή των καθρεφτών και διατήρηση μόνο τόσων από τους ταχύτερους (1-1000)"
+
+msgid "Keep only this many mirrors with the most recent sync (1-1000)"
+msgstr "Διατήρηση μόνο τόσων καθρεφτών με τον πιο πρόσφατο συγχρονισμό (1-1000)"
+
+msgid "Keep only this many mirrors with the best score (1-1000)"
+msgstr "Διατήρηση μόνο τόσων καθρεφτών με την καλύτερη βαθμολογία (1-1000)"
+
+msgid "How many mirrors to test at the same time (1-100, default: 5)"
+msgstr "Πόσοι καθρέφτες δοκιμάζονται ταυτόχρονα (1-100, προεπιλογή: 5)"
+
+msgid "Output"
+msgstr "Έξοδος"
+
+msgid "Save the mirrorlist to a file instead of printing it"
+msgstr "Αποθήκευση της λίστας καθρεφτών σε αρχείο αντί για εμφάνισή της"
+
+msgid "Show the details of each mirror instead of a mirrorlist"
+msgstr "Εμφάνιση των λεπτομερειών κάθε καθρέφτη αντί για λίστα"
+
+msgid "Print only the mirrorlist and errors"
+msgstr "Εμφάνιση μόνο της λίστας καθρεφτών και των σφαλμάτων"
+
+msgid "Report each step on standard error"
+msgstr "Αναφορά κάθε βήματος στην τυπική έξοδο σφαλμάτων"
+
+msgid "Network and cache"
+msgstr "Δίκτυο και κρυφή μνήμη"
+
+msgid "How long to wait for a connection, in seconds (1-300, default: 5)"
+msgstr "Χρόνος αναμονής για σύνδεση, σε δευτερόλεπτα (1-300, προεπιλογή: 5)"
+
+msgid "How long to wait for a download, in seconds (1-600, default: 5)"
+msgstr "Χρόνος αναμονής για λήψη, σε δευτερόλεπτα (1-600, προεπιλογή: 5)"
+
+msgid "The HTTPS address of the mirror status (default: {url})"
+msgstr "Η διεύθυνση HTTPS της κατάστασης των καθρεφτών (προεπιλογή: {url})"
+
+msgid "How long the cached mirror status is valid, in seconds (60-86400, default: 300)"
+msgstr "Πόσο ισχύει η κατάσταση των καθρεφτών στην κρυφή μνήμη, σε δευτερόλεπτα (60-86400, προεπιλογή: 300)"
+
+msgid "Show what is in the cache and exit"
+msgstr "Εμφάνιση των περιεχομένων της κρυφής μνήμης και έξοδος"
+
+msgid "Delete the cache and exit"
+msgstr "Διαγραφή της κρυφής μνήμης και έξοδος"
+
+msgid "Options"
+msgstr "Επιλογές"
+
+msgid "Read the options from this file instead of the usual ones"
+msgstr "Ανάγνωση των επιλογών από αυτό το αρχείο αντί για το συνηθισμένο"
+
+msgid "Read no configuration file"
+msgstr "Χωρίς ανάγνωση αρχείου ρυθμίσεων"
+
+msgid "Print this help"
+msgstr "Εμφάνιση αυτής της βοήθειας"
+
+msgid "Print the version"
+msgstr "Εμφάνιση της έκδοσης"
+
+msgid "--help, --version, --config, --no-config, --cache-info and --clear-cache work only on the command line"
+msgstr "Τα --help, --version, --config, --no-config, --cache-info και --clear-cache λειτουργούν μόνο στη γραμμή εντολών"
+
+msgid "A quote does not end"
+msgstr "Ένα εισαγωγικό δεν κλείνει"
+
+msgid "Line {line}: {error}"
+msgstr "Γραμμή {line}: {error}"
+
+msgid "The configuration file {path} cannot be used: {error}"
+msgstr "Το αρχείο ρυθμίσεων {path} δεν μπορεί να χρησιμοποιηθεί: {error}"
+
+msgid "Network error: {error}"
+msgstr "Σφάλμα δικτύου: {error}"
+
+msgid "File error: {error}"
+msgstr "Σφάλμα αρχείου: {error}"
+
+msgid "Invalid regular expression '{pattern}': {error}"
+msgstr "Μη έγκυρη κανονική έκφραση «{pattern}»: {error}"
+
+msgid "The clock of the computer is wrong: {error}"
+msgstr "Το ρολόι του υπολογιστή είναι λάθος: {error}"
+
+msgid "Invalid JSON: {error}"
+msgstr "Μη έγκυρο JSON: {error}"
+
+msgid "It is a symbolic link in a directory where everybody can write"
+msgstr "Είναι συμβολικός σύνδεσμος σε κατάλογο όπου μπορούν να γράψουν όλοι"
+
+msgid "The address of the mirror status must start with https://"
+msgstr "Η διεύθυνση της κατάστασης των καθρεφτών πρέπει να αρχίζει με https://"
+
+msgid "{option} must be between {min} and {max}"
+msgstr "Το {option} πρέπει να είναι μεταξύ {min} και {max}"
+
+msgid "'{value}' is not possible for {option}, only: {values}"
+msgstr "Το «{value}» δεν είναι δυνατό για το {option}, μόνο: {values}"
+
+msgid "--save needs the name of a file"
+msgstr "Το --save χρειάζεται όνομα αρχείου"
+
+msgid "The directory {path} does not exist"
+msgstr "Ο κατάλογος {path} δεν υπάρχει"
+
+msgid "The file {path} is read-only"
+msgstr "Το αρχείο {path} είναι μόνο για ανάγνωση"
+
+msgid "There is no mirror in '{country}', --list-countries shows all countries"
+msgstr "Δεν υπάρχει καθρέφτης στη χώρα «{country}», το --list-countries δείχνει όλες τις χώρες"
+
+msgid "{error}. The mirror status from {hours} h ago is used instead."
+msgstr "{error}. Αντί γι’ αυτό χρησιμοποιείται η κατάσταση των καθρεφτών πριν από {hours} ώρες."
+
+msgid "Warning"
+msgstr "Προειδοποίηση"
+
+msgid "The answer of the server has no mirrors"
+msgstr "Η απάντηση του διακομιστή δεν περιέχει καθρέφτες"
+
+msgid "The answer of the server is too large"
+msgstr "Η απάντηση του διακομιστή είναι πολύ μεγάλη"
+
+msgid "Testing mirrors..."
+msgstr "Δοκιμή καθρεφτών…"
+
+msgid "None of the {count} mirrors could be tested"
+msgstr "Δεν ήταν δυνατή η δοκιμή κανενός από τους {count} καθρέφτες"
+
+msgid "The previous list is in {path}"
+msgstr "Η προηγούμενη λίστα βρίσκεται στο {path}"
+
+msgid "Unknown"
+msgstr "Άγνωστο"
+
+msgid "Yes"
+msgstr "Ναι"
+
+msgid "No"
+msgstr "Όχι"
+
+msgid "Protocol"
+msgstr "Πρωτόκολλο"
+
+msgid "Country"
+msgstr "Χώρα"
+
+msgid "{hours} h ago"
+msgstr "πριν από {hours} ώρες"
+
+msgid "Last sync"
+msgstr "Τελευταίος συγχρονισμός"
+
+msgid "Completion"
+msgstr "Πληρότητα"
+
+msgid "Delay"
+msgstr "Καθυστέρηση"
+
+msgid "Score"
+msgstr "Βαθμολογία"
+
+msgid "Active"
+msgstr "Ενεργός"
+
+msgid "ISO images"
+msgstr "Εικόνες ISO"
+
+msgid "Average response time"
+msgstr "Μέσος χρόνος απόκρισης"
+
+msgid "Variation of the response time"
+msgstr "Διακύμανση του χρόνου απόκρισης"
+
+msgid "Details"
+msgstr "Λεπτομέρειες"
+
+msgid "Mirrors"
+msgstr "Καθρέφτες"
+
+msgid "Cache deleted"
+msgstr "Η κρυφή μνήμη διαγράφηκε"
+
+msgid "Size"
+msgstr "Μέγεθος"
+
+msgid "Age"
+msgstr "Ηλικία"
+
+msgid "Version"
+msgstr "Έκδοση"
+
+msgid "No cache found"
+msgstr "Δεν βρέθηκε κρυφή μνήμη"
+
+msgid "The server did not answer in time, --connection-timeout and --download-timeout give it more"
+msgstr "Ο διακομιστής δεν απάντησε εγκαίρως, τα --connection-timeout και --download-timeout του δίνουν περισσότερο χρόνο"
+
+msgid "Error"
+msgstr "Σφάλμα"
+
+msgid "No mirror matches the options, {path} is unchanged"
+msgstr "Κανένας καθρέφτης δεν ταιριάζει με τις επιλογές, το {path} μένει αμετάβλητο"
+
+msgid "Saved {count} of {matching} matching mirrors to {path}"
+msgstr "Αποθηκεύτηκαν {count} από {matching} κατάλληλους καθρέφτες στο {path}"
+
+msgid "No mirror matches the options"
+msgstr "Κανένας καθρέφτης δεν ταιριάζει με τις επιλογές"

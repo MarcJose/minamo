@@ -1,0 +1,36 @@
+#compdef minamo
+# SPDX-FileCopyrightText: 2025 Marc Jose <marc@hahn-jose.de>
+# SPDX-License-Identifier: MIT
+
+_arguments -s -S \
+    '--connection-timeout=[How long to wait for a connection, in seconds (1-300, default: 5)]:seconds:' \
+    '--download-timeout=[How long to wait for a download, in seconds (1-600, default: 5)]:seconds:' \
+    '--list-countries[Show the countries and how many mirrors each has]' \
+    '--cache-timeout=[How long the cached mirror status is valid, in seconds (60-86400, default: 300)]:seconds:' \
+    '--url=[The HTTPS address of the mirror status (default: https://archlinux.org/api/v1/mirrors/status/)]:url:' \
+    '--save=[Save the mirrorlist to a file instead of printing it]:file:_files' \
+    '--sort=[Sort by age, rate (tested download speed), score, country, delay, duration (response time) or duration-std (its variation) (default: score)]:method:(age rate country score delay duration duration-std)' \
+    '--threads=[How many mirrors to test at the same time (1-100, default: 5)]:count:' \
+    '--verbose[Report each step on standard error]' \
+    '(-q --quiet)'{-q,--quiet}'[Print only the mirrorlist and errors]' \
+    '--info[Show the details of each mirror instead of a mirrorlist]' \
+    '(-a --age)'{-a+,--age=}'[Only mirrors whose last sync is at most this many hours ago (0-8760, default: 24)]:hours:' \
+    '--delay=[Only mirrors that are at most this many hours behind (0-720)]:hours:' \
+    '*'{-c+,--country=}'[Only mirrors in this country, by name or code; can be repeated]:name or code:' \
+    '(-f --fastest)'{-f+,--fastest=}'[Test the mirrors and keep only this many of the fastest (1-1000)]:count:' \
+    '*'{-i+,--include=}'[Only mirrors whose address matches this regular expression]:regex:' \
+    '*'{-x+,--exclude=}'[No mirrors whose address matches this regular expression]:regex:' \
+    '(-l --latest)'{-l+,--latest=}'[Keep only this many mirrors with the most recent sync (1-1000)]:count:' \
+    '--score=[Keep only this many mirrors with the best score (1-1000)]:count:' \
+    '(-n --number)'{-n+,--number=}'[Return at most this many mirrors (1-1000)]:count:' \
+    '*'{-p+,--protocol=}'[Only these protocols: http, https, ftp or rsync; can be repeated (default: all but rsync, which pacman cannot use)]:protocol:(https http ftp rsync)' \
+    '--completion-percent=[How complete a mirror must be at least, in percent (0-100, default: 100)]:percent:' \
+    '--isos[Only mirrors with ISO images]' \
+    '--ipv4[Only mirrors with IPv4]' \
+    '--ipv6[Only mirrors with IPv6]' \
+    '--clear-cache[Delete the cache and exit]' \
+    '--cache-info[Show what is in the cache and exit]' \
+    '(--no-config)--config=[Read the options from this file instead of the usual ones]:file:_files' \
+    '(--config)--no-config[Read no configuration file]' \
+    '(- *)'{-h,--help}'[Print this help]' \
+    '(- *)'{-V,--version}'[Print the version]'

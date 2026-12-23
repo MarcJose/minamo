@@ -1,0 +1,32 @@
+# Policy of .github/workflows/dependency-review.yml. minamo is under the MIT licence and links
+# its crates statically, so only permissive licences pass. cargo-deny checks the crates against
+# the list in deny.toml as well; a further licence goes into both.
+fail-on-severity: moderate
+fail-on-scopes:
+  - runtime
+license-check: true
+allow-licenses:
+  - MIT
+  - MIT-0
+  - Apache-2.0
+  - Unlicense
+  - BSD-2-Clause
+  - BSD-3-Clause
+  - ISC
+  - 0BSD
+  - Zlib
+  - BSL-1.0
+  - CC0-1.0
+  - Unicode-3.0
+# Exceptions for single packages, with the reason.
+allow-dependencies-licenses:
+  # MPL-2.0, which covers the files of the crate only: the code of minamo stays under MIT. It
+  # asks to publish changes to the crate, of which there are none.
+  - pkg:cargo/colored
+  # CDLA-Permissive-2.0, the root certificates of Mozilla as data. In the lock file only: no
+  # build for Linux contains it.
+  - pkg:cargo/webpki-root-certs
+  # (MIT OR Apache-2.0) AND NCSA: the binding of libFuzzer, built into the fuzz targets of
+  # fuzz/ only, never into minamo. NCSA, the earlier licence of LLVM, is as permissive as
+  # BSD-3-Clause; fuzz/deny.toml makes the same exception for cargo-deny.
+  - pkg:cargo/libfuzzer-sys

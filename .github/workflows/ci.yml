@@ -1,0 +1,142 @@
+name: CI
+
+on:
+  # Other branches are checked through their pull requests, which would otherwise run every
+  # job twice.
+  push:
+    branches: [main]
+  pull_request:
+  workflow_call:
+
+permissions: {}
+
+# A newer push to the same branch makes the running checks pointless.
+concurrency:
+  group: ${{ github.workflow }}-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # On the runner itself, not in a container: there the tests would run as root, whom no file
+  # permission stops, and those of unreadable and read-only files would fail.
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: rustup toolchain install stable --profile minimal --component clippy,rustfmt --no-self-update
+      - run: rustup default stable
+      - run: tests/check.py --rust
+
+  # On the runner itself as well, for the same reason.
+  coverage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: rustup toolchain install stable --profile minimal --component llvm-tools --no-self-update
+      - run: rustup default stable
+      - run: cargo install cargo-llvm-cov --version 0.9.2 --locked
+      - run: tools/coverage.sh --fail-under 90
+
+  # The licenses, the documentation, the comments and the man page, with the tools of Arch Linux.
+  texts:
+    runs-on: ubuntu-latest
+    container: archlinux:base-20261213.0.638843@sha256:41533ff3bb032b592d715e3b9cb77853bb2135778af096eb618cec6e80eac08c
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - run: pacman -Syu --noconfirm --needed git git-cliff rust python vale reuse groff base-devel namcap
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # The checkout belongs to another user than the container's root, and Vale and REUSE get
+      # their files from git.
+      - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
+      - run: tests/check.py --texts
+
+  # The files of a release, built twice in different directories: the source tarball has all it
+  # needs, the package is complete, both builds give the same bytes, and minamo-bin installs them.
+  build:
+    runs-on: ubuntu-latest
+    container: archlinux:base-20261213.0.638843@sha256:41533ff3bb032b592d715e3b9cb77853bb2135778af096eb618cec6e80eac08c
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - run: pacman -Syu --noconfirm --needed git base-devel namcap rust cargo-cyclonedx syft
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
+      - run: tools/dist.sh source dist
+      - run: tools/dist.sh binary dist/minamo-*.tar.xz first
+      - run: tools/dist.sh binary dist/minamo-*.tar.xz second
+      - run: |
+          sha256sum dist/* first/* second/*
+          cmp first/* second/*
+      - run: tests/aur.sh bin first/minamo-*.tar.xz
+
+  # The packages for the AUR, built as an AUR helper would, installed and started: minamo-git
+  # from this commit, minamo-bin from the release its PKGBUILD names.
+  aur:
+    runs-on: ubuntu-latest
+    container: archlinux:base-20261213.0.638843@sha256:41533ff3bb032b592d715e3b9cb77853bb2135778af096eb618cec6e80eac08c
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - run: pacman -Syu --noconfirm --needed git base-devel namcap
+      # The whole history with the tags, for the version that minamo-git describes itself with.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - run: tests/aur.sh git
+      - run: tests/aur.sh bin
+
+  # The fuzz targets of fuzz/, a minute from their seeds, so that they keep building and a change
+  # that breaks on foreign input shows up. Longer runs: tools/fuzz.sh.
+  fuzz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: rustup toolchain install nightly --profile minimal --component clippy,rustfmt --no-self-update
+      - run: cargo install --locked cargo-fuzz@0.13.2
+      - run: rustup run nightly cargo fmt --manifest-path fuzz/Cargo.toml --check
+      - run: rustup run nightly cargo clippy --manifest-path fuzz/Cargo.toml --locked -- --deny warnings
+      - run: tools/fuzz.sh --seconds 60
+      - if: failure()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: fuzz-artifacts
+          path: fuzz/artifacts
+          if-no-files-found: ignore
+
+  # The oldest Rust that Cargo.toml promises.
+  msrv:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: |
+          version=$(sed -n 's/^rust-version = "\(.*\)"/\1/p' Cargo.toml)
+          rustup toolchain install "$version" --profile minimal --no-self-update
+          cargo "+$version" check --locked

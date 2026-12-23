@@ -1,0 +1,32 @@
+# Maintainer: Marc Jose <marc@hahn-jose.de>
+#
+# SPDX-FileCopyrightText: 2026 Marc Jose <marc@hahn-jose.de>
+# SPDX-License-Identifier: 0BSD
+#
+# The package of a release, as the release workflow built it on Arch Linux. tools/aur.py
+# sets the version and the checksums after each release.
+
+pkgname=minamo-bin
+pkgver=0.1.0
+pkgrel=1
+pkgdesc='Retrieve, filter and sort Arch Linux mirrors for pacman'
+arch=('x86_64')
+url='https://github.com/MarcJose/minamo'
+license=('MIT')
+depends=('glibc' 'libgcc')
+provides=("minamo=$pkgver")
+conflicts=('minamo')
+# The program of the release comes stripped: there is no debug information to split off.
+options=('!debug')
+backup=('etc/minamo/config')
+source_x86_64=("$url/releases/download/v$pkgver/minamo-$pkgver-$CARCH-linux.tar.xz")
+sha256sums_x86_64=('0000000000000000000000000000000000000000000000000000000000000000')
+sha512sums_x86_64=('00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000')
+
+package() {
+  cp -a usr "$pkgdir/"
+  install -Dm644 usr/share/doc/minamo/minamo.conf "$pkgdir/etc/minamo/config"
+  mv "$pkgdir/usr/share/licenses/minamo" "$pkgdir/usr/share/licenses/$pkgname"
+  # Here as well, as pacman can be set to leave out /usr/share/doc.
+  install -Dm644 usr/share/doc/minamo/THIRD_PARTY_LICENSES -t "$pkgdir/usr/share/licenses/$pkgname"
+}

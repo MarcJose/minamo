@@ -1,0 +1,106 @@
+name: Security
+
+on:
+  # Other branches are checked through their pull requests, which would otherwise run every
+  # job twice.
+  push:
+    branches: [main]
+  pull_request:
+  # New advisories concern code that has not changed, so the checks also run weekly.
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+  workflow_call:
+
+permissions: {}
+
+concurrency:
+  group: ${{ github.workflow }}-security-${{ github.ref }}
+  cancel-in-progress: true
+
+# The image is pinned, since its keyring decides which packages pacman trusts. Its packages
+# are updated on every run all the same.
+jobs:
+  # Secrets anywhere in the history, found by two scanners with different rules.
+  secrets:
+    runs-on: ubuntu-latest
+    container: archlinux:base-20261213.0.638843@sha256:41533ff3bb032b592d715e3b9cb77853bb2135778af096eb618cec6e80eac08c
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - run: pacman -Syu --noconfirm --needed git gitleaks
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      # The checkout belongs to another user than the container's root.
+      - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
+      - run: gitleaks git --no-banner --redact --verbose --exit-code 1 .
+
+  # TruffleHog is not packaged by Arch, so its own image runs it, pinned like the actions.
+  # Update the version and the digest together.
+  trufflehog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - run: >-
+          docker run --rm -v "$PWD:/repository:ro"
+          ghcr.io/trufflesecurity/trufflehog:3.100.2@sha256:95a65156437eb1a8c5504806f2cea2052a2d0ca08d105a44eae22017fe979332
+          git file:///repository --results=verified,unknown --fail --no-update --github-actions
+
+  # Known vulnerabilities and malicious crates, licenses, and where crates come from.
+  dependencies:
+    runs-on: ubuntu-latest
+    container: archlinux:base-20261213.0.638843@sha256:41533ff3bb032b592d715e3b9cb77853bb2135778af096eb618cec6e80eac08c
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - run: pacman -Syu --noconfirm --needed git rust cargo-deny osv-scanner
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: cargo deny --locked check
+      - run: cargo deny --manifest-path fuzz/Cargo.toml --locked check
+      - run: osv-scanner scan source --lockfile Cargo.lock --lockfile fuzz/Cargo.lock
+
+  # The workflows themselves: mistakes, and the shell scripts.
+  # The job names "actionlint" and "zizmor" are required status checks in the ruleset of main.
+  actionlint:
+    runs-on: ubuntu-latest
+    container: archlinux:base-20261213.0.638843@sha256:41533ff3bb032b592d715e3b9cb77853bb2135778af096eb618cec6e80eac08c
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - run: pacman -Syu --noconfirm --needed git actionlint shellcheck
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: actionlint
+      - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
+      - run: git ls-files -z '*.sh' '.githooks/*' | xargs -0 shellcheck
+
+  # Openings for attacks on the CI in the workflows.
+  zizmor:
+    runs-on: ubuntu-latest
+    container: archlinux:base-20261213.0.638843@sha256:41533ff3bb032b592d715e3b9cb77853bb2135778af096eb618cec6e80eac08c
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - run: pacman -Syu --noconfirm --needed zizmor
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # With a token, zizmor also checks that pinned commits belong to their actions.
+      - run: zizmor --format github .github
+        env:
+          GH_TOKEN: ${{ github.token }}

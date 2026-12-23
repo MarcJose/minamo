@@ -1,0 +1,303 @@
+# SPDX-FileCopyrightText: 2026 Marc Jose <marc@hahn-jose.de>
+# SPDX-License-Identifier: MIT
+#
+# Translated by machine. No speaker of the language has reviewed the texts yet: corrections
+# are welcome, see "Translations" in CONTRIBUTING.md.
+msgid ""
+msgstr ""
+"Project-Id-Version: minamo\n"
+"PO-Revision-Date: 2026-12-22 00:00+0100\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Lithuanian\n"
+"Language: lt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Neither XDG_CACHE_HOME nor HOME is set, so there is no place for the cache"
+msgstr "Nenustatytas nei XDG_CACHE_HOME, nei HOME, todėl podėliui nėra vietos"
+
+msgid "Cannot create the directory {path}: {error}"
+msgstr "Nepavyksta sukurti katalogo {path}: {error}"
+
+msgid "Cannot read {path}: {error}"
+msgstr "Nepavyksta perskaityti {path}: {error}"
+
+msgid "The cache {path} is damaged; minamo --clear-cache deletes it: {error}"
+msgstr "Podėlis {path} sugadintas; minamo --clear-cache jį ištrina: {error}"
+
+msgid "Cannot write {path}: {error}"
+msgstr "Nepavyksta įrašyti {path}: {error}"
+
+msgid "Cannot delete {path}: {error}"
+msgstr "Nepavyksta ištrinti {path}: {error}"
+
+msgid "Usage"
+msgstr "Naudojimas"
+
+msgid "Examples"
+msgstr "Pavyzdžiai"
+
+msgid "The ten fastest HTTPS mirrors in Germany that synchronized in the last 12 hours"
+msgstr "Dešimt greičiausių HTTPS veidrodžių Vokietijoje, sinchronizuotų per pastarąsias 12 valandų"
+
+msgid "Save a mirrorlist for pacman"
+msgstr "Įrašyti veidrodžių sąrašą, skirtą pacman"
+
+msgid "Show the countries and how many mirrors each has"
+msgstr "Rodyti šalis ir kiek veidrodžių kiekviena turi"
+
+msgid "Retrieve and filter a list of the latest Arch Linux mirrors"
+msgstr "Gauna ir filtruoja naujausių Arch Linux veidrodžių sąrašą"
+
+msgid "Filter"
+msgstr "Filtrai"
+
+msgid "Only mirrors in this country, by name or code; can be repeated"
+msgstr "Tik veidrodžiai šioje šalyje, pagal pavadinimą arba kodą; galima kartoti"
+
+msgid "Only these protocols: http, https, ftp or rsync; can be repeated (default: all but rsync, which pacman cannot use)"
+msgstr "Tik šie protokolai: http, https, ftp arba rsync; galima kartoti (numatyta: visi, išskyrus rsync, kurio pacman negali naudoti)"
+
+msgid "Only mirrors whose last sync is at most this many hours ago (0-8760, default: 24)"
+msgstr "Tik veidrodžiai, paskutinį kartą sinchronizuoti ne seniau kaip prieš tiek valandų (0-8760, numatyta: 24)"
+
+msgid "Only mirrors that are at most this many hours behind (0-720)"
+msgstr "Tik veidrodžiai, atsiliekantys ne daugiau kaip tiek valandų (0-720)"
+
+msgid "How complete a mirror must be at least, in percent (0-100, default: 100)"
+msgstr "Koks išsamus bent turi būti veidrodis, procentais (0-100, numatyta: 100)"
+
+msgid "Only mirrors whose address matches this regular expression"
+msgstr "Tik veidrodžiai, kurių adresas atitinka šį reguliarųjį reiškinį"
+
+msgid "No mirrors whose address matches this regular expression"
+msgstr "Jokių veidrodžių, kurių adresas atitinka šį reguliarųjį reiškinį"
+
+msgid "Only mirrors with {version}"
+msgstr "Tik veidrodžiai su {version}"
+
+msgid "Only mirrors with ISO images"
+msgstr "Tik veidrodžiai su ISO atvaizdžiais"
+
+msgid "Order and number"
+msgstr "Tvarka ir skaičius"
+
+msgid "Sort by age, rate (tested download speed), score, country, delay, duration (response time) or duration-std (its variation) (default: score)"
+msgstr "Rikiuoti pagal age (paskutinis sinchronizavimas), rate (išmatuota sparta), score (įvertinimas), country (šalis), delay (vėlavimas), duration (atsako laikas) arba duration-std (jo svyravimas) (numatyta: score)"
+
+msgid "Return at most this many mirrors (1-1000)"
+msgstr "Grąžinti ne daugiau kaip tiek veidrodžių (1-1000)"
+
+msgid "Test the mirrors and keep only this many of the fastest (1-1000)"
+msgstr "Patikrinti veidrodžius ir palikti tik tiek greičiausių (1-1000)"
+
+msgid "Keep only this many mirrors with the most recent sync (1-1000)"
+msgstr "Palikti tik tiek vėliausiai sinchronizuotų veidrodžių (1-1000)"
+
+msgid "Keep only this many mirrors with the best score (1-1000)"
+msgstr "Palikti tik tiek geriausiai įvertintų veidrodžių (1-1000)"
+
+msgid "How many mirrors to test at the same time (1-100, default: 5)"
+msgstr "Kiek veidrodžių tikrinti vienu metu (1-100, numatyta: 5)"
+
+msgid "Output"
+msgstr "Išvestis"
+
+msgid "Save the mirrorlist to a file instead of printing it"
+msgstr "Įrašyti veidrodžių sąrašą į failą, užuot jį išvedus"
+
+msgid "Show the details of each mirror instead of a mirrorlist"
+msgstr "Rodyti kiekvieno veidrodžio informaciją vietoj sąrašo"
+
+msgid "Print only the mirrorlist and errors"
+msgstr "Išvesti tik veidrodžių sąrašą ir klaidas"
+
+msgid "Report each step on standard error"
+msgstr "Pranešti apie kiekvieną žingsnį standartinėje klaidų išvestyje"
+
+msgid "Network and cache"
+msgstr "Tinklas ir podėlis"
+
+msgid "How long to wait for a connection, in seconds (1-300, default: 5)"
+msgstr "Kiek laukti ryšio, sekundėmis (1-300, numatyta: 5)"
+
+msgid "How long to wait for a download, in seconds (1-600, default: 5)"
+msgstr "Kiek laukti atsisiuntimo, sekundėmis (1-600, numatyta: 5)"
+
+msgid "The HTTPS address of the mirror status (default: {url})"
+msgstr "Veidrodžių būsenos HTTPS adresas (numatytas: {url})"
+
+msgid "How long the cached mirror status is valid, in seconds (60-86400, default: 300)"
+msgstr "Kiek galioja podėlyje esanti veidrodžių būsena, sekundėmis (60-86400, numatyta: 300)"
+
+msgid "Show what is in the cache and exit"
+msgstr "Rodyti podėlio turinį ir baigti"
+
+msgid "Delete the cache and exit"
+msgstr "Ištrinti podėlį ir baigti"
+
+msgid "Options"
+msgstr "Parinktys"
+
+msgid "Read the options from this file instead of the usual ones"
+msgstr "Skaityti parinktis iš šio failo, o ne iš įprasto"
+
+msgid "Read no configuration file"
+msgstr "Neskaityti konfigūracijos failo"
+
+msgid "Print this help"
+msgstr "Išvesti šią pagalbą"
+
+msgid "Print the version"
+msgstr "Išvesti versiją"
+
+msgid "--help, --version, --config, --no-config, --cache-info and --clear-cache work only on the command line"
+msgstr "--help, --version, --config, --no-config, --cache-info ir --clear-cache veikia tik komandų eilutėje"
+
+msgid "A quote does not end"
+msgstr "Neuždarytos kabutės"
+
+msgid "Line {line}: {error}"
+msgstr "{line} eilutė: {error}"
+
+msgid "The configuration file {path} cannot be used: {error}"
+msgstr "Konfigūracijos failo {path} negalima naudoti: {error}"
+
+msgid "Network error: {error}"
+msgstr "Tinklo klaida: {error}"
+
+msgid "File error: {error}"
+msgstr "Failo klaida: {error}"
+
+msgid "Invalid regular expression '{pattern}': {error}"
+msgstr "Netinkamas reguliarusis reiškinys „{pattern}“: {error}"
+
+msgid "The clock of the computer is wrong: {error}"
+msgstr "Kompiuterio laikrodis rodo neteisingai: {error}"
+
+msgid "Invalid JSON: {error}"
+msgstr "Netinkamas JSON: {error}"
+
+msgid "It is a symbolic link in a directory where everybody can write"
+msgstr "Tai simbolinė nuoroda kataloge, į kurį gali rašyti visi"
+
+msgid "The address of the mirror status must start with https://"
+msgstr "Veidrodžių būsenos adresas turi prasidėti https://"
+
+msgid "{option} must be between {min} and {max}"
+msgstr "{option} turi būti nuo {min} iki {max}"
+
+msgid "'{value}' is not possible for {option}, only: {values}"
+msgstr "„{value}“ netinka parinkčiai {option}, tik: {values}"
+
+msgid "--save needs the name of a file"
+msgstr "--save reikia failo pavadinimo"
+
+msgid "The directory {path} does not exist"
+msgstr "Katalogo {path} nėra"
+
+msgid "The file {path} is read-only"
+msgstr "Failas {path} yra tik skaitomas"
+
+msgid "There is no mirror in '{country}', --list-countries shows all countries"
+msgstr "Šalyje „{country}“ nėra veidrodžių, --list-countries rodo visas šalis"
+
+msgid "{error}. The mirror status from {hours} h ago is used instead."
+msgstr "{error}. Vietoj to naudojama {hours} val. senumo veidrodžių būsena."
+
+msgid "Warning"
+msgstr "Įspėjimas"
+
+msgid "The answer of the server has no mirrors"
+msgstr "Serverio atsakyme nėra veidrodžių"
+
+msgid "The answer of the server is too large"
+msgstr "Serverio atsakymas per didelis"
+
+msgid "Testing mirrors..."
+msgstr "Tikrinami veidrodžiai…"
+
+msgid "None of the {count} mirrors could be tested"
+msgstr "Nepavyko patikrinti nė vieno iš {count} veidrodžių"
+
+msgid "The previous list is in {path}"
+msgstr "Ankstesnis sąrašas yra {path}"
+
+msgid "Unknown"
+msgstr "Nežinoma"
+
+msgid "Yes"
+msgstr "Taip"
+
+msgid "No"
+msgstr "Ne"
+
+msgid "Protocol"
+msgstr "Protokolas"
+
+msgid "Country"
+msgstr "Šalis"
+
+msgid "{hours} h ago"
+msgstr "prieš {hours} val."
+
+msgid "Last sync"
+msgstr "Paskutinis sinchronizavimas"
+
+msgid "Completion"
+msgstr "Išsamumas"
+
+msgid "Delay"
+msgstr "Vėlavimas"
+
+msgid "Score"
+msgstr "Įvertinimas"
+
+msgid "Active"
+msgstr "Aktyvus"
+
+msgid "ISO images"
+msgstr "ISO atvaizdžiai"
+
+msgid "Average response time"
+msgstr "Vidutinis atsako laikas"
+
+msgid "Variation of the response time"
+msgstr "Atsako laiko svyravimas"
+
+msgid "Details"
+msgstr "Informacija"
+
+msgid "Mirrors"
+msgstr "Veidrodžiai"
+
+msgid "Cache deleted"
+msgstr "Podėlis ištrintas"
+
+msgid "Size"
+msgstr "Dydis"
+
+msgid "Age"
+msgstr "Amžius"
+
+msgid "Version"
+msgstr "Versija"
+
+msgid "No cache found"
+msgstr "Podėlis nerastas"
+
+msgid "The server did not answer in time, --connection-timeout and --download-timeout give it more"
+msgstr "Serveris neatsakė laiku, --connection-timeout ir --download-timeout suteikia jam daugiau laiko"
+
+msgid "Error"
+msgstr "Klaida"
+
+msgid "No mirror matches the options, {path} is unchanged"
+msgstr "Nė vienas veidrodis neatitinka parinkčių, {path} lieka nepakeistas"
+
+msgid "Saved {count} of {matching} matching mirrors to {path}"
+msgstr "Įrašyta {count} iš {matching} tinkamų veidrodžių į {path}"
+
+msgid "No mirror matches the options"
+msgstr "Nė vienas veidrodis neatitinka parinkčių"

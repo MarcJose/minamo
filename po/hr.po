@@ -1,0 +1,303 @@
+# SPDX-FileCopyrightText: 2026 Marc Jose <marc@hahn-jose.de>
+# SPDX-License-Identifier: MIT
+#
+# Translated by machine. No speaker of the language has reviewed the texts yet: corrections
+# are welcome, see "Translations" in CONTRIBUTING.md.
+msgid ""
+msgstr ""
+"Project-Id-Version: minamo\n"
+"PO-Revision-Date: 2026-12-22 00:00+0100\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Croatian\n"
+"Language: hr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Neither XDG_CACHE_HOME nor HOME is set, so there is no place for the cache"
+msgstr "Nisu postavljeni ni XDG_CACHE_HOME ni HOME, pa nema mjesta za predmemoriju"
+
+msgid "Cannot create the directory {path}: {error}"
+msgstr "Nije moguće stvoriti direktorij {path}: {error}"
+
+msgid "Cannot read {path}: {error}"
+msgstr "Nije moguće pročitati {path}: {error}"
+
+msgid "The cache {path} is damaged; minamo --clear-cache deletes it: {error}"
+msgstr "Predmemorija {path} je oštećena; minamo --clear-cache je briše: {error}"
+
+msgid "Cannot write {path}: {error}"
+msgstr "Nije moguće zapisati {path}: {error}"
+
+msgid "Cannot delete {path}: {error}"
+msgstr "Nije moguće izbrisati {path}: {error}"
+
+msgid "Usage"
+msgstr "Upotreba"
+
+msgid "Examples"
+msgstr "Primjeri"
+
+msgid "The ten fastest HTTPS mirrors in Germany that synchronized in the last 12 hours"
+msgstr "Deset najbržih HTTPS zrcala u Njemačkoj sinkroniziranih u posljednjih 12 sati"
+
+msgid "Save a mirrorlist for pacman"
+msgstr "Spremi popis zrcala za pacman"
+
+msgid "Show the countries and how many mirrors each has"
+msgstr "Prikaži države i broj njihovih zrcala"
+
+msgid "Retrieve and filter a list of the latest Arch Linux mirrors"
+msgstr "Dohvaća i filtrira popis ažurnih zrcala Arch Linuxa"
+
+msgid "Filter"
+msgstr "Filtri"
+
+msgid "Only mirrors in this country, by name or code; can be repeated"
+msgstr "Samo zrcala u ovoj državi, prema nazivu ili kodu; može se ponoviti"
+
+msgid "Only these protocols: http, https, ftp or rsync; can be repeated (default: all but rsync, which pacman cannot use)"
+msgstr "Samo ovi protokoli: http, https, ftp ili rsync; može se ponoviti (zadano: svi osim rsync, koji pacman ne može koristiti)"
+
+msgid "Only mirrors whose last sync is at most this many hours ago (0-8760, default: 24)"
+msgstr "Samo zrcala čija je posljednja sinkronizacija bila prije najviše ovoliko sati (0-8760, zadano: 24)"
+
+msgid "Only mirrors that are at most this many hours behind (0-720)"
+msgstr "Samo zrcala koja kasne najviše ovoliko sati (0-720)"
+
+msgid "How complete a mirror must be at least, in percent (0-100, default: 100)"
+msgstr "Koliko potpuno zrcalo mora najmanje biti, u postocima (0-100, zadano: 100)"
+
+msgid "Only mirrors whose address matches this regular expression"
+msgstr "Samo zrcala čija adresa odgovara ovom regularnom izrazu"
+
+msgid "No mirrors whose address matches this regular expression"
+msgstr "Bez zrcala čija adresa odgovara ovom regularnom izrazu"
+
+msgid "Only mirrors with {version}"
+msgstr "Samo zrcala s {version}"
+
+msgid "Only mirrors with ISO images"
+msgstr "Samo zrcala s ISO slikama"
+
+msgid "Order and number"
+msgstr "Redoslijed i broj"
+
+msgid "Sort by age, rate (tested download speed), score, country, delay, duration (response time) or duration-std (its variation) (default: score)"
+msgstr "Poredaj prema age (posljednja sinkronizacija), rate (izmjerena brzina), score (ocjena), country (država), delay (kašnjenje), duration (vrijeme odziva) ili duration-std (njegovo kolebanje) (zadano: score)"
+
+msgid "Return at most this many mirrors (1-1000)"
+msgstr "Vrati najviše ovoliko zrcala (1-1000)"
+
+msgid "Test the mirrors and keep only this many of the fastest (1-1000)"
+msgstr "Testiraj zrcala i zadrži samo ovoliko najbržih (1-1000)"
+
+msgid "Keep only this many mirrors with the most recent sync (1-1000)"
+msgstr "Zadrži samo ovoliko posljednje sinkroniziranih zrcala (1-1000)"
+
+msgid "Keep only this many mirrors with the best score (1-1000)"
+msgstr "Zadrži samo ovoliko zrcala s najboljom ocjenom (1-1000)"
+
+msgid "How many mirrors to test at the same time (1-100, default: 5)"
+msgstr "Koliko zrcala testirati istodobno (1-100, zadano: 5)"
+
+msgid "Output"
+msgstr "Izlaz"
+
+msgid "Save the mirrorlist to a file instead of printing it"
+msgstr "Spremi popis zrcala u datoteku umjesto ispisa"
+
+msgid "Show the details of each mirror instead of a mirrorlist"
+msgstr "Prikaži pojedinosti svakog zrcala umjesto popisa"
+
+msgid "Print only the mirrorlist and errors"
+msgstr "Ispiši samo popis zrcala i pogreške"
+
+msgid "Report each step on standard error"
+msgstr "Izvijesti o svakom koraku na standardni izlaz za pogreške"
+
+msgid "Network and cache"
+msgstr "Mreža i predmemorija"
+
+msgid "How long to wait for a connection, in seconds (1-300, default: 5)"
+msgstr "Koliko dugo čekati na vezu, u sekundama (1-300, zadano: 5)"
+
+msgid "How long to wait for a download, in seconds (1-600, default: 5)"
+msgstr "Koliko dugo čekati na preuzimanje, u sekundama (1-600, zadano: 5)"
+
+msgid "The HTTPS address of the mirror status (default: {url})"
+msgstr "HTTPS adresa stanja zrcala (zadano: {url})"
+
+msgid "How long the cached mirror status is valid, in seconds (60-86400, default: 300)"
+msgstr "Koliko dugo vrijedi stanje zrcala u predmemoriji, u sekundama (60-86400, zadano: 300)"
+
+msgid "Show what is in the cache and exit"
+msgstr "Prikaži sadržaj predmemorije i završi"
+
+msgid "Delete the cache and exit"
+msgstr "Izbriši predmemoriju i završi"
+
+msgid "Options"
+msgstr "Opcije"
+
+msgid "Read the options from this file instead of the usual ones"
+msgstr "Pročitaj opcije iz ove datoteke umjesto iz uobičajene"
+
+msgid "Read no configuration file"
+msgstr "Ne čitaj konfiguracijsku datoteku"
+
+msgid "Print this help"
+msgstr "Ispiši ovu pomoć"
+
+msgid "Print the version"
+msgstr "Ispiši verziju"
+
+msgid "--help, --version, --config, --no-config, --cache-info and --clear-cache work only on the command line"
+msgstr "--help, --version, --config, --no-config, --cache-info i --clear-cache rade samo u naredbenom retku"
+
+msgid "A quote does not end"
+msgstr "Navodnik nije zatvoren"
+
+msgid "Line {line}: {error}"
+msgstr "Redak {line}: {error}"
+
+msgid "The configuration file {path} cannot be used: {error}"
+msgstr "Konfiguracijska datoteka {path} ne može se koristiti: {error}"
+
+msgid "Network error: {error}"
+msgstr "Mrežna pogreška: {error}"
+
+msgid "File error: {error}"
+msgstr "Pogreška datoteke: {error}"
+
+msgid "Invalid regular expression '{pattern}': {error}"
+msgstr "Neispravan regularni izraz „{pattern}”: {error}"
+
+msgid "The clock of the computer is wrong: {error}"
+msgstr "Sat računala nije točan: {error}"
+
+msgid "Invalid JSON: {error}"
+msgstr "Neispravan JSON: {error}"
+
+msgid "It is a symbolic link in a directory where everybody can write"
+msgstr "To je simbolička poveznica u direktoriju u koji svatko može pisati"
+
+msgid "The address of the mirror status must start with https://"
+msgstr "Adresa stanja zrcala mora počinjati s https://"
+
+msgid "{option} must be between {min} and {max}"
+msgstr "{option} mora biti između {min} i {max}"
+
+msgid "'{value}' is not possible for {option}, only: {values}"
+msgstr "„{value}” nije moguće za {option}, samo: {values}"
+
+msgid "--save needs the name of a file"
+msgstr "--save treba naziv datoteke"
+
+msgid "The directory {path} does not exist"
+msgstr "Direktorij {path} ne postoji"
+
+msgid "The file {path} is read-only"
+msgstr "Datoteka {path} je samo za čitanje"
+
+msgid "There is no mirror in '{country}', --list-countries shows all countries"
+msgstr "U „{country}” nema zrcala, --list-countries prikazuje sve države"
+
+msgid "{error}. The mirror status from {hours} h ago is used instead."
+msgstr "{error}. Umjesto toga koristi se stanje zrcala od prije {hours} h."
+
+msgid "Warning"
+msgstr "Upozorenje"
+
+msgid "The answer of the server has no mirrors"
+msgstr "Odgovor poslužitelja ne sadrži zrcala"
+
+msgid "The answer of the server is too large"
+msgstr "Odgovor poslužitelja je prevelik"
+
+msgid "Testing mirrors..."
+msgstr "Testiranje zrcala…"
+
+msgid "None of the {count} mirrors could be tested"
+msgstr "Nijedno od {count} zrcala nije bilo moguće testirati"
+
+msgid "The previous list is in {path}"
+msgstr "Prethodni popis nalazi se u {path}"
+
+msgid "Unknown"
+msgstr "Nepoznato"
+
+msgid "Yes"
+msgstr "Da"
+
+msgid "No"
+msgstr "Ne"
+
+msgid "Protocol"
+msgstr "Protokol"
+
+msgid "Country"
+msgstr "Država"
+
+msgid "{hours} h ago"
+msgstr "prije {hours} h"
+
+msgid "Last sync"
+msgstr "Posljednja sinkronizacija"
+
+msgid "Completion"
+msgstr "Potpunost"
+
+msgid "Delay"
+msgstr "Kašnjenje"
+
+msgid "Score"
+msgstr "Ocjena"
+
+msgid "Active"
+msgstr "Aktivno"
+
+msgid "ISO images"
+msgstr "ISO slike"
+
+msgid "Average response time"
+msgstr "Prosječno vrijeme odziva"
+
+msgid "Variation of the response time"
+msgstr "Kolebanje vremena odziva"
+
+msgid "Details"
+msgstr "Pojedinosti"
+
+msgid "Mirrors"
+msgstr "Zrcala"
+
+msgid "Cache deleted"
+msgstr "Predmemorija je izbrisana"
+
+msgid "Size"
+msgstr "Veličina"
+
+msgid "Age"
+msgstr "Starost"
+
+msgid "Version"
+msgstr "Verzija"
+
+msgid "No cache found"
+msgstr "Predmemorija nije pronađena"
+
+msgid "The server did not answer in time, --connection-timeout and --download-timeout give it more"
+msgstr "Poslužitelj nije odgovorio na vrijeme, --connection-timeout i --download-timeout daju mu više vremena"
+
+msgid "Error"
+msgstr "Pogreška"
+
+msgid "No mirror matches the options, {path} is unchanged"
+msgstr "Nijedno zrcalo ne odgovara opcijama, {path} ostaje nepromijenjen"
+
+msgid "Saved {count} of {matching} matching mirrors to {path}"
+msgstr "Spremljeno {count} od {matching} odgovarajućih zrcala u {path}"
+
+msgid "No mirror matches the options"
+msgstr "Nijedno zrcalo ne odgovara opcijama"

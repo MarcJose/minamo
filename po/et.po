@@ -1,0 +1,303 @@
+# SPDX-FileCopyrightText: 2026 Marc Jose <marc@hahn-jose.de>
+# SPDX-License-Identifier: MIT
+#
+# Translated by machine. No speaker of the language has reviewed the texts yet: corrections
+# are welcome, see "Translations" in CONTRIBUTING.md.
+msgid ""
+msgstr ""
+"Project-Id-Version: minamo\n"
+"PO-Revision-Date: 2026-12-22 00:00+0100\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Estonian\n"
+"Language: et\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Neither XDG_CACHE_HOME nor HOME is set, so there is no place for the cache"
+msgstr "XDG_CACHE_HOME ega HOME pole määratud, seega pole vahemälu jaoks kohta"
+
+msgid "Cannot create the directory {path}: {error}"
+msgstr "Kataloogi {path} ei saa luua: {error}"
+
+msgid "Cannot read {path}: {error}"
+msgstr "Faili {path} ei saa lugeda: {error}"
+
+msgid "The cache {path} is damaged; minamo --clear-cache deletes it: {error}"
+msgstr "Vahemälu {path} on rikutud; minamo --clear-cache kustutab selle: {error}"
+
+msgid "Cannot write {path}: {error}"
+msgstr "Faili {path} ei saa kirjutada: {error}"
+
+msgid "Cannot delete {path}: {error}"
+msgstr "Faili {path} ei saa kustutada: {error}"
+
+msgid "Usage"
+msgstr "Kasutamine"
+
+msgid "Examples"
+msgstr "Näited"
+
+msgid "The ten fastest HTTPS mirrors in Germany that synchronized in the last 12 hours"
+msgstr "Saksamaa kümme kiireimat HTTPS-peegelserverit, mis on sünkroonitud viimase 12 tunni jooksul"
+
+msgid "Save a mirrorlist for pacman"
+msgstr "Salvesta pacmani jaoks peegelserverite loend"
+
+msgid "Show the countries and how many mirrors each has"
+msgstr "Näita riike ja nende peegelserverite arvu"
+
+msgid "Retrieve and filter a list of the latest Arch Linux mirrors"
+msgstr "Hangib ja filtreerib Arch Linuxi ajakohaste peegelserverite loendi"
+
+msgid "Filter"
+msgstr "Filtrid"
+
+msgid "Only mirrors in this country, by name or code; can be repeated"
+msgstr "Ainult selle riigi peegelserverid, nime või koodi järgi; võib korrata"
+
+msgid "Only these protocols: http, https, ftp or rsync; can be repeated (default: all but rsync, which pacman cannot use)"
+msgstr "Ainult need protokollid: http, https, ftp või rsync; võib korrata (vaikimisi: kõik peale rsynci, mida pacman ei saa kasutada)"
+
+msgid "Only mirrors whose last sync is at most this many hours ago (0-8760, default: 24)"
+msgstr "Ainult peegelserverid, mille viimasest sünkroonimisest on kuni nii mitu tundi (0-8760, vaikimisi: 24)"
+
+msgid "Only mirrors that are at most this many hours behind (0-720)"
+msgstr "Ainult peegelserverid, mis on maas kuni nii mitu tundi (0-720)"
+
+msgid "How complete a mirror must be at least, in percent (0-100, default: 100)"
+msgstr "Kui täielik peab peegelserver vähemalt olema, protsentides (0-100, vaikimisi: 100)"
+
+msgid "Only mirrors whose address matches this regular expression"
+msgstr "Ainult peegelserverid, mille aadress vastab sellele regulaaravaldisele"
+
+msgid "No mirrors whose address matches this regular expression"
+msgstr "Mitte ühtegi peegelserverit, mille aadress vastab sellele regulaaravaldisele"
+
+msgid "Only mirrors with {version}"
+msgstr "Ainult peegelserverid, millel on {version}"
+
+msgid "Only mirrors with ISO images"
+msgstr "Ainult ISO-tõmmistega peegelserverid"
+
+msgid "Order and number"
+msgstr "Järjestus ja arv"
+
+msgid "Sort by age, rate (tested download speed), score, country, delay, duration (response time) or duration-std (its variation) (default: score)"
+msgstr "Sortimisalus: age (viimane sünkroonimine), rate (mõõdetud kiirus), score (hinne), country (riik), delay (viivitus), duration (vastuse aeg) või duration-std (selle kõikumine) (vaikimisi: score)"
+
+msgid "Return at most this many mirrors (1-1000)"
+msgstr "Tagasta kuni nii mitu peegelserverit (1-1000)"
+
+msgid "Test the mirrors and keep only this many of the fastest (1-1000)"
+msgstr "Testi peegelservereid ja jäta alles ainult nii mitu kiireimat (1-1000)"
+
+msgid "Keep only this many mirrors with the most recent sync (1-1000)"
+msgstr "Jäta alles ainult nii mitu viimati sünkroonitud peegelserverit (1-1000)"
+
+msgid "Keep only this many mirrors with the best score (1-1000)"
+msgstr "Jäta alles ainult nii mitu parima hindega peegelserverit (1-1000)"
+
+msgid "How many mirrors to test at the same time (1-100, default: 5)"
+msgstr "Mitut peegelserverit korraga testitakse (1-100, vaikimisi: 5)"
+
+msgid "Output"
+msgstr "Väljund"
+
+msgid "Save the mirrorlist to a file instead of printing it"
+msgstr "Salvesta peegelserverite loend faili, selle asemel et see väljastada"
+
+msgid "Show the details of each mirror instead of a mirrorlist"
+msgstr "Näita loendi asemel iga peegelserveri üksikasju"
+
+msgid "Print only the mirrorlist and errors"
+msgstr "Väljasta ainult peegelserverite loend ja vead"
+
+msgid "Report each step on standard error"
+msgstr "Teata igast sammust standardveaväljundis"
+
+msgid "Network and cache"
+msgstr "Võrk ja vahemälu"
+
+msgid "How long to wait for a connection, in seconds (1-300, default: 5)"
+msgstr "Kui kaua oodatakse ühendust, sekundites (1-300, vaikimisi: 5)"
+
+msgid "How long to wait for a download, in seconds (1-600, default: 5)"
+msgstr "Kui kaua oodatakse allalaadimist, sekundites (1-600, vaikimisi: 5)"
+
+msgid "The HTTPS address of the mirror status (default: {url})"
+msgstr "Peegelserverite oleku HTTPS-aadress (vaikimisi: {url})"
+
+msgid "How long the cached mirror status is valid, in seconds (60-86400, default: 300)"
+msgstr "Kui kaua vahemälus olev peegelserverite olek kehtib, sekundites (60-86400, vaikimisi: 300)"
+
+msgid "Show what is in the cache and exit"
+msgstr "Näita vahemälu sisu ja välju"
+
+msgid "Delete the cache and exit"
+msgstr "Kustuta vahemälu ja välju"
+
+msgid "Options"
+msgstr "Valikud"
+
+msgid "Read the options from this file instead of the usual ones"
+msgstr "Loe valikud sellest failist, mitte tavalisest"
+
+msgid "Read no configuration file"
+msgstr "Ära loe seadistusfaili"
+
+msgid "Print this help"
+msgstr "Väljasta see abiteave"
+
+msgid "Print the version"
+msgstr "Väljasta versioon"
+
+msgid "--help, --version, --config, --no-config, --cache-info and --clear-cache work only on the command line"
+msgstr "--help, --version, --config, --no-config, --cache-info ja --clear-cache töötavad ainult käsureal"
+
+msgid "A quote does not end"
+msgstr "Jutumärk on sulgemata"
+
+msgid "Line {line}: {error}"
+msgstr "Rida {line}: {error}"
+
+msgid "The configuration file {path} cannot be used: {error}"
+msgstr "Seadistusfaili {path} ei saa kasutada: {error}"
+
+msgid "Network error: {error}"
+msgstr "Võrguviga: {error}"
+
+msgid "File error: {error}"
+msgstr "Faili viga: {error}"
+
+msgid "Invalid regular expression '{pattern}': {error}"
+msgstr "Vigane regulaaravaldis „{pattern}“: {error}"
+
+msgid "The clock of the computer is wrong: {error}"
+msgstr "Arvuti kell on vale: {error}"
+
+msgid "Invalid JSON: {error}"
+msgstr "Vigane JSON: {error}"
+
+msgid "It is a symbolic link in a directory where everybody can write"
+msgstr "See on sümbollink kataloogis, kuhu kõik saavad kirjutada"
+
+msgid "The address of the mirror status must start with https://"
+msgstr "Peegelserverite oleku aadress peab algama https://"
+
+msgid "{option} must be between {min} and {max}"
+msgstr "{option} peab olema vahemikus {min} kuni {max}"
+
+msgid "'{value}' is not possible for {option}, only: {values}"
+msgstr "„{value}“ ei sobi valikule {option}, ainult: {values}"
+
+msgid "--save needs the name of a file"
+msgstr "--save vajab faili nime"
+
+msgid "The directory {path} does not exist"
+msgstr "Kataloogi {path} pole olemas"
+
+msgid "The file {path} is read-only"
+msgstr "Fail {path} on kirjutuskaitstud"
+
+msgid "There is no mirror in '{country}', --list-countries shows all countries"
+msgstr "Riigis „{country}“ pole ühtegi peegelserverit, --list-countries näitab kõiki riike"
+
+msgid "{error}. The mirror status from {hours} h ago is used instead."
+msgstr "{error}. Selle asemel kasutatakse peegelserverite olekut {hours} h tagusest ajast."
+
+msgid "Warning"
+msgstr "Hoiatus"
+
+msgid "The answer of the server has no mirrors"
+msgstr "Serveri vastuses pole ühtegi peegelserverit"
+
+msgid "The answer of the server is too large"
+msgstr "Serveri vastus on liiga suur"
+
+msgid "Testing mirrors..."
+msgstr "Peegelserverite testimine…"
+
+msgid "None of the {count} mirrors could be tested"
+msgstr "Ühtegi {count} peegelserverist ei saanud testida"
+
+msgid "The previous list is in {path}"
+msgstr "Eelmine loend on siin: {path}"
+
+msgid "Unknown"
+msgstr "Teadmata"
+
+msgid "Yes"
+msgstr "Jah"
+
+msgid "No"
+msgstr "Ei"
+
+msgid "Protocol"
+msgstr "Protokoll"
+
+msgid "Country"
+msgstr "Riik"
+
+msgid "{hours} h ago"
+msgstr "{hours} h tagasi"
+
+msgid "Last sync"
+msgstr "Viimane sünkroonimine"
+
+msgid "Completion"
+msgstr "Täielikkus"
+
+msgid "Delay"
+msgstr "Viivitus"
+
+msgid "Score"
+msgstr "Hinne"
+
+msgid "Active"
+msgstr "Aktiivne"
+
+msgid "ISO images"
+msgstr "ISO-tõmmised"
+
+msgid "Average response time"
+msgstr "Keskmine vastuse aeg"
+
+msgid "Variation of the response time"
+msgstr "Vastuse aja kõikumine"
+
+msgid "Details"
+msgstr "Üksikasjad"
+
+msgid "Mirrors"
+msgstr "Peegelservereid"
+
+msgid "Cache deleted"
+msgstr "Vahemälu on kustutatud"
+
+msgid "Size"
+msgstr "Suurus"
+
+msgid "Age"
+msgstr "Vanus"
+
+msgid "Version"
+msgstr "Versioon"
+
+msgid "No cache found"
+msgstr "Vahemälu ei leitud"
+
+msgid "The server did not answer in time, --connection-timeout and --download-timeout give it more"
+msgstr "Server ei vastanud õigel ajal, --connection-timeout ja --download-timeout annavad talle rohkem aega"
+
+msgid "Error"
+msgstr "Viga"
+
+msgid "No mirror matches the options, {path} is unchanged"
+msgstr "Ükski peegelserver ei vasta valikutele, {path} jääb muutmata"
+
+msgid "Saved {count} of {matching} matching mirrors to {path}"
+msgstr "{matching} sobivast peegelserverist {count} salvestati faili {path}"
+
+msgid "No mirror matches the options"
+msgstr "Ükski peegelserver ei vasta valikutele"

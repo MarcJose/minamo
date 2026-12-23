@@ -1,0 +1,303 @@
+# SPDX-FileCopyrightText: 2026 Marc Jose <marc@hahn-jose.de>
+# SPDX-License-Identifier: MIT
+#
+# Translated by machine. No speaker of the language has reviewed the texts yet: corrections
+# are welcome, see "Translations" in CONTRIBUTING.md.
+msgid ""
+msgstr ""
+"Project-Id-Version: minamo\n"
+"PO-Revision-Date: 2026-12-22 00:00+0100\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Slovak\n"
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Neither XDG_CACHE_HOME nor HOME is set, so there is no place for the cache"
+msgstr "Nie je nastavené XDG_CACHE_HOME ani HOME, takže pre vyrovnávaciu pamäť nie je miesto"
+
+msgid "Cannot create the directory {path}: {error}"
+msgstr "Adresár {path} sa nedá vytvoriť: {error}"
+
+msgid "Cannot read {path}: {error}"
+msgstr "{path} sa nedá prečítať: {error}"
+
+msgid "The cache {path} is damaged; minamo --clear-cache deletes it: {error}"
+msgstr "Vyrovnávacia pamäť {path} je poškodená; minamo --clear-cache ju odstráni: {error}"
+
+msgid "Cannot write {path}: {error}"
+msgstr "{path} sa nedá zapísať: {error}"
+
+msgid "Cannot delete {path}: {error}"
+msgstr "{path} sa nedá odstrániť: {error}"
+
+msgid "Usage"
+msgstr "Použitie"
+
+msgid "Examples"
+msgstr "Príklady"
+
+msgid "The ten fastest HTTPS mirrors in Germany that synchronized in the last 12 hours"
+msgstr "Desať najrýchlejších zrkadiel HTTPS v Nemecku synchronizovaných za posledných 12 hodín"
+
+msgid "Save a mirrorlist for pacman"
+msgstr "Uložiť zoznam zrkadiel pre pacman"
+
+msgid "Show the countries and how many mirrors each has"
+msgstr "Zobraziť krajiny a počet ich zrkadiel"
+
+msgid "Retrieve and filter a list of the latest Arch Linux mirrors"
+msgstr "Získa a filtruje zoznam aktuálnych zrkadiel Arch Linuxu"
+
+msgid "Filter"
+msgstr "Filtre"
+
+msgid "Only mirrors in this country, by name or code; can be repeated"
+msgstr "Iba zrkadlá v tejto krajine, podľa názvu alebo kódu; dá sa opakovať"
+
+msgid "Only these protocols: http, https, ftp or rsync; can be repeated (default: all but rsync, which pacman cannot use)"
+msgstr "Iba tieto protokoly: http, https, ftp alebo rsync; dá sa opakovať (predvolené: všetky okrem rsync, ktorý pacman nevie použiť)"
+
+msgid "Only mirrors whose last sync is at most this many hours ago (0-8760, default: 24)"
+msgstr "Iba zrkadlá, ktorých posledná synchronizácia prebehla najviac pred toľkými hodinami (0-8760, predvolené: 24)"
+
+msgid "Only mirrors that are at most this many hours behind (0-720)"
+msgstr "Iba zrkadlá oneskorené najviac o toľko hodín (0-720)"
+
+msgid "How complete a mirror must be at least, in percent (0-100, default: 100)"
+msgstr "Aké úplné musí zrkadlo aspoň byť, v percentách (0-100, predvolené: 100)"
+
+msgid "Only mirrors whose address matches this regular expression"
+msgstr "Iba zrkadlá, ktorých adresa zodpovedá tomuto regulárnemu výrazu"
+
+msgid "No mirrors whose address matches this regular expression"
+msgstr "Žiadne zrkadlá, ktorých adresa zodpovedá tomuto regulárnemu výrazu"
+
+msgid "Only mirrors with {version}"
+msgstr "Iba zrkadlá s {version}"
+
+msgid "Only mirrors with ISO images"
+msgstr "Iba zrkadlá s obrazmi ISO"
+
+msgid "Order and number"
+msgstr "Poradie a počet"
+
+msgid "Sort by age, rate (tested download speed), score, country, delay, duration (response time) or duration-std (its variation) (default: score)"
+msgstr "Zoradiť podľa age (posledná synchronizácia), rate (zmeraná rýchlosť), score (hodnotenie), country (krajina), delay (oneskorenie), duration (čas odozvy) alebo duration-std (jeho kolísanie) (predvolené: score)"
+
+msgid "Return at most this many mirrors (1-1000)"
+msgstr "Vrátiť najviac toľko zrkadiel (1-1000)"
+
+msgid "Test the mirrors and keep only this many of the fastest (1-1000)"
+msgstr "Otestovať zrkadlá a ponechať iba toľko najrýchlejších (1-1000)"
+
+msgid "Keep only this many mirrors with the most recent sync (1-1000)"
+msgstr "Ponechať iba toľko naposledy synchronizovaných zrkadiel (1-1000)"
+
+msgid "Keep only this many mirrors with the best score (1-1000)"
+msgstr "Ponechať iba toľko zrkadiel s najlepším hodnotením (1-1000)"
+
+msgid "How many mirrors to test at the same time (1-100, default: 5)"
+msgstr "Koľko zrkadiel testovať naraz (1-100, predvolené: 5)"
+
+msgid "Output"
+msgstr "Výstup"
+
+msgid "Save the mirrorlist to a file instead of printing it"
+msgstr "Uložiť zoznam zrkadiel do súboru namiesto vypísania"
+
+msgid "Show the details of each mirror instead of a mirrorlist"
+msgstr "Zobraziť podrobnosti každého zrkadla namiesto zoznamu"
+
+msgid "Print only the mirrorlist and errors"
+msgstr "Vypísať iba zoznam zrkadiel a chyby"
+
+msgid "Report each step on standard error"
+msgstr "Hlásiť každý krok na štandardný chybový výstup"
+
+msgid "Network and cache"
+msgstr "Sieť a vyrovnávacia pamäť"
+
+msgid "How long to wait for a connection, in seconds (1-300, default: 5)"
+msgstr "Ako dlho čakať na spojenie, v sekundách (1-300, predvolené: 5)"
+
+msgid "How long to wait for a download, in seconds (1-600, default: 5)"
+msgstr "Ako dlho čakať na stiahnutie, v sekundách (1-600, predvolené: 5)"
+
+msgid "The HTTPS address of the mirror status (default: {url})"
+msgstr "Adresa HTTPS stavu zrkadiel (predvolená: {url})"
+
+msgid "How long the cached mirror status is valid, in seconds (60-86400, default: 300)"
+msgstr "Ako dlho platí stav zrkadiel vo vyrovnávacej pamäti, v sekundách (60-86400, predvolené: 300)"
+
+msgid "Show what is in the cache and exit"
+msgstr "Zobraziť obsah vyrovnávacej pamäte a skončiť"
+
+msgid "Delete the cache and exit"
+msgstr "Odstrániť vyrovnávaciu pamäť a skončiť"
+
+msgid "Options"
+msgstr "Voľby"
+
+msgid "Read the options from this file instead of the usual ones"
+msgstr "Načítať voľby z tohto súboru namiesto zvyčajného"
+
+msgid "Read no configuration file"
+msgstr "Nenačítať žiadny konfiguračný súbor"
+
+msgid "Print this help"
+msgstr "Vypísať tohto pomocníka"
+
+msgid "Print the version"
+msgstr "Vypísať verziu"
+
+msgid "--help, --version, --config, --no-config, --cache-info and --clear-cache work only on the command line"
+msgstr "--help, --version, --config, --no-config, --cache-info a --clear-cache fungujú len na príkazovom riadku"
+
+msgid "A quote does not end"
+msgstr "Úvodzovka nie je uzavretá"
+
+msgid "Line {line}: {error}"
+msgstr "Riadok {line}: {error}"
+
+msgid "The configuration file {path} cannot be used: {error}"
+msgstr "Konfiguračný súbor {path} sa nedá použiť: {error}"
+
+msgid "Network error: {error}"
+msgstr "Chyba siete: {error}"
+
+msgid "File error: {error}"
+msgstr "Chyba súboru: {error}"
+
+msgid "Invalid regular expression '{pattern}': {error}"
+msgstr "Neplatný regulárny výraz „{pattern}“: {error}"
+
+msgid "The clock of the computer is wrong: {error}"
+msgstr "Hodiny počítača idú zle: {error}"
+
+msgid "Invalid JSON: {error}"
+msgstr "Neplatný JSON: {error}"
+
+msgid "It is a symbolic link in a directory where everybody can write"
+msgstr "Je to symbolický odkaz v adresári, do ktorého môže zapisovať každý"
+
+msgid "The address of the mirror status must start with https://"
+msgstr "Adresa stavu zrkadiel sa musí začínať na https://"
+
+msgid "{option} must be between {min} and {max}"
+msgstr "{option} musí byť medzi {min} a {max}"
+
+msgid "'{value}' is not possible for {option}, only: {values}"
+msgstr "„{value}“ nie je možné pre {option}, iba: {values}"
+
+msgid "--save needs the name of a file"
+msgstr "--save potrebuje názov súboru"
+
+msgid "The directory {path} does not exist"
+msgstr "Adresár {path} neexistuje"
+
+msgid "The file {path} is read-only"
+msgstr "Súbor {path} je iba na čítanie"
+
+msgid "There is no mirror in '{country}', --list-countries shows all countries"
+msgstr "V „{country}“ nie je žiadne zrkadlo, --list-countries ukáže všetky krajiny"
+
+msgid "{error}. The mirror status from {hours} h ago is used instead."
+msgstr "{error}. Namiesto toho sa použije stav zrkadiel starý {hours} h."
+
+msgid "Warning"
+msgstr "Varovanie"
+
+msgid "The answer of the server has no mirrors"
+msgstr "Odpoveď servera neobsahuje žiadne zrkadlá"
+
+msgid "The answer of the server is too large"
+msgstr "Odpoveď servera je príliš veľká"
+
+msgid "Testing mirrors..."
+msgstr "Testujú sa zrkadlá…"
+
+msgid "None of the {count} mirrors could be tested"
+msgstr "Žiadne z {count} zrkadiel sa nepodarilo otestovať"
+
+msgid "The previous list is in {path}"
+msgstr "Predchádzajúci zoznam je v {path}"
+
+msgid "Unknown"
+msgstr "Neznáme"
+
+msgid "Yes"
+msgstr "Áno"
+
+msgid "No"
+msgstr "Nie"
+
+msgid "Protocol"
+msgstr "Protokol"
+
+msgid "Country"
+msgstr "Krajina"
+
+msgid "{hours} h ago"
+msgstr "pred {hours} h"
+
+msgid "Last sync"
+msgstr "Posledná synchronizácia"
+
+msgid "Completion"
+msgstr "Úplnosť"
+
+msgid "Delay"
+msgstr "Oneskorenie"
+
+msgid "Score"
+msgstr "Hodnotenie"
+
+msgid "Active"
+msgstr "Aktívne"
+
+msgid "ISO images"
+msgstr "Obrazy ISO"
+
+msgid "Average response time"
+msgstr "Priemerný čas odozvy"
+
+msgid "Variation of the response time"
+msgstr "Kolísanie času odozvy"
+
+msgid "Details"
+msgstr "Podrobnosti"
+
+msgid "Mirrors"
+msgstr "Zrkadlá"
+
+msgid "Cache deleted"
+msgstr "Vyrovnávacia pamäť odstránená"
+
+msgid "Size"
+msgstr "Veľkosť"
+
+msgid "Age"
+msgstr "Vek"
+
+msgid "Version"
+msgstr "Verzia"
+
+msgid "No cache found"
+msgstr "Vyrovnávacia pamäť sa nenašla"
+
+msgid "The server did not answer in time, --connection-timeout and --download-timeout give it more"
+msgstr "Server neodpovedal včas, --connection-timeout a --download-timeout mu dajú viac času"
+
+msgid "Error"
+msgstr "Chyba"
+
+msgid "No mirror matches the options, {path} is unchanged"
+msgstr "Voľbám nezodpovedá žiadne zrkadlo, {path} zostáva nezmenený"
+
+msgid "Saved {count} of {matching} matching mirrors to {path}"
+msgstr "Uložených {count} z {matching} zodpovedajúcich zrkadiel do {path}"
+
+msgid "No mirror matches the options"
+msgstr "Voľbám nezodpovedá žiadne zrkadlo"

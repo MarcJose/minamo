@@ -1,0 +1,44 @@
+# SPDX-FileCopyrightText: 2026 Marc Jose <marc@hahn-jose.de>
+# SPDX-License-Identifier: MIT
+
+# Coverage-guided fuzzing of what reads foreign input, with cargo-fuzz; see tools/fuzz.sh.
+# A workspace of its own: libfuzzer-sys needs nightly and stays out of the build and the lock
+# file of minamo.
+[package]
+name = "minamo-fuzz"
+version = "0.0.0"
+edition = "2024"
+license = "MIT"
+publish = false
+
+[package.metadata]
+cargo-fuzz = true
+
+[workspace]
+
+[dependencies]
+clap = "4.5"
+libfuzzer-sys = "0.4"
+minamo = { path = ".." }
+serde_json = "1.0"
+
+[[bin]]
+name = "cache"
+path = "fuzz_targets/cache.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "config"
+path = "fuzz_targets/config.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "status"
+path = "fuzz_targets/status.rs"
+test = false
+doc = false
+bench = false

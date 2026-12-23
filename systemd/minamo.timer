@@ -1,0 +1,21 @@
+# SPDX-FileCopyrightText: 2025 Marc Jose <marc@hahn-jose.de>
+# SPDX-License-Identifier: MIT
+
+[Unit]
+Description=Update Arch Linux mirrors weekly
+Documentation=man:minamo(1)
+
+[Timer]
+# Once a week, or within the next hour that the computer is on
+OnCalendar=weekly
+Persistent=yes
+
+# Not everybody at the same time. The delay also counts after a missed run, so a long one could keep
+# a computer that is never on for long from ever updating
+RandomizedDelaySec=1h
+
+# Prevent running if system was suspended
+WakeSystem=no
+
+[Install]
+WantedBy=timers.target

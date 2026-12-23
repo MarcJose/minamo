@@ -1,0 +1,303 @@
+# SPDX-FileCopyrightText: 2026 Marc Jose <marc@hahn-jose.de>
+# SPDX-License-Identifier: MIT
+#
+# Translated by machine. No speaker of the language has reviewed the texts yet: corrections
+# are welcome, see "Translations" in CONTRIBUTING.md.
+msgid ""
+msgstr ""
+"Project-Id-Version: minamo\n"
+"PO-Revision-Date: 2026-12-22 00:00+0100\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Maltese\n"
+"Language: mt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Neither XDG_CACHE_HOME nor HOME is set, so there is no place for the cache"
+msgstr "La XDG_CACHE_HOME u lanqas HOME ma huma ssettjati, għalhekk m’hemmx post għall-cache"
+
+msgid "Cannot create the directory {path}: {error}"
+msgstr "Id-direttorju {path} ma jistax jinħoloq: {error}"
+
+msgid "Cannot read {path}: {error}"
+msgstr "{path} ma jistax jinqara: {error}"
+
+msgid "The cache {path} is damaged; minamo --clear-cache deletes it: {error}"
+msgstr "Il-cache {path} hija korrotta; minamo --clear-cache iħassarha: {error}"
+
+msgid "Cannot write {path}: {error}"
+msgstr "{path} ma jistax jinkiteb: {error}"
+
+msgid "Cannot delete {path}: {error}"
+msgstr "{path} ma jistax jitħassar: {error}"
+
+msgid "Usage"
+msgstr "Użu"
+
+msgid "Examples"
+msgstr "Eżempji"
+
+msgid "The ten fastest HTTPS mirrors in Germany that synchronized in the last 12 hours"
+msgstr "L-aktar għaxar mirja HTTPS veloċi fil-Ġermanja li ġew sinkronizzati fl-aħħar 12-il siegħa"
+
+msgid "Save a mirrorlist for pacman"
+msgstr "Issejvja lista ta’ mirja għal pacman"
+
+msgid "Show the countries and how many mirrors each has"
+msgstr "Uri l-pajjiżi u kemm għandu mirja kull wieħed"
+
+msgid "Retrieve and filter a list of the latest Arch Linux mirrors"
+msgstr "Iġib u jiffiltra lista tal-mirja aġġornati ta’ Arch Linux"
+
+msgid "Filter"
+msgstr "Filtri"
+
+msgid "Only mirrors in this country, by name or code; can be repeated"
+msgstr "Mirja biss f’dan il-pajjiż, bl-isem jew bil-kodiċi; jista’ jiġi ripetut"
+
+msgid "Only these protocols: http, https, ftp or rsync; can be repeated (default: all but rsync, which pacman cannot use)"
+msgstr "Dawn il-protokolli biss: http, https, ftp jew rsync; jista’ jiġi ripetut (awtomatiku: kollha ħlief rsync, li pacman ma jistax juża)"
+
+msgid "Only mirrors whose last sync is at most this many hours ago (0-8760, default: 24)"
+msgstr "Mirja biss li l-aħħar sinkronizzazzjoni tagħhom kienet l-aktar daqshekk sigħat ilu (0-8760, awtomatiku: 24)"
+
+msgid "Only mirrors that are at most this many hours behind (0-720)"
+msgstr "Mirja biss li huma lura l-aktar b’daqshekk sigħat (0-720)"
+
+msgid "How complete a mirror must be at least, in percent (0-100, default: 100)"
+msgstr "Kemm trid tkun kompluta mera mill-inqas, f’perċentwal (0-100, awtomatiku: 100)"
+
+msgid "Only mirrors whose address matches this regular expression"
+msgstr "Mirja biss li l-indirizz tagħhom jaqbel ma’ din l-espressjoni regolari"
+
+msgid "No mirrors whose address matches this regular expression"
+msgstr "L-ebda mera li l-indirizz tagħha jaqbel ma’ din l-espressjoni regolari"
+
+msgid "Only mirrors with {version}"
+msgstr "Mirja biss b’{version}"
+
+msgid "Only mirrors with ISO images"
+msgstr "Mirja biss b’immaġnijiet ISO"
+
+msgid "Order and number"
+msgstr "Ordni u għadd"
+
+msgid "Sort by age, rate (tested download speed), score, country, delay, duration (response time) or duration-std (its variation) (default: score)"
+msgstr "Issortja skont age (l-aħħar sinkronizzazzjoni), rate (il-veloċità mkejla), score (punteġġ), country (pajjiż), delay (dewmien), duration (ħin tar-rispons) jew duration-std (il-varjazzjoni tiegħu) (awtomatiku: score)"
+
+msgid "Return at most this many mirrors (1-1000)"
+msgstr "Agħti lura l-aktar daqshekk mirja (1-1000)"
+
+msgid "Test the mirrors and keep only this many of the fastest (1-1000)"
+msgstr "Ittestja l-mirja u żomm biss daqshekk mill-aktar veloċi (1-1000)"
+
+msgid "Keep only this many mirrors with the most recent sync (1-1000)"
+msgstr "Żomm biss daqshekk mirja bl-aktar sinkronizzazzjoni reċenti (1-1000)"
+
+msgid "Keep only this many mirrors with the best score (1-1000)"
+msgstr "Żomm biss daqshekk mirja bl-aħjar punteġġ (1-1000)"
+
+msgid "How many mirrors to test at the same time (1-100, default: 5)"
+msgstr "Kemm mirja jiġu ttestjati fl-istess ħin (1-100, awtomatiku: 5)"
+
+msgid "Output"
+msgstr "Output"
+
+msgid "Save the mirrorlist to a file instead of printing it"
+msgstr "Issejvja l-lista ta’ mirja f’fajl minflok turiha"
+
+msgid "Show the details of each mirror instead of a mirrorlist"
+msgstr "Uri d-dettalji ta’ kull mera minflok lista"
+
+msgid "Print only the mirrorlist and errors"
+msgstr "Uri biss il-lista ta’ mirja u l-iżbalji"
+
+msgid "Report each step on standard error"
+msgstr "Irrapporta kull pass fuq l-output standard tal-iżbalji"
+
+msgid "Network and cache"
+msgstr "Network u cache"
+
+msgid "How long to wait for a connection, in seconds (1-300, default: 5)"
+msgstr "Kemm tistenna għal konnessjoni, f’sekondi (1-300, awtomatiku: 5)"
+
+msgid "How long to wait for a download, in seconds (1-600, default: 5)"
+msgstr "Kemm tistenna għal tniżżil, f’sekondi (1-600, awtomatiku: 5)"
+
+msgid "The HTTPS address of the mirror status (default: {url})"
+msgstr "L-indirizz HTTPS tal-istat tal-mirja (awtomatiku: {url})"
+
+msgid "How long the cached mirror status is valid, in seconds (60-86400, default: 300)"
+msgstr "Kemm idum validu l-istat tal-mirja fil-cache, f’sekondi (60-86400, awtomatiku: 300)"
+
+msgid "Show what is in the cache and exit"
+msgstr "Uri x’hemm fil-cache u oħroġ"
+
+msgid "Delete the cache and exit"
+msgstr "Ħassar il-cache u oħroġ"
+
+msgid "Options"
+msgstr "Għażliet"
+
+msgid "Read the options from this file instead of the usual ones"
+msgstr "Aqra l-għażliet minn dan il-fajl minflok minn dak tas-soltu"
+
+msgid "Read no configuration file"
+msgstr "Taqra l-ebda fajl tal-konfigurazzjoni"
+
+msgid "Print this help"
+msgstr "Uri din l-għajnuna"
+
+msgid "Print the version"
+msgstr "Uri l-verżjoni"
+
+msgid "--help, --version, --config, --no-config, --cache-info and --clear-cache work only on the command line"
+msgstr "--help, --version, --config, --no-config, --cache-info u --clear-cache jaħdmu biss fil-linja tal-kmand"
+
+msgid "A quote does not end"
+msgstr "Virgoletta mhix magħluqa"
+
+msgid "Line {line}: {error}"
+msgstr "Linja {line}: {error}"
+
+msgid "The configuration file {path} cannot be used: {error}"
+msgstr "Il-fajl tal-konfigurazzjoni {path} ma jistax jintuża: {error}"
+
+msgid "Network error: {error}"
+msgstr "Żball tan-network: {error}"
+
+msgid "File error: {error}"
+msgstr "Żball tal-fajl: {error}"
+
+msgid "Invalid regular expression '{pattern}': {error}"
+msgstr "Espressjoni regolari “{pattern}” mhux valida: {error}"
+
+msgid "The clock of the computer is wrong: {error}"
+msgstr "L-arloġġ tal-kompjuter hu ħażin: {error}"
+
+msgid "Invalid JSON: {error}"
+msgstr "JSON mhux validu: {error}"
+
+msgid "It is a symbolic link in a directory where everybody can write"
+msgstr "Hija rabta simbolika f’direttorju fejn kulħadd jista’ jikteb"
+
+msgid "The address of the mirror status must start with https://"
+msgstr "L-indirizz tal-istat tal-mirja jrid jibda b’https://"
+
+msgid "{option} must be between {min} and {max}"
+msgstr "{option} irid ikun bejn {min} u {max}"
+
+msgid "'{value}' is not possible for {option}, only: {values}"
+msgstr "“{value}” mhux possibbli għal {option}, biss: {values}"
+
+msgid "--save needs the name of a file"
+msgstr "--save jeħtieġ l-isem ta’ fajl"
+
+msgid "The directory {path} does not exist"
+msgstr "Id-direttorju {path} ma jeżistix"
+
+msgid "The file {path} is read-only"
+msgstr "Il-fajl {path} jista’ jinqara biss"
+
+msgid "There is no mirror in '{country}', --list-countries shows all countries"
+msgstr "M’hemm l-ebda mera f’'{country}', --list-countries juri l-pajjiżi kollha"
+
+msgid "{error}. The mirror status from {hours} h ago is used instead."
+msgstr "{error}. Minflok jintuża l-istat tal-mirja ta’ {hours} s ilu."
+
+msgid "Warning"
+msgstr "Twissija"
+
+msgid "The answer of the server has no mirrors"
+msgstr "Ir-risposta tas-server m’għandhiex mirja"
+
+msgid "The answer of the server is too large"
+msgstr "Ir-risposta tas-server hija kbira wisq"
+
+msgid "Testing mirrors..."
+msgstr "Qed jiġu ttestjati l-mirja…"
+
+msgid "None of the {count} mirrors could be tested"
+msgstr "L-ebda waħda mill-{count} mirja ma setgħet tiġi ttestjata"
+
+msgid "The previous list is in {path}"
+msgstr "Il-lista ta’ qabel tinsab f’{path}"
+
+msgid "Unknown"
+msgstr "Mhux magħruf"
+
+msgid "Yes"
+msgstr "Iva"
+
+msgid "No"
+msgstr "Le"
+
+msgid "Protocol"
+msgstr "Protokoll"
+
+msgid "Country"
+msgstr "Pajjiż"
+
+msgid "{hours} h ago"
+msgstr "{hours} sigħat ilu"
+
+msgid "Last sync"
+msgstr "L-aħħar sinkronizzazzjoni"
+
+msgid "Completion"
+msgstr "Kompletezza"
+
+msgid "Delay"
+msgstr "Dewmien"
+
+msgid "Score"
+msgstr "Punteġġ"
+
+msgid "Active"
+msgstr "Attiva"
+
+msgid "ISO images"
+msgstr "Immaġnijiet ISO"
+
+msgid "Average response time"
+msgstr "Ħin medju tar-rispons"
+
+msgid "Variation of the response time"
+msgstr "Varjazzjoni tal-ħin tar-rispons"
+
+msgid "Details"
+msgstr "Dettalji"
+
+msgid "Mirrors"
+msgstr "Mirja"
+
+msgid "Cache deleted"
+msgstr "Il-cache tħassret"
+
+msgid "Size"
+msgstr "Daqs"
+
+msgid "Age"
+msgstr "Età"
+
+msgid "Version"
+msgstr "Verżjoni"
+
+msgid "No cache found"
+msgstr "Ma nstabet l-ebda cache"
+
+msgid "The server did not answer in time, --connection-timeout and --download-timeout give it more"
+msgstr "Is-server ma weġibx fil-ħin, --connection-timeout u --download-timeout jagħtuh aktar żmien"
+
+msgid "Error"
+msgstr "Żball"
+
+msgid "No mirror matches the options, {path} is unchanged"
+msgstr "L-ebda mera ma taqbel mal-għażliet, {path} jibqa’ kif inhu"
+
+msgid "Saved {count} of {matching} matching mirrors to {path}"
+msgstr "Ġew issejvjati {count} minn {matching} mirja li jaqblu f’{path}"
+
+msgid "No mirror matches the options"
+msgstr "L-ebda mera ma taqbel mal-għażliet"

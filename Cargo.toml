@@ -1,0 +1,107 @@
+# SPDX-FileCopyrightText: 2025 Marc Jose <marc@hahn-jose.de>
+# SPDX-License-Identifier: MIT
+
+[package]
+name = "minamo"
+version = "0.1.0"
+edition = "2024"
+authors = ["Marc Jose <marc@hahn-jose.de>"]
+description = "A command-line tool for retrieving and filtering Arch Linux mirrors, similar to reflector"
+documentation = "https://docs.rs/minamo"
+readme = "README.md"
+repository = "https://github.com/MarcJose/minamo"
+license = "MIT"
+keywords = ["arch", "linux", "mirrors", "reflector", "cli"]
+categories = ["command-line-utilities", "network-programming"]
+rust-version = "1.100"
+
+[dependencies]
+# Command-line argument parsing with derive macros for easy CLI definition
+clap = { version = "4.5", features = ["wrap_help"] }
+
+# HTTP client library for making requests to the Arch Linux Mirror Status API
+# - gzip: the mirror status has a seventh of its size that way
+# - rustls: Use rustls instead of native-tls to avoid openssl dependency
+reqwest = { version = "0.13", features = ["gzip", "rustls"], default-features = false }
+
+# Serialization framework for parsing JSON responses from mirror API
+# - derive feature: Automatic derive macros for Serialize/Deserialize traits
+serde = { version = "1.0", features = ["derive"] }
+
+# JSON of the mirror status and the cache
+serde_json = "1.0"
+
+# Async runtime for handling HTTP requests and concurrent mirror rating
+# - full feature: Includes all tokio features (runtime, net, time, sync, etc.)
+tokio = { version = "1.47", features = ["full"] }
+
+# Date and time library for parsing mirror sync timestamps and generating output timestamps
+# - no default features: all times are in UTC, so no time zone data is needed
+jiff = { version = "1.1", default-features = false, features = ["std"] }
+
+# Regular expression library for include/exclude pattern matching on mirror URLs
+regex = "1.11"
+
+# Error handling with custom derive macros for better error messages
+thiserror = "2.0"
+
+# Progress indicators for better user experience
+indicatif = "0.18"
+
+# Colored output for better UX
+colored = "3.0"
+
+# Structured logging with tracing
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+[dev-dependencies]
+# Temporary file/directory creation for testing
+tempfile = "3.21"
+
+# Additional testing utilities
+tokio-test = "0.4"
+
+# Mock HTTP server for testing performance functions
+wiremock = "0.6"
+
+[lib]
+name = "minamo"
+path = "src/lib.rs"
+
+[[bin]]
+name = "minamo"
+path = "src/main.rs"
+
+[lints.cargo]
+unused_dependencies = "warn"
+
+[lints.rust]
+unused_must_use = "deny"
+
+[lints.clippy]
+all = { level = "deny", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+# A failure ends with a message, not with a panic. clippy.toml allows them in the tests.
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+indexing_slicing = "deny"
+
+[profile.release]
+# Optimize for size and performance in release builds
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = "symbols"
+
+[package.metadata.docs.rs]
+# Documentation generation settings
+all-features = true
+rustdoc-args = ["--cfg", "docsrs"]
+
+[package.metadata.man]
+# Man page configuration
+man-page = "man/minamo.1"
+install-section = 1

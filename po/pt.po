@@ -1,0 +1,303 @@
+# SPDX-FileCopyrightText: 2026 Marc Jose <marc@hahn-jose.de>
+# SPDX-License-Identifier: MIT
+#
+# Translated by machine. No speaker of the language has reviewed the texts yet: corrections
+# are welcome, see "Translations" in CONTRIBUTING.md.
+msgid ""
+msgstr ""
+"Project-Id-Version: minamo\n"
+"PO-Revision-Date: 2026-12-22 00:00+0100\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Portuguese\n"
+"Language: pt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Neither XDG_CACHE_HOME nor HOME is set, so there is no place for the cache"
+msgstr "Nem XDG_CACHE_HOME nem HOME estão definidas, por isso não há lugar para a cache"
+
+msgid "Cannot create the directory {path}: {error}"
+msgstr "Não é possível criar o diretório {path}: {error}"
+
+msgid "Cannot read {path}: {error}"
+msgstr "Não é possível ler {path}: {error}"
+
+msgid "The cache {path} is damaged; minamo --clear-cache deletes it: {error}"
+msgstr "A cache {path} está danificada; minamo --clear-cache elimina-a: {error}"
+
+msgid "Cannot write {path}: {error}"
+msgstr "Não é possível escrever {path}: {error}"
+
+msgid "Cannot delete {path}: {error}"
+msgstr "Não é possível eliminar {path}: {error}"
+
+msgid "Usage"
+msgstr "Utilização"
+
+msgid "Examples"
+msgstr "Exemplos"
+
+msgid "The ten fastest HTTPS mirrors in Germany that synchronized in the last 12 hours"
+msgstr "Os dez espelhos HTTPS mais rápidos da Alemanha sincronizados nas últimas 12 horas"
+
+msgid "Save a mirrorlist for pacman"
+msgstr "Guardar uma lista de espelhos para o pacman"
+
+msgid "Show the countries and how many mirrors each has"
+msgstr "Mostrar os países e quantos espelhos tem cada um"
+
+msgid "Retrieve and filter a list of the latest Arch Linux mirrors"
+msgstr "Obtém e filtra uma lista dos espelhos atualizados do Arch Linux"
+
+msgid "Filter"
+msgstr "Filtros"
+
+msgid "Only mirrors in this country, by name or code; can be repeated"
+msgstr "Apenas espelhos neste país, por nome ou código; pode ser repetido"
+
+msgid "Only these protocols: http, https, ftp or rsync; can be repeated (default: all but rsync, which pacman cannot use)"
+msgstr "Apenas estes protocolos: http, https, ftp ou rsync; pode ser repetido (predefinição: todos menos rsync, que o pacman não consegue usar)"
+
+msgid "Only mirrors whose last sync is at most this many hours ago (0-8760, default: 24)"
+msgstr "Apenas espelhos cuja última sincronização foi há, no máximo, este número de horas (0-8760, predefinição: 24)"
+
+msgid "Only mirrors that are at most this many hours behind (0-720)"
+msgstr "Apenas espelhos com um atraso máximo deste número de horas (0-720)"
+
+msgid "How complete a mirror must be at least, in percent (0-100, default: 100)"
+msgstr "Quão completo deve estar um espelho, no mínimo, em percentagem (0-100, predefinição: 100)"
+
+msgid "Only mirrors whose address matches this regular expression"
+msgstr "Apenas espelhos cujo endereço corresponde a esta expressão regular"
+
+msgid "No mirrors whose address matches this regular expression"
+msgstr "Nenhum espelho cujo endereço corresponda a esta expressão regular"
+
+msgid "Only mirrors with {version}"
+msgstr "Apenas espelhos com {version}"
+
+msgid "Only mirrors with ISO images"
+msgstr "Apenas espelhos com imagens ISO"
+
+msgid "Order and number"
+msgstr "Ordem e quantidade"
+
+msgid "Sort by age, rate (tested download speed), score, country, delay, duration (response time) or duration-std (its variation) (default: score)"
+msgstr "Ordenar por age (última sincronização), rate (velocidade medida), score (pontuação), country (país), delay (atraso), duration (tempo de resposta) ou duration-std (a sua variação) (predefinição: score)"
+
+msgid "Return at most this many mirrors (1-1000)"
+msgstr "Devolver no máximo este número de espelhos (1-1000)"
+
+msgid "Test the mirrors and keep only this many of the fastest (1-1000)"
+msgstr "Testar os espelhos e manter apenas este número dos mais rápidos (1-1000)"
+
+msgid "Keep only this many mirrors with the most recent sync (1-1000)"
+msgstr "Manter apenas este número de espelhos com a sincronização mais recente (1-1000)"
+
+msgid "Keep only this many mirrors with the best score (1-1000)"
+msgstr "Manter apenas este número de espelhos com a melhor pontuação (1-1000)"
+
+msgid "How many mirrors to test at the same time (1-100, default: 5)"
+msgstr "Quantos espelhos testar ao mesmo tempo (1-100, predefinição: 5)"
+
+msgid "Output"
+msgstr "Saída"
+
+msgid "Save the mirrorlist to a file instead of printing it"
+msgstr "Guardar a lista de espelhos num ficheiro em vez de a mostrar"
+
+msgid "Show the details of each mirror instead of a mirrorlist"
+msgstr "Mostrar os detalhes de cada espelho em vez de uma lista de espelhos"
+
+msgid "Print only the mirrorlist and errors"
+msgstr "Mostrar apenas a lista de espelhos e os erros"
+
+msgid "Report each step on standard error"
+msgstr "Comunicar cada passo na saída de erros"
+
+msgid "Network and cache"
+msgstr "Rede e cache"
+
+msgid "How long to wait for a connection, in seconds (1-300, default: 5)"
+msgstr "Quanto tempo esperar por uma ligação, em segundos (1-300, predefinição: 5)"
+
+msgid "How long to wait for a download, in seconds (1-600, default: 5)"
+msgstr "Quanto tempo esperar por uma transferência, em segundos (1-600, predefinição: 5)"
+
+msgid "The HTTPS address of the mirror status (default: {url})"
+msgstr "O endereço HTTPS do estado dos espelhos (predefinição: {url})"
+
+msgid "How long the cached mirror status is valid, in seconds (60-86400, default: 300)"
+msgstr "Durante quanto tempo é válido o estado dos espelhos em cache, em segundos (60-86400, predefinição: 300)"
+
+msgid "Show what is in the cache and exit"
+msgstr "Mostrar o conteúdo da cache e sair"
+
+msgid "Delete the cache and exit"
+msgstr "Eliminar a cache e sair"
+
+msgid "Options"
+msgstr "Opções"
+
+msgid "Read the options from this file instead of the usual ones"
+msgstr "Ler as opções deste ficheiro em vez do habitual"
+
+msgid "Read no configuration file"
+msgstr "Não ler nenhum ficheiro de configuração"
+
+msgid "Print this help"
+msgstr "Mostrar esta ajuda"
+
+msgid "Print the version"
+msgstr "Mostrar a versão"
+
+msgid "--help, --version, --config, --no-config, --cache-info and --clear-cache work only on the command line"
+msgstr "--help, --version, --config, --no-config, --cache-info e --clear-cache só funcionam na linha de comandos"
+
+msgid "A quote does not end"
+msgstr "Há aspas por fechar"
+
+msgid "Line {line}: {error}"
+msgstr "Linha {line}: {error}"
+
+msgid "The configuration file {path} cannot be used: {error}"
+msgstr "O ficheiro de configuração {path} não pode ser usado: {error}"
+
+msgid "Network error: {error}"
+msgstr "Erro de rede: {error}"
+
+msgid "File error: {error}"
+msgstr "Erro de ficheiro: {error}"
+
+msgid "Invalid regular expression '{pattern}': {error}"
+msgstr "Expressão regular «{pattern}» inválida: {error}"
+
+msgid "The clock of the computer is wrong: {error}"
+msgstr "O relógio do computador está errado: {error}"
+
+msgid "Invalid JSON: {error}"
+msgstr "JSON inválido: {error}"
+
+msgid "It is a symbolic link in a directory where everybody can write"
+msgstr "É uma ligação simbólica num diretório onde todos podem escrever"
+
+msgid "The address of the mirror status must start with https://"
+msgstr "O endereço do estado dos espelhos tem de começar por https://"
+
+msgid "{option} must be between {min} and {max}"
+msgstr "{option} tem de estar entre {min} e {max}"
+
+msgid "'{value}' is not possible for {option}, only: {values}"
+msgstr "«{value}» não é possível para {option}, apenas: {values}"
+
+msgid "--save needs the name of a file"
+msgstr "--save precisa do nome de um ficheiro"
+
+msgid "The directory {path} does not exist"
+msgstr "O diretório {path} não existe"
+
+msgid "The file {path} is read-only"
+msgstr "O ficheiro {path} é só de leitura"
+
+msgid "There is no mirror in '{country}', --list-countries shows all countries"
+msgstr "Não há nenhum espelho em «{country}», --list-countries mostra todos os países"
+
+msgid "{error}. The mirror status from {hours} h ago is used instead."
+msgstr "{error}. Em vez disso, é usado o estado dos espelhos de há {hours} h."
+
+msgid "Warning"
+msgstr "Aviso"
+
+msgid "The answer of the server has no mirrors"
+msgstr "A resposta do servidor não contém espelhos"
+
+msgid "The answer of the server is too large"
+msgstr "A resposta do servidor é demasiado grande"
+
+msgid "Testing mirrors..."
+msgstr "A testar os espelhos…"
+
+msgid "None of the {count} mirrors could be tested"
+msgstr "Não foi possível testar nenhum dos {count} espelhos"
+
+msgid "The previous list is in {path}"
+msgstr "A lista anterior está em {path}"
+
+msgid "Unknown"
+msgstr "Desconhecido"
+
+msgid "Yes"
+msgstr "Sim"
+
+msgid "No"
+msgstr "Não"
+
+msgid "Protocol"
+msgstr "Protocolo"
+
+msgid "Country"
+msgstr "País"
+
+msgid "{hours} h ago"
+msgstr "há {hours} h"
+
+msgid "Last sync"
+msgstr "Última sincronização"
+
+msgid "Completion"
+msgstr "Completude"
+
+msgid "Delay"
+msgstr "Atraso"
+
+msgid "Score"
+msgstr "Pontuação"
+
+msgid "Active"
+msgstr "Ativo"
+
+msgid "ISO images"
+msgstr "Imagens ISO"
+
+msgid "Average response time"
+msgstr "Tempo médio de resposta"
+
+msgid "Variation of the response time"
+msgstr "Variação do tempo de resposta"
+
+msgid "Details"
+msgstr "Detalhes"
+
+msgid "Mirrors"
+msgstr "Espelhos"
+
+msgid "Cache deleted"
+msgstr "Cache eliminada"
+
+msgid "Size"
+msgstr "Tamanho"
+
+msgid "Age"
+msgstr "Idade"
+
+msgid "Version"
+msgstr "Versão"
+
+msgid "No cache found"
+msgstr "Nenhuma cache encontrada"
+
+msgid "The server did not answer in time, --connection-timeout and --download-timeout give it more"
+msgstr "O servidor não respondeu a tempo, --connection-timeout e --download-timeout dão-lhe mais"
+
+msgid "Error"
+msgstr "Erro"
+
+msgid "No mirror matches the options, {path} is unchanged"
+msgstr "Nenhum espelho corresponde às opções, {path} fica inalterado"
+
+msgid "Saved {count} of {matching} matching mirrors to {path}"
+msgstr "Guardados {count} de {matching} espelhos correspondentes em {path}"
+
+msgid "No mirror matches the options"
+msgstr "Nenhum espelho corresponde às opções"

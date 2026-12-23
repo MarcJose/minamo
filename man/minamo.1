@@ -1,0 +1,303 @@
+.\" SPDX-FileCopyrightText: 2025 Marc Jose <marc@hahn-jose.de>
+.\" SPDX-License-Identifier: MIT
+.TH MINAMO 1 "December 2026" "minamo 0.1.0" "User Commands"
+.SH NAME
+minamo \- retrieve and filter a list of the latest Arch Linux mirrors
+.SH SYNOPSIS
+.B minamo
+[\fIOPTION\fR]...
+.SH DESCRIPTION
+.B minamo
+is a command-line tool for retrieving and filtering Arch Linux mirrors, similar to reflector. It fetches mirror data from the Arch Linux Mirror Status API and allows filtering, sorting, and outputting mirrors based on various criteria such as location, protocol, synchronization status, and performance metrics.
+
+The tool supports configuration files and provides extensive filtering options to help users find the most suitable mirrors for their needs.
+
+.SH OPTIONS
+.SS Connection Options
+.TP
+.BR \-\-connection\-timeout " \fIn\fR"
+The number of seconds to wait before a connection times out, from 1 to 300. Default: 5
+.TP
+.BR \-\-download\-timeout " \fIn\fR"
+The number of seconds to wait before a download times out, from 1 to 600. Default: 5
+.TP
+.BR \-\-cache\-timeout " \fIn\fR"
+The cache timeout in seconds for the data retrieved from the Arch Linux Mirror Status API, from 60 to 86400, or 0 to always ask the server. Default: 300
+.TP
+.BR \-\-url " \fIURL\fR"
+The URL from which to retrieve the mirror data in JSON format. Default: https://archlinux.org/api/v1/mirrors/status/
+.TP
+.BR \-\-threads " \fIn\fR"
+Test up to n mirrors at the same time, from 1 to 100, with \-\-fastest or \-\-sort rate. Default: 5
+.TP
+.B \-\-cache\-info
+Show the size and age of the cache and exit.
+.TP
+.B \-\-clear\-cache
+Delete the cache and exit.
+
+.SS Filtering Options
+.TP
+.BR \-a ", " \-\-age " \fIn\fR"
+Only return mirrors that have synchronized in the last n hours, up to 8760. 0 means no limit. Default: 24
+.TP
+.BR \-\-delay " \fIn\fR"
+Only return mirrors with a reported sync delay of n hours or less, up to 720. Mirrors without a reported delay stay.
+.TP
+.BR \-c ", " \-\-country " \fIcountry\fR"
+Restrict mirrors to selected countries. Accepts country names or country codes. Can be specified multiple times, or with several countries separated by commas. Worldwide selects the mirrors without a country, and * all.
+.TP
+.BR \-p ", " \-\-protocol " \fIprotocol\fR"
+Match one of the given protocols: https, http, ftp or rsync. Can be specified multiple times, or with several protocols separated by commas. Without this option, the list has all but rsync mirrors, which pacman cannot use.
+.TP
+.BR \-\-completion\-percent " \fI0\-100\fR"
+Set the minimum completion percent for the returned mirrors. Default: 100.0
+.TP
+.BR \-\-isos
+Only return mirrors that host ISOs.
+.TP
+.BR \-\-ipv4
+Only return mirrors that support IPv4.
+.TP
+.BR \-\-ipv6
+Only return mirrors that support IPv6.
+.TP
+.BR \-i ", " \-\-include " \fIregex\fR"
+Include servers whose URL matches the given regular expression. Can be specified multiple times, and then one match is enough.
+.TP
+.BR \-x ", " \-\-exclude " \fIregex\fR"
+Exclude servers whose URL matches the given regular expression. Can be specified multiple times.
+
+.SS Output Options
+.TP
+.BR \-\-sort " \fIMETHOD\fR"
+Sort the mirrorlist. Valid methods are: age, rate, country, score, delay, duration, duration-std. Default: score, or the order of \-\-fastest, \-\-latest or \-\-score
+.TP
+.BR \-f ", " \-\-fastest " \fIn\fR"
+Test the mirrors and return the n fastest, up to 1000. As with the next three options, 0 means no limit. Every mirror has to deliver core.db, about 130 KB, and the best of them, at most 20, up to 4 MB of extra.db. Mirrors that fail are left out.
+.TP
+.BR \-l ", " \-\-latest " \fIn\fR"
+Limit the list to the n most recently synchronized servers.
+.TP
+.BR \-\-score " \fIn\fR"
+Limit the list to the n servers with the best score.
+.TP
+.BR \-n ", " \-\-number " \fIn\fR"
+Return at most n mirrors.
+.TP
+.BR \-\-save " \fIfilepath\fR"
+Save the mirrorlist to the given path. If no mirror is left, the file stays as it is. A list that minamo did not write is kept once, in a file with .orig after its name.
+.TP
+.BR \-\-info
+Print mirror information instead of a mirror list. Does not go together with \-\-save.
+.TP
+.BR \-\-list\-countries
+Display a table of the distribution of servers by country. It counts those that match the other filters, but ignores \-\-country.
+.TP
+.BR \-\-verbose
+Print extra information to STDERR.
+.TP
+.BR \-q ", " \-\-quiet
+Print only the result, without log lines and progress.
+
+.SS General Options
+.TP
+.BR \-\-config " \fIfile\fR"
+Read the options from this file instead of the usual one.
+.TP
+.BR \-\-no\-config
+Read no configuration file.
+.TP
+.BR \-h ", " \-\-help
+Print help and exit.
+.TP
+.BR \-V ", " \-\-version
+Print the version and exit.
+
+.SH CONFIGURATION FILES
+.B minamo
+reads options from ~/.config/minamo/config, or from $XDG_CONFIG_HOME/minamo/config if that variable has an absolute path.
+.PP
+The configuration file format supports:
+.IP \(bu 2
+Options as on the command line, one or more per line
+.IP \(bu 2
+Comments starting with # at the start of a line or after a space
+.IP \(bu 2
+Empty lines (ignored)
+.IP \(bu 2
+Arguments with spaces in single or double quotes
+.PP
+Command-line arguments take precedence over configuration file settings. A mistake in the file is an error.
+
+.SH EXAMPLES
+.SS Basic Usage
+List all mirrors that synchronized in the last 24 hours, those with the best score first:
+.PP
+.RS
+.B minamo
+.RE
+.PP
+Get the 10 most recently synchronized mirrors from Germany:
+.PP
+.RS
+.B minamo \-\-country Germany \-\-latest 10
+.RE
+.PP
+Get mirrors that support HTTPS and IPv6:
+.PP
+.RS
+.B minamo \-\-protocol https \-\-ipv6
+.RE
+
+.SS Advanced Filtering
+Get the 5 mirrors with the shortest response time that synchronized within the last 6 hours:
+.PP
+.RS
+.B minamo \-\-protocol https \-\-age 6 \-\-sort duration \-\-number 5
+.RE
+.PP
+Get the mirrors that are least behind:
+.PP
+.RS
+.B minamo \-\-protocol https \-\-delay 1 \-\-sort delay \-\-number 5
+.RE
+.PP
+Find mirrors matching a specific pattern:
+.PP
+.RS
+.B minamo \-\-include "kernel\\.org" \-\-protocol https
+.RE
+
+.SS Output and Information
+Save a mirrorlist to a file:
+.PP
+.RS
+.B minamo \-\-country "United States" \-\-protocol https \-\-save /etc/pacman.d/mirrorlist
+.RE
+.PP
+Get detailed information about mirrors:
+.PP
+.RS
+.B minamo \-\-info \-\-country Germany \-\-latest 3
+.RE
+.PP
+Show distribution of mirrors by country:
+.PP
+.RS
+.B minamo \-\-list\-countries
+.RE
+
+.SS Configuration File Example
+Create ~/.config/minamo/config:
+.PP
+.RS
+.nf
+# Default configuration for minamo
+\-\-country Germany
+\-\-country "United States"
+\-\-protocol https
+\-\-completion\-percent 95
+\-\-age 24
+\-\-sort delay
+.fi
+.RE
+
+.SH SORTING METHODS
+.TP
+.B age
+Sort by synchronization age (most recent first).
+.TP
+.B rate
+Test the mirrors and sort by download speed (fastest first). Mirrors that fail come last.
+.TP
+.B score
+Sort by the score of the mirror status, in which lower is better (best first).
+.TP
+.B country
+Sort by country, in the order of \-\-country, or alphabetically without it. In each country, the best score comes first.
+.TP
+.B delay
+Sort by synchronization delay (lowest first).
+.TP
+.B duration
+Sort by average connection duration (fastest first).
+.TP
+.B duration\-std
+Sort by connection duration standard deviation (most consistent first).
+
+.SH OUTPUT FORMAT
+By default, \fBminamo\fR outputs a standard pacman mirrorlist format:
+.PP
+.RS
+.nf
+# Arch Linux mirrorlist generated by minamo
+# Generated on 2026-12-22 12:00:00 UTC
+
+# Germany
+Server = https://mirror.example.de/archlinux/$repo/os/$arch
+
+# United States
+Server = https://mirror.example.com/archlinux/$repo/os/$arch
+.fi
+.RE
+.PP
+When using \fB\-\-info\fR, detailed information about each mirror is displayed instead.
+
+.SH EXIT STATUS
+.TP
+.B 0
+Success
+.TP
+.B 1
+An error occurred, such as a network failure, a value out of range or a file that cannot be written
+.TP
+.B 2
+Unknown option or malformed value
+
+.SH FILES
+.TP
+.I ~/.config/minamo/config
+User configuration file, in $XDG_CONFIG_HOME if that is set
+.TP
+.I ~/.cache/minamo/mirrors.json
+Cache of the mirror status, in $XDG_CACHE_HOME if that is set
+.TP
+.I /etc/minamo/config
+Options of minamo.service, which minamo.timer runs once a week. Other calls read it only with \-\-config
+.TP
+.I /etc/pacman.d/mirrorlist
+Default location where generated mirrorlist is often saved
+
+.SH ENVIRONMENT
+.TP
+.B XDG_CONFIG_HOME
+Directory for user configuration files. If not set, defaults to ~/.config
+.TP
+.B HOME
+Home directory of the user, for the files above. Like the other two, it only counts with an absolute path
+.TP
+.B XDG_CACHE_HOME
+Directory for the cache. If not set, defaults to ~/.cache
+.TP
+.BR LANGUAGE ", " LC_ALL ", " LC_MESSAGES ", " LANG
+Language of the help, the messages and the details of mirrors, chosen as other programs do. The mirrorlist, the log and the output of \-\-verbose are always in English. So are messages about options that cannot be read
+.TP
+.B RUST_LOG
+Which log messages appear, such as minamo=debug. Takes precedence over \-\-verbose and \-\-quiet
+
+.SH SEE ALSO
+.BR pacman (8),
+.BR pacman.conf (5),
+.BR reflector (1)
+
+.SH BUGS
+Report bugs at: https://github.com/MarcJose/minamo/issues
+
+.SH AUTHOR
+Written by Marc Jose <marc@hahn-jose.de>
+
+.SH COPYRIGHT
+Copyright \(co 2025\-2026 Marc Jose. Licensed under MIT.
+This is free software: you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.

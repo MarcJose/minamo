@@ -1,0 +1,70 @@
+# SPDX-FileCopyrightText: 2025 Marc Jose <marc@hahn-jose.de>
+# SPDX-License-Identifier: MIT
+
+[Unit]
+Description=Minamo mirror list updater
+Documentation=man:minamo(1)
+Wants=network-online.target
+After=network-online.target
+RequiresMountsFor=/etc/pacman.d
+# No attempt without the options, as it could only fail
+AssertPathExists=/etc/minamo/config
+# With RestartSec below: ten attempts, then it waits for the timer. Starts by hand count as well
+StartLimitIntervalSec=2h
+StartLimitBurst=10
+
+[Service]
+Type=oneshot
+User=root
+Group=root
+
+# Security settings
+NoNewPrivileges=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictNamespaces=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
+RemoveIPC=yes
+RestrictAddressFamilies=AF_INET AF_INET6
+ProtectClock=yes
+ProtectHostname=yes
+ProtectKernelLogs=yes
+ProtectProc=invisible
+ProcSubset=pid
+UMask=0022
+MemoryMax=256M
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+SystemCallErrorNumber=EPERM
+# What it takes to replace a mirrorlist that belongs to another user, and nothing else of root
+CapabilityBoundingSet=CAP_CHOWN CAP_DAC_OVERRIDE CAP_FOWNER
+
+# Allow writing to the mirrorlist, and keep the cache in /var/cache/minamo
+ReadWritePaths=/etc/pacman.d
+InaccessiblePaths=-/etc/pacman.d/gnupg
+ReadOnlyPaths=-/etc/pacman.d/hooks
+CacheDirectory=minamo
+# It has the address of the mirror status, which can have a token
+CacheDirectoryMode=0700
+Environment=XDG_CACHE_HOME=/var/cache
+
+# Found in /usr/local/bin or /usr/bin. If it fails, the mirrorlist stays as it is. A list that
+# minamo did not write goes to mirrorlist.orig first.
+ExecStart=minamo --config /etc/minamo/config --save /etc/pacman.d/mirrorlist
+
+# A speed test of all mirrors can take minutes
+TimeoutStartSec=15min
+# Such as while the network is not ready yet
+Restart=on-failure
+RestartSec=10min
+
+[Install]
+WantedBy=multi-user.target

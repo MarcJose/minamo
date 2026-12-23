@@ -1,0 +1,303 @@
+# SPDX-FileCopyrightText: 2026 Marc Jose <marc@hahn-jose.de>
+# SPDX-License-Identifier: MIT
+#
+# Translated by machine. No speaker of the language has reviewed the texts yet: corrections
+# are welcome, see "Translations" in CONTRIBUTING.md.
+msgid ""
+msgstr ""
+"Project-Id-Version: minamo\n"
+"PO-Revision-Date: 2026-12-22 00:00+0100\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Czech\n"
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Neither XDG_CACHE_HOME nor HOME is set, so there is no place for the cache"
+msgstr "Není nastaveno XDG_CACHE_HOME ani HOME, takže pro mezipaměť není místo"
+
+msgid "Cannot create the directory {path}: {error}"
+msgstr "Adresář {path} nelze vytvořit: {error}"
+
+msgid "Cannot read {path}: {error}"
+msgstr "{path} nelze přečíst: {error}"
+
+msgid "The cache {path} is damaged; minamo --clear-cache deletes it: {error}"
+msgstr "Mezipaměť {path} je poškozená; minamo --clear-cache ji smaže: {error}"
+
+msgid "Cannot write {path}: {error}"
+msgstr "{path} nelze zapsat: {error}"
+
+msgid "Cannot delete {path}: {error}"
+msgstr "{path} nelze smazat: {error}"
+
+msgid "Usage"
+msgstr "Použití"
+
+msgid "Examples"
+msgstr "Příklady"
+
+msgid "The ten fastest HTTPS mirrors in Germany that synchronized in the last 12 hours"
+msgstr "Deset nejrychlejších zrcadel HTTPS v Německu synchronizovaných za posledních 12 hodin"
+
+msgid "Save a mirrorlist for pacman"
+msgstr "Uložit seznam zrcadel pro pacman"
+
+msgid "Show the countries and how many mirrors each has"
+msgstr "Zobrazit země a počet jejich zrcadel"
+
+msgid "Retrieve and filter a list of the latest Arch Linux mirrors"
+msgstr "Získá a filtruje seznam aktuálních zrcadel Arch Linuxu"
+
+msgid "Filter"
+msgstr "Filtry"
+
+msgid "Only mirrors in this country, by name or code; can be repeated"
+msgstr "Jen zrcadla v této zemi, podle názvu nebo kódu; lze opakovat"
+
+msgid "Only these protocols: http, https, ftp or rsync; can be repeated (default: all but rsync, which pacman cannot use)"
+msgstr "Jen tyto protokoly: http, https, ftp nebo rsync; lze opakovat (výchozí: všechny kromě rsync, který pacman neumí použít)"
+
+msgid "Only mirrors whose last sync is at most this many hours ago (0-8760, default: 24)"
+msgstr "Jen zrcadla, jejichž poslední synchronizace proběhla nejvýše před tolika hodinami (0-8760, výchozí: 24)"
+
+msgid "Only mirrors that are at most this many hours behind (0-720)"
+msgstr "Jen zrcadla zpožděná nejvýše o tolik hodin (0-720)"
+
+msgid "How complete a mirror must be at least, in percent (0-100, default: 100)"
+msgstr "Jak úplné musí zrcadlo nejméně být, v procentech (0-100, výchozí: 100)"
+
+msgid "Only mirrors whose address matches this regular expression"
+msgstr "Jen zrcadla, jejichž adresa odpovídá tomuto regulárnímu výrazu"
+
+msgid "No mirrors whose address matches this regular expression"
+msgstr "Žádná zrcadla, jejichž adresa odpovídá tomuto regulárnímu výrazu"
+
+msgid "Only mirrors with {version}"
+msgstr "Jen zrcadla s {version}"
+
+msgid "Only mirrors with ISO images"
+msgstr "Jen zrcadla s obrazy ISO"
+
+msgid "Order and number"
+msgstr "Pořadí a počet"
+
+msgid "Sort by age, rate (tested download speed), score, country, delay, duration (response time) or duration-std (its variation) (default: score)"
+msgstr "Řadit podle age (poslední synchronizace), rate (změřená rychlost), score (hodnocení), country (země), delay (zpoždění), duration (doba odezvy) nebo duration-std (její kolísání) (výchozí: score)"
+
+msgid "Return at most this many mirrors (1-1000)"
+msgstr "Vrátit nejvýše tolik zrcadel (1-1000)"
+
+msgid "Test the mirrors and keep only this many of the fastest (1-1000)"
+msgstr "Otestovat zrcadla a ponechat jen tolik nejrychlejších (1-1000)"
+
+msgid "Keep only this many mirrors with the most recent sync (1-1000)"
+msgstr "Ponechat jen tolik naposledy synchronizovaných zrcadel (1-1000)"
+
+msgid "Keep only this many mirrors with the best score (1-1000)"
+msgstr "Ponechat jen tolik zrcadel s nejlepším hodnocením (1-1000)"
+
+msgid "How many mirrors to test at the same time (1-100, default: 5)"
+msgstr "Kolik zrcadel testovat najednou (1-100, výchozí: 5)"
+
+msgid "Output"
+msgstr "Výstup"
+
+msgid "Save the mirrorlist to a file instead of printing it"
+msgstr "Uložit seznam zrcadel do souboru místo vypsání"
+
+msgid "Show the details of each mirror instead of a mirrorlist"
+msgstr "Zobrazit podrobnosti každého zrcadla místo seznamu"
+
+msgid "Print only the mirrorlist and errors"
+msgstr "Vypsat jen seznam zrcadel a chyby"
+
+msgid "Report each step on standard error"
+msgstr "Hlásit každý krok na standardní chybový výstup"
+
+msgid "Network and cache"
+msgstr "Síť a mezipaměť"
+
+msgid "How long to wait for a connection, in seconds (1-300, default: 5)"
+msgstr "Jak dlouho čekat na spojení, v sekundách (1-300, výchozí: 5)"
+
+msgid "How long to wait for a download, in seconds (1-600, default: 5)"
+msgstr "Jak dlouho čekat na stažení, v sekundách (1-600, výchozí: 5)"
+
+msgid "The HTTPS address of the mirror status (default: {url})"
+msgstr "Adresa HTTPS stavu zrcadel (výchozí: {url})"
+
+msgid "How long the cached mirror status is valid, in seconds (60-86400, default: 300)"
+msgstr "Jak dlouho platí stav zrcadel v mezipaměti, v sekundách (60-86400, výchozí: 300)"
+
+msgid "Show what is in the cache and exit"
+msgstr "Zobrazit obsah mezipaměti a skončit"
+
+msgid "Delete the cache and exit"
+msgstr "Smazat mezipaměť a skončit"
+
+msgid "Options"
+msgstr "Volby"
+
+msgid "Read the options from this file instead of the usual ones"
+msgstr "Načíst volby z tohoto souboru místo z obvyklého"
+
+msgid "Read no configuration file"
+msgstr "Nenačítat žádný konfigurační soubor"
+
+msgid "Print this help"
+msgstr "Vypsat tuto nápovědu"
+
+msgid "Print the version"
+msgstr "Vypsat verzi"
+
+msgid "--help, --version, --config, --no-config, --cache-info and --clear-cache work only on the command line"
+msgstr "--help, --version, --config, --no-config, --cache-info a --clear-cache fungují jen na příkazovém řádku"
+
+msgid "A quote does not end"
+msgstr "Uvozovka není uzavřená"
+
+msgid "Line {line}: {error}"
+msgstr "Řádek {line}: {error}"
+
+msgid "The configuration file {path} cannot be used: {error}"
+msgstr "Konfigurační soubor {path} nelze použít: {error}"
+
+msgid "Network error: {error}"
+msgstr "Chyba sítě: {error}"
+
+msgid "File error: {error}"
+msgstr "Chyba souboru: {error}"
+
+msgid "Invalid regular expression '{pattern}': {error}"
+msgstr "Neplatný regulární výraz „{pattern}“: {error}"
+
+msgid "The clock of the computer is wrong: {error}"
+msgstr "Hodiny počítače jdou špatně: {error}"
+
+msgid "Invalid JSON: {error}"
+msgstr "Neplatný JSON: {error}"
+
+msgid "It is a symbolic link in a directory where everybody can write"
+msgstr "Je to symbolický odkaz v adresáři, kam může zapisovat každý"
+
+msgid "The address of the mirror status must start with https://"
+msgstr "Adresa stavu zrcadel musí začínat na https://"
+
+msgid "{option} must be between {min} and {max}"
+msgstr "{option} musí být mezi {min} a {max}"
+
+msgid "'{value}' is not possible for {option}, only: {values}"
+msgstr "„{value}“ není možné pro {option}, jen: {values}"
+
+msgid "--save needs the name of a file"
+msgstr "--save potřebuje název souboru"
+
+msgid "The directory {path} does not exist"
+msgstr "Adresář {path} neexistuje"
+
+msgid "The file {path} is read-only"
+msgstr "Soubor {path} je jen pro čtení"
+
+msgid "There is no mirror in '{country}', --list-countries shows all countries"
+msgstr "V „{country}“ není žádné zrcadlo, --list-countries ukáže všechny země"
+
+msgid "{error}. The mirror status from {hours} h ago is used instead."
+msgstr "{error}. Místo toho se použije stav zrcadel starý {hours} h."
+
+msgid "Warning"
+msgstr "Varování"
+
+msgid "The answer of the server has no mirrors"
+msgstr "Odpověď serveru neobsahuje žádná zrcadla"
+
+msgid "The answer of the server is too large"
+msgstr "Odpověď serveru je příliš velká"
+
+msgid "Testing mirrors..."
+msgstr "Testují se zrcadla…"
+
+msgid "None of the {count} mirrors could be tested"
+msgstr "Žádné z {count} zrcadel se nepodařilo otestovat"
+
+msgid "The previous list is in {path}"
+msgstr "Předchozí seznam je v {path}"
+
+msgid "Unknown"
+msgstr "Neznámé"
+
+msgid "Yes"
+msgstr "Ano"
+
+msgid "No"
+msgstr "Ne"
+
+msgid "Protocol"
+msgstr "Protokol"
+
+msgid "Country"
+msgstr "Země"
+
+msgid "{hours} h ago"
+msgstr "před {hours} h"
+
+msgid "Last sync"
+msgstr "Poslední synchronizace"
+
+msgid "Completion"
+msgstr "Úplnost"
+
+msgid "Delay"
+msgstr "Zpoždění"
+
+msgid "Score"
+msgstr "Hodnocení"
+
+msgid "Active"
+msgstr "Aktivní"
+
+msgid "ISO images"
+msgstr "Obrazy ISO"
+
+msgid "Average response time"
+msgstr "Průměrná doba odezvy"
+
+msgid "Variation of the response time"
+msgstr "Kolísání doby odezvy"
+
+msgid "Details"
+msgstr "Podrobnosti"
+
+msgid "Mirrors"
+msgstr "Zrcadla"
+
+msgid "Cache deleted"
+msgstr "Mezipaměť smazána"
+
+msgid "Size"
+msgstr "Velikost"
+
+msgid "Age"
+msgstr "Stáří"
+
+msgid "Version"
+msgstr "Verze"
+
+msgid "No cache found"
+msgstr "Mezipaměť nenalezena"
+
+msgid "The server did not answer in time, --connection-timeout and --download-timeout give it more"
+msgstr "Server neodpověděl včas, --connection-timeout a --download-timeout mu dají více času"
+
+msgid "Error"
+msgstr "Chyba"
+
+msgid "No mirror matches the options, {path} is unchanged"
+msgstr "Volbám neodpovídá žádné zrcadlo, {path} zůstává beze změny"
+
+msgid "Saved {count} of {matching} matching mirrors to {path}"
+msgstr "Uloženo {count} z {matching} odpovídajících zrcadel do {path}"
+
+msgid "No mirror matches the options"
+msgstr "Volbám neodpovídá žádné zrcadlo"

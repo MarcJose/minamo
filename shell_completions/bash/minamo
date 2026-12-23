@@ -1,0 +1,34 @@
+# SPDX-FileCopyrightText: 2025 Marc Jose <marc@hahn-jose.de>
+# SPDX-License-Identifier: MIT
+
+_minamo() {
+    local current=$2 previous=$3
+    # Bash passes --sort=age as three words.
+    if [[ $current == "=" ]]; then
+        current=
+    elif [[ $previous == "=" ]]; then
+        previous=${COMP_WORDS[COMP_CWORD - 2]}
+    fi
+
+    COMPREPLY=()
+    case $previous in
+        --save | --config)
+            compopt -o filenames
+            mapfile -t COMPREPLY < <(compgen -f -- "$current")
+            ;;
+        --sort)
+            mapfile -t COMPREPLY < <(compgen -W "age rate country score delay duration duration-std" -- "$current")
+            ;;
+        -p | --protocol)
+            mapfile -t COMPREPLY < <(compgen -W "https http ftp rsync" -- "$current")
+            ;;
+        --connection-timeout | --download-timeout | --cache-timeout | --url | --threads | -a | --age | --delay | -c | --country | -f | --fastest | -i | --include | -x | --exclude | -l | --latest | --score | -n | --number | --completion-percent)
+            # A number or a text, which nothing here can know.
+            ;;
+        *)
+            mapfile -t COMPREPLY < <(compgen -W "-q -a -c -f -i -x -l -n -p -h -V --connection-timeout --download-timeout --list-countries --cache-timeout --url --save --sort --threads --verbose --quiet --info --age --delay --country --fastest --include --exclude --latest --score --number --protocol --completion-percent --isos --ipv4 --ipv6 --clear-cache --cache-info --config --no-config --help --version" -- "$current")
+            ;;
+    esac
+}
+
+complete -F _minamo minamo

@@ -1,0 +1,44 @@
+# Blocks pull requests that bring in vulnerable dependencies or licences that are not allowed.
+# The policy comes from the target branch, so a change to it takes effect once it is merged. This
+# file comes from the pull request itself, so a change here counts at once: look at it closely.
+# The job name "dependency-review" is a required status check in the ruleset of main.
+name: dependency-review
+
+on:
+  pull_request:
+
+permissions: {}
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  dependency-review:
+    name: dependency-review
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: .base
+          sparse-checkout: .github
+          persist-credentials: false
+      - id: policy
+        run: |
+          policy=.github/dependency-review-config.yml
+          if [[ -f .base/$policy ]]; then
+            echo "file=./.base/$policy" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::The target branch has no policy yet, so the one of this pull request applies."
+            echo "file=./$policy" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/dependency-review-action@bbc44d14a204704ccc493733616cd1e93a0321ec # v5.0.1
+        with:
+          config-file: ${{ steps.policy.outputs.file }}

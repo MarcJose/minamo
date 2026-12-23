@@ -1,0 +1,16 @@
+name: Idea
+description: Something minamo could do, or do better.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What you want to do
+      description: The situation and what gets in your way, rather than a solution first.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: How minamo could help
+      description: Your idea, and how reflector or another tool does it, if they do.

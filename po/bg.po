@@ -1,0 +1,303 @@
+# SPDX-FileCopyrightText: 2026 Marc Jose <marc@hahn-jose.de>
+# SPDX-License-Identifier: MIT
+#
+# Translated by machine. No speaker of the language has reviewed the texts yet: corrections
+# are welcome, see "Translations" in CONTRIBUTING.md.
+msgid ""
+msgstr ""
+"Project-Id-Version: minamo\n"
+"PO-Revision-Date: 2026-12-22 00:00+0100\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Bulgarian\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Neither XDG_CACHE_HOME nor HOME is set, so there is no place for the cache"
+msgstr "Нито XDG_CACHE_HOME, нито HOME са зададени, затова няма място за кеша"
+
+msgid "Cannot create the directory {path}: {error}"
+msgstr "Директорията {path} не може да бъде създадена: {error}"
+
+msgid "Cannot read {path}: {error}"
+msgstr "{path} не може да бъде прочетен: {error}"
+
+msgid "The cache {path} is damaged; minamo --clear-cache deletes it: {error}"
+msgstr "Кешът {path} е повреден; minamo --clear-cache го изтрива: {error}"
+
+msgid "Cannot write {path}: {error}"
+msgstr "{path} не може да бъде записан: {error}"
+
+msgid "Cannot delete {path}: {error}"
+msgstr "{path} не може да бъде изтрит: {error}"
+
+msgid "Usage"
+msgstr "Употреба"
+
+msgid "Examples"
+msgstr "Примери"
+
+msgid "The ten fastest HTTPS mirrors in Germany that synchronized in the last 12 hours"
+msgstr "Десетте най-бързи HTTPS огледала в Германия, синхронизирани през последните 12 часа"
+
+msgid "Save a mirrorlist for pacman"
+msgstr "Запазване на списък с огледала за pacman"
+
+msgid "Show the countries and how many mirrors each has"
+msgstr "Показва държавите и броя на огледалата във всяка"
+
+msgid "Retrieve and filter a list of the latest Arch Linux mirrors"
+msgstr "Извлича и филтрира списък с актуалните огледала на Arch Linux"
+
+msgid "Filter"
+msgstr "Филтри"
+
+msgid "Only mirrors in this country, by name or code; can be repeated"
+msgstr "Само огледала в тази държава, по име или код; може да се повтаря"
+
+msgid "Only these protocols: http, https, ftp or rsync; can be repeated (default: all but rsync, which pacman cannot use)"
+msgstr "Само тези протоколи: http, https, ftp или rsync; може да се повтаря (по подразбиране: всички освен rsync, който pacman не може да използва)"
+
+msgid "Only mirrors whose last sync is at most this many hours ago (0-8760, default: 24)"
+msgstr "Само огледала, чиято последна синхронизация е била най-много преди толкова часа (0-8760, по подразбиране: 24)"
+
+msgid "Only mirrors that are at most this many hours behind (0-720)"
+msgstr "Само огледала, които изостават с най-много толкова часа (0-720)"
+
+msgid "How complete a mirror must be at least, in percent (0-100, default: 100)"
+msgstr "Колко пълно трябва да е най-малко едно огледало, в проценти (0-100, по подразбиране: 100)"
+
+msgid "Only mirrors whose address matches this regular expression"
+msgstr "Само огледала, чийто адрес съответства на този регулярен израз"
+
+msgid "No mirrors whose address matches this regular expression"
+msgstr "Без огледала, чийто адрес съответства на този регулярен израз"
+
+msgid "Only mirrors with {version}"
+msgstr "Само огледала с {version}"
+
+msgid "Only mirrors with ISO images"
+msgstr "Само огледала с ISO образи"
+
+msgid "Order and number"
+msgstr "Подредба и брой"
+
+msgid "Sort by age, rate (tested download speed), score, country, delay, duration (response time) or duration-std (its variation) (default: score)"
+msgstr "Подрежда по age (последна синхронизация), rate (измерена скорост), score (оценка), country (държава), delay (закъснение), duration (време за отговор) или duration-std (неговите колебания) (по подразбиране: score)"
+
+msgid "Return at most this many mirrors (1-1000)"
+msgstr "Връща най-много толкова огледала (1-1000)"
+
+msgid "Test the mirrors and keep only this many of the fastest (1-1000)"
+msgstr "Тества огледалата и запазва само толкова от най-бързите (1-1000)"
+
+msgid "Keep only this many mirrors with the most recent sync (1-1000)"
+msgstr "Запазва само толкова от последно синхронизираните огледала (1-1000)"
+
+msgid "Keep only this many mirrors with the best score (1-1000)"
+msgstr "Запазва само толкова огледала с най-добра оценка (1-1000)"
+
+msgid "How many mirrors to test at the same time (1-100, default: 5)"
+msgstr "Колко огледала да се тестват едновременно (1-100, по подразбиране: 5)"
+
+msgid "Output"
+msgstr "Изход"
+
+msgid "Save the mirrorlist to a file instead of printing it"
+msgstr "Запазва списъка с огледала във файл, вместо да го извежда"
+
+msgid "Show the details of each mirror instead of a mirrorlist"
+msgstr "Показва подробности за всяко огледало вместо списък"
+
+msgid "Print only the mirrorlist and errors"
+msgstr "Извежда само списъка с огледала и грешките"
+
+msgid "Report each step on standard error"
+msgstr "Съобщава за всяка стъпка на стандартния изход за грешки"
+
+msgid "Network and cache"
+msgstr "Мрежа и кеш"
+
+msgid "How long to wait for a connection, in seconds (1-300, default: 5)"
+msgstr "Колко да се чака за връзка, в секунди (1-300, по подразбиране: 5)"
+
+msgid "How long to wait for a download, in seconds (1-600, default: 5)"
+msgstr "Колко да се чака за изтегляне, в секунди (1-600, по подразбиране: 5)"
+
+msgid "The HTTPS address of the mirror status (default: {url})"
+msgstr "HTTPS адресът на състоянието на огледалата (по подразбиране: {url})"
+
+msgid "How long the cached mirror status is valid, in seconds (60-86400, default: 300)"
+msgstr "Колко време е валидно състоянието на огледалата в кеша, в секунди (60-86400, по подразбиране: 300)"
+
+msgid "Show what is in the cache and exit"
+msgstr "Показва съдържанието на кеша и приключва"
+
+msgid "Delete the cache and exit"
+msgstr "Изтрива кеша и приключва"
+
+msgid "Options"
+msgstr "Опции"
+
+msgid "Read the options from this file instead of the usual ones"
+msgstr "Четене на опциите от този файл вместо от обичайния"
+
+msgid "Read no configuration file"
+msgstr "Без четене на конфигурационен файл"
+
+msgid "Print this help"
+msgstr "Извежда тази помощ"
+
+msgid "Print the version"
+msgstr "Извежда версията"
+
+msgid "--help, --version, --config, --no-config, --cache-info and --clear-cache work only on the command line"
+msgstr "--help, --version, --config, --no-config, --cache-info и --clear-cache работят само в командния ред"
+
+msgid "A quote does not end"
+msgstr "Кавичка не е затворена"
+
+msgid "Line {line}: {error}"
+msgstr "Ред {line}: {error}"
+
+msgid "The configuration file {path} cannot be used: {error}"
+msgstr "Конфигурационният файл {path} не може да се използва: {error}"
+
+msgid "Network error: {error}"
+msgstr "Мрежова грешка: {error}"
+
+msgid "File error: {error}"
+msgstr "Файлова грешка: {error}"
+
+msgid "Invalid regular expression '{pattern}': {error}"
+msgstr "Невалиден регулярен израз „{pattern}“: {error}"
+
+msgid "The clock of the computer is wrong: {error}"
+msgstr "Часовникът на компютъра не е верен: {error}"
+
+msgid "Invalid JSON: {error}"
+msgstr "Невалиден JSON: {error}"
+
+msgid "It is a symbolic link in a directory where everybody can write"
+msgstr "Това е символна връзка в директория, в която всеки може да пише"
+
+msgid "The address of the mirror status must start with https://"
+msgstr "Адресът на състоянието на огледалата трябва да започва с https://"
+
+msgid "{option} must be between {min} and {max}"
+msgstr "{option} трябва да е между {min} и {max}"
+
+msgid "'{value}' is not possible for {option}, only: {values}"
+msgstr "„{value}“ не е възможно за {option}, само: {values}"
+
+msgid "--save needs the name of a file"
+msgstr "--save изисква име на файл"
+
+msgid "The directory {path} does not exist"
+msgstr "Директорията {path} не съществува"
+
+msgid "The file {path} is read-only"
+msgstr "Файлът {path} е само за четене"
+
+msgid "There is no mirror in '{country}', --list-countries shows all countries"
+msgstr "Няма огледало в „{country}“, --list-countries показва всички държави"
+
+msgid "{error}. The mirror status from {hours} h ago is used instead."
+msgstr "{error}. Вместо това се използва състоянието на огледалата отпреди {hours} ч."
+
+msgid "Warning"
+msgstr "Предупреждение"
+
+msgid "The answer of the server has no mirrors"
+msgstr "Отговорът на сървъра не съдържа огледала"
+
+msgid "The answer of the server is too large"
+msgstr "Отговорът на сървъра е твърде голям"
+
+msgid "Testing mirrors..."
+msgstr "Тестване на огледалата…"
+
+msgid "None of the {count} mirrors could be tested"
+msgstr "Нито едно от {count} огледала не можа да бъде тествано"
+
+msgid "The previous list is in {path}"
+msgstr "Предишният списък е в {path}"
+
+msgid "Unknown"
+msgstr "Неизвестно"
+
+msgid "Yes"
+msgstr "Да"
+
+msgid "No"
+msgstr "Не"
+
+msgid "Protocol"
+msgstr "Протокол"
+
+msgid "Country"
+msgstr "Държава"
+
+msgid "{hours} h ago"
+msgstr "преди {hours} ч"
+
+msgid "Last sync"
+msgstr "Последна синхронизация"
+
+msgid "Completion"
+msgstr "Пълнота"
+
+msgid "Delay"
+msgstr "Закъснение"
+
+msgid "Score"
+msgstr "Оценка"
+
+msgid "Active"
+msgstr "Активно"
+
+msgid "ISO images"
+msgstr "ISO образи"
+
+msgid "Average response time"
+msgstr "Средно време за отговор"
+
+msgid "Variation of the response time"
+msgstr "Колебания на времето за отговор"
+
+msgid "Details"
+msgstr "Подробности"
+
+msgid "Mirrors"
+msgstr "Огледала"
+
+msgid "Cache deleted"
+msgstr "Кешът е изтрит"
+
+msgid "Size"
+msgstr "Размер"
+
+msgid "Age"
+msgstr "Възраст"
+
+msgid "Version"
+msgstr "Версия"
+
+msgid "No cache found"
+msgstr "Не е намерен кеш"
+
+msgid "The server did not answer in time, --connection-timeout and --download-timeout give it more"
+msgstr "Сървърът не отговори навреме, --connection-timeout и --download-timeout му дават повече време"
+
+msgid "Error"
+msgstr "Грешка"
+
+msgid "No mirror matches the options, {path} is unchanged"
+msgstr "Нито едно огледало не отговаря на опциите, {path} остава без промяна"
+
+msgid "Saved {count} of {matching} matching mirrors to {path}"
+msgstr "Записани {count} от {matching} подходящи огледала в {path}"
+
+msgid "No mirror matches the options"
+msgstr "Нито едно огледало не отговаря на опциите"

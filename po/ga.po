@@ -1,0 +1,303 @@
+# SPDX-FileCopyrightText: 2026 Marc Jose <marc@hahn-jose.de>
+# SPDX-License-Identifier: MIT
+#
+# Translated by machine. No speaker of the language has reviewed the texts yet: corrections
+# are welcome, see "Translations" in CONTRIBUTING.md.
+msgid ""
+msgstr ""
+"Project-Id-Version: minamo\n"
+"PO-Revision-Date: 2026-12-22 00:00+0100\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Irish\n"
+"Language: ga\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Neither XDG_CACHE_HOME nor HOME is set, so there is no place for the cache"
+msgstr "Níl XDG_CACHE_HOME ná HOME socraithe, mar sin níl áit ann don taisce"
+
+msgid "Cannot create the directory {path}: {error}"
+msgstr "Ní féidir an chomhadlann {path} a chruthú: {error}"
+
+msgid "Cannot read {path}: {error}"
+msgstr "Ní féidir {path} a léamh: {error}"
+
+msgid "The cache {path} is damaged; minamo --clear-cache deletes it: {error}"
+msgstr "Tá an taisce {path} truaillithe; scriosann minamo --clear-cache í: {error}"
+
+msgid "Cannot write {path}: {error}"
+msgstr "Ní féidir {path} a scríobh: {error}"
+
+msgid "Cannot delete {path}: {error}"
+msgstr "Ní féidir {path} a scriosadh: {error}"
+
+msgid "Usage"
+msgstr "Úsáid"
+
+msgid "Examples"
+msgstr "Samplaí"
+
+msgid "The ten fastest HTTPS mirrors in Germany that synchronized in the last 12 hours"
+msgstr "Na deich scáthán HTTPS is tapúla sa Ghearmáin a sioncronaíodh le 12 uair an chloig anuas"
+
+msgid "Save a mirrorlist for pacman"
+msgstr "Sábháil liosta scáthán do pacman"
+
+msgid "Show the countries and how many mirrors each has"
+msgstr "Taispeáin na tíortha agus líon a gcuid scáthán"
+
+msgid "Retrieve and filter a list of the latest Arch Linux mirrors"
+msgstr "Faigheann agus scagann sé liosta de na scátháin is déanaí de chuid Arch Linux"
+
+msgid "Filter"
+msgstr "Scagairí"
+
+msgid "Only mirrors in this country, by name or code; can be repeated"
+msgstr "Scátháin sa tír seo amháin, de réir ainm nó cóid; is féidir é a athrá"
+
+msgid "Only these protocols: http, https, ftp or rsync; can be repeated (default: all but rsync, which pacman cannot use)"
+msgstr "Na prótacail seo amháin: http, https, ftp nó rsync; is féidir é a athrá (réamhshocrú: gach ceann ach rsync, nach féidir le pacman a úsáid)"
+
+msgid "Only mirrors whose last sync is at most this many hours ago (0-8760, default: 24)"
+msgstr "Scátháin amháin a sioncronaíodh den uair dheireanach an líon seo uaireanta an chloig ó shin ar a mhéad (0-8760, réamhshocrú: 24)"
+
+msgid "Only mirrors that are at most this many hours behind (0-720)"
+msgstr "Scátháin amháin atá an líon seo uaireanta an chloig chun deiridh ar a mhéad (0-720)"
+
+msgid "How complete a mirror must be at least, in percent (0-100, default: 100)"
+msgstr "Cé chomh hiomlán is gá do scáthán a bheith ar a laghad, mar chéatadán (0-100, réamhshocrú: 100)"
+
+msgid "Only mirrors whose address matches this regular expression"
+msgstr "Scátháin amháin a bhfuil a seoladh ag teacht leis an slonn ionadaíochta seo"
+
+msgid "No mirrors whose address matches this regular expression"
+msgstr "Gan aon scáthán a bhfuil a sheoladh ag teacht leis an slonn ionadaíochta seo"
+
+msgid "Only mirrors with {version}"
+msgstr "Scátháin a bhfuil {version} acu amháin"
+
+msgid "Only mirrors with ISO images"
+msgstr "Scátháin a bhfuil íomhánna ISO acu amháin"
+
+msgid "Order and number"
+msgstr "Ord agus líon"
+
+msgid "Sort by age, rate (tested download speed), score, country, delay, duration (response time) or duration-std (its variation) (default: score)"
+msgstr "Sórtáil de réir age (an sioncronú deireanach), rate (an luas tomhaiste), score (scór), country (tír), delay (moill), duration (am freagartha) nó duration-std (a athrú) (réamhshocrú: score)"
+
+msgid "Return at most this many mirrors (1-1000)"
+msgstr "Tabhair ar ais an líon seo scáthán ar a mhéad (1-1000)"
+
+msgid "Test the mirrors and keep only this many of the fastest (1-1000)"
+msgstr "Tástáil na scátháin agus ná coinnigh ach an líon seo de na cinn is tapúla (1-1000)"
+
+msgid "Keep only this many mirrors with the most recent sync (1-1000)"
+msgstr "Ná coinnigh ach an líon seo de na scátháin is déanaí a sioncronaíodh (1-1000)"
+
+msgid "Keep only this many mirrors with the best score (1-1000)"
+msgstr "Ná coinnigh ach an líon seo de na scátháin a bhfuil an scór is fearr acu (1-1000)"
+
+msgid "How many mirrors to test at the same time (1-100, default: 5)"
+msgstr "Cé mhéad scáthán a thástáil ag an am céanna (1-100, réamhshocrú: 5)"
+
+msgid "Output"
+msgstr "Aschur"
+
+msgid "Save the mirrorlist to a file instead of printing it"
+msgstr "Sábháil an liosta scáthán i gcomhad seachas é a phriontáil"
+
+msgid "Show the details of each mirror instead of a mirrorlist"
+msgstr "Taispeáin sonraí gach scátháin in ionad liosta"
+
+msgid "Print only the mirrorlist and errors"
+msgstr "Ná priontáil ach an liosta scáthán agus earráidí"
+
+msgid "Report each step on standard error"
+msgstr "Tuairiscigh gach céim ar an aschur earráide caighdeánach"
+
+msgid "Network and cache"
+msgstr "Líonra agus taisce"
+
+msgid "How long to wait for a connection, in seconds (1-300, default: 5)"
+msgstr "Cá fhad fanacht le ceangal, i soicindí (1-300, réamhshocrú: 5)"
+
+msgid "How long to wait for a download, in seconds (1-600, default: 5)"
+msgstr "Cá fhad fanacht le híoslódáil, i soicindí (1-600, réamhshocrú: 5)"
+
+msgid "The HTTPS address of the mirror status (default: {url})"
+msgstr "Seoladh HTTPS stádas na scáthán (réamhshocrú: {url})"
+
+msgid "How long the cached mirror status is valid, in seconds (60-86400, default: 300)"
+msgstr "Cá fhad atá stádas na scáthán sa taisce bailí, i soicindí (60-86400, réamhshocrú: 300)"
+
+msgid "Show what is in the cache and exit"
+msgstr "Taispeáin a bhfuil sa taisce agus scoir"
+
+msgid "Delete the cache and exit"
+msgstr "Scrios an taisce agus scoir"
+
+msgid "Options"
+msgstr "Roghanna"
+
+msgid "Read the options from this file instead of the usual ones"
+msgstr "Léigh na roghanna ón gcomhad seo in ionad an ghnáthchomhaid"
+
+msgid "Read no configuration file"
+msgstr "Ná léigh aon chomhad cumraíochta"
+
+msgid "Print this help"
+msgstr "Priontáil an chabhair seo"
+
+msgid "Print the version"
+msgstr "Priontáil an leagan"
+
+msgid "--help, --version, --config, --no-config, --cache-info and --clear-cache work only on the command line"
+msgstr "Ní oibríonn --help, --version, --config, --no-config, --cache-info agus --clear-cache ach ar líne na n-orduithe"
+
+msgid "A quote does not end"
+msgstr "Níl comhartha athfhriotail dúnta"
+
+msgid "Line {line}: {error}"
+msgstr "Líne {line}: {error}"
+
+msgid "The configuration file {path} cannot be used: {error}"
+msgstr "Ní féidir an comhad cumraíochta {path} a úsáid: {error}"
+
+msgid "Network error: {error}"
+msgstr "Earráid líonra: {error}"
+
+msgid "File error: {error}"
+msgstr "Earráid comhaid: {error}"
+
+msgid "Invalid regular expression '{pattern}': {error}"
+msgstr "Slonn ionadaíochta neamhbhailí “{pattern}”: {error}"
+
+msgid "The clock of the computer is wrong: {error}"
+msgstr "Tá clog an ríomhaire mícheart: {error}"
+
+msgid "Invalid JSON: {error}"
+msgstr "JSON neamhbhailí: {error}"
+
+msgid "It is a symbolic link in a directory where everybody can write"
+msgstr "Is nasc siombalach é i gcomhadlann ar féidir le cách scríobh inti"
+
+msgid "The address of the mirror status must start with https://"
+msgstr "Ní mór do sheoladh stádas na scáthán tosú le https://"
+
+msgid "{option} must be between {min} and {max}"
+msgstr "Ní mór do {option} a bheith idir {min} agus {max}"
+
+msgid "'{value}' is not possible for {option}, only: {values}"
+msgstr "Ní féidir “{value}” a úsáid le {option}, ach amháin: {values}"
+
+msgid "--save needs the name of a file"
+msgstr "Tá ainm comhaid de dhíth ar --save"
+
+msgid "The directory {path} does not exist"
+msgstr "Níl an chomhadlann {path} ann"
+
+msgid "The file {path} is read-only"
+msgstr "Tá an comhad {path} inléite amháin"
+
+msgid "There is no mirror in '{country}', --list-countries shows all countries"
+msgstr "Níl aon scáthán in '{country}', taispeánann --list-countries gach tír"
+
+msgid "{error}. The mirror status from {hours} h ago is used instead."
+msgstr "{error}. Úsáidtear stádas na scáthán ó {hours} u ó shin ina áit."
+
+msgid "Warning"
+msgstr "Rabhadh"
+
+msgid "The answer of the server has no mirrors"
+msgstr "Níl aon scáthán i bhfreagra an fhreastalaí"
+
+msgid "The answer of the server is too large"
+msgstr "Tá freagra an fhreastalaí rómhór"
+
+msgid "Testing mirrors..."
+msgstr "Scátháin á dtástáil…"
+
+msgid "None of the {count} mirrors could be tested"
+msgstr "Níorbh fhéidir aon cheann de na {count} scáthán a thástáil"
+
+msgid "The previous list is in {path}"
+msgstr "Tá an liosta roimhe seo in {path}"
+
+msgid "Unknown"
+msgstr "Anaithnid"
+
+msgid "Yes"
+msgstr "Tá"
+
+msgid "No"
+msgstr "Níl"
+
+msgid "Protocol"
+msgstr "Prótacal"
+
+msgid "Country"
+msgstr "Tír"
+
+msgid "{hours} h ago"
+msgstr "{hours} u ó shin"
+
+msgid "Last sync"
+msgstr "An sioncronú deireanach"
+
+msgid "Completion"
+msgstr "Iomláine"
+
+msgid "Delay"
+msgstr "Moill"
+
+msgid "Score"
+msgstr "Scór"
+
+msgid "Active"
+msgstr "Gníomhach"
+
+msgid "ISO images"
+msgstr "Íomhánna ISO"
+
+msgid "Average response time"
+msgstr "Meán-am freagartha"
+
+msgid "Variation of the response time"
+msgstr "Athrú an ama freagartha"
+
+msgid "Details"
+msgstr "Sonraí"
+
+msgid "Mirrors"
+msgstr "Scátháin"
+
+msgid "Cache deleted"
+msgstr "Scriosadh an taisce"
+
+msgid "Size"
+msgstr "Méid"
+
+msgid "Age"
+msgstr "Aois"
+
+msgid "Version"
+msgstr "Leagan"
+
+msgid "No cache found"
+msgstr "Níor aimsíodh taisce"
+
+msgid "The server did not answer in time, --connection-timeout and --download-timeout give it more"
+msgstr "Níor fhreagair an freastalaí in am, tugann --connection-timeout agus --download-timeout breis ama dó"
+
+msgid "Error"
+msgstr "Earráid"
+
+msgid "No mirror matches the options, {path} is unchanged"
+msgstr "Níl aon scáthán ag teacht leis na roghanna, níor athraíodh {path}"
+
+msgid "Saved {count} of {matching} matching mirrors to {path}"
+msgstr "Sábháladh {count} as {matching} scáthán oiriúnach in {path}"
+
+msgid "No mirror matches the options"
+msgstr "Níl aon scáthán ag teacht leis na roghanna"

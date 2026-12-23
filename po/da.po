@@ -1,0 +1,303 @@
+# SPDX-FileCopyrightText: 2026 Marc Jose <marc@hahn-jose.de>
+# SPDX-License-Identifier: MIT
+#
+# Translated by machine. No speaker of the language has reviewed the texts yet: corrections
+# are welcome, see "Translations" in CONTRIBUTING.md.
+msgid ""
+msgstr ""
+"Project-Id-Version: minamo\n"
+"PO-Revision-Date: 2026-12-22 00:00+0100\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Danish\n"
+"Language: da\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Neither XDG_CACHE_HOME nor HOME is set, so there is no place for the cache"
+msgstr "Hverken XDG_CACHE_HOME eller HOME er sat, så der er ingen plads til cachen"
+
+msgid "Cannot create the directory {path}: {error}"
+msgstr "Mappen {path} kan ikke oprettes: {error}"
+
+msgid "Cannot read {path}: {error}"
+msgstr "{path} kan ikke læses: {error}"
+
+msgid "The cache {path} is damaged; minamo --clear-cache deletes it: {error}"
+msgstr "Cachen {path} er beskadiget; minamo --clear-cache sletter den: {error}"
+
+msgid "Cannot write {path}: {error}"
+msgstr "{path} kan ikke skrives: {error}"
+
+msgid "Cannot delete {path}: {error}"
+msgstr "{path} kan ikke slettes: {error}"
+
+msgid "Usage"
+msgstr "Brug"
+
+msgid "Examples"
+msgstr "Eksempler"
+
+msgid "The ten fastest HTTPS mirrors in Germany that synchronized in the last 12 hours"
+msgstr "De ti hurtigste HTTPS-spejle i Tyskland, som er synkroniseret inden for de seneste 12 timer"
+
+msgid "Save a mirrorlist for pacman"
+msgstr "Gem en spejlliste til pacman"
+
+msgid "Show the countries and how many mirrors each has"
+msgstr "Vis landene, og hvor mange spejle hvert af dem har"
+
+msgid "Retrieve and filter a list of the latest Arch Linux mirrors"
+msgstr "Henter og filtrerer en liste over de opdaterede Arch Linux-spejle"
+
+msgid "Filter"
+msgstr "Filtre"
+
+msgid "Only mirrors in this country, by name or code; can be repeated"
+msgstr "Kun spejle i dette land, efter navn eller kode; kan gentages"
+
+msgid "Only these protocols: http, https, ftp or rsync; can be repeated (default: all but rsync, which pacman cannot use)"
+msgstr "Kun disse protokoller: http, https, ftp eller rsync; kan gentages (standard: alle undtagen rsync, som pacman ikke kan bruge)"
+
+msgid "Only mirrors whose last sync is at most this many hours ago (0-8760, default: 24)"
+msgstr "Kun spejle, hvis seneste synkronisering er højst så mange timer siden (0-8760, standard: 24)"
+
+msgid "Only mirrors that are at most this many hours behind (0-720)"
+msgstr "Kun spejle, der højst er så mange timer bagud (0-720)"
+
+msgid "How complete a mirror must be at least, in percent (0-100, default: 100)"
+msgstr "Hvor komplet et spejl mindst skal være, i procent (0-100, standard: 100)"
+
+msgid "Only mirrors whose address matches this regular expression"
+msgstr "Kun spejle, hvis adresse passer til dette regulære udtryk"
+
+msgid "No mirrors whose address matches this regular expression"
+msgstr "Ingen spejle, hvis adresse passer til dette regulære udtryk"
+
+msgid "Only mirrors with {version}"
+msgstr "Kun spejle med {version}"
+
+msgid "Only mirrors with ISO images"
+msgstr "Kun spejle med ISO-aftryk"
+
+msgid "Order and number"
+msgstr "Rækkefølge og antal"
+
+msgid "Sort by age, rate (tested download speed), score, country, delay, duration (response time) or duration-std (its variation) (default: score)"
+msgstr "Sortér efter age (seneste synkronisering), rate (målt hastighed), score (vurdering), country (land), delay (forsinkelse), duration (svartid) eller duration-std (dens variation) (standard: score)"
+
+msgid "Return at most this many mirrors (1-1000)"
+msgstr "Returnér højst så mange spejle (1-1000)"
+
+msgid "Test the mirrors and keep only this many of the fastest (1-1000)"
+msgstr "Test spejlene, og behold kun så mange af de hurtigste (1-1000)"
+
+msgid "Keep only this many mirrors with the most recent sync (1-1000)"
+msgstr "Behold kun så mange spejle med den nyeste synkronisering (1-1000)"
+
+msgid "Keep only this many mirrors with the best score (1-1000)"
+msgstr "Behold kun så mange spejle med den bedste vurdering (1-1000)"
+
+msgid "How many mirrors to test at the same time (1-100, default: 5)"
+msgstr "Hvor mange spejle der testes samtidig (1-100, standard: 5)"
+
+msgid "Output"
+msgstr "Output"
+
+msgid "Save the mirrorlist to a file instead of printing it"
+msgstr "Gem spejllisten i en fil i stedet for at udskrive den"
+
+msgid "Show the details of each mirror instead of a mirrorlist"
+msgstr "Vis detaljerne for hvert spejl i stedet for en spejlliste"
+
+msgid "Print only the mirrorlist and errors"
+msgstr "Udskriv kun spejllisten og fejl"
+
+msgid "Report each step on standard error"
+msgstr "Rapportér hvert trin på standardfejl"
+
+msgid "Network and cache"
+msgstr "Netværk og cache"
+
+msgid "How long to wait for a connection, in seconds (1-300, default: 5)"
+msgstr "Hvor længe der ventes på en forbindelse, i sekunder (1-300, standard: 5)"
+
+msgid "How long to wait for a download, in seconds (1-600, default: 5)"
+msgstr "Hvor længe der ventes på en download, i sekunder (1-600, standard: 5)"
+
+msgid "The HTTPS address of the mirror status (default: {url})"
+msgstr "HTTPS-adressen på spejlstatus (standard: {url})"
+
+msgid "How long the cached mirror status is valid, in seconds (60-86400, default: 300)"
+msgstr "Hvor længe spejlstatus i cachen er gyldig, i sekunder (60-86400, standard: 300)"
+
+msgid "Show what is in the cache and exit"
+msgstr "Vis indholdet af cachen, og afslut"
+
+msgid "Delete the cache and exit"
+msgstr "Slet cachen, og afslut"
+
+msgid "Options"
+msgstr "Tilvalg"
+
+msgid "Read the options from this file instead of the usual ones"
+msgstr "Læs valgmulighederne fra denne fil i stedet for den sædvanlige"
+
+msgid "Read no configuration file"
+msgstr "Læs ingen konfigurationsfil"
+
+msgid "Print this help"
+msgstr "Udskriv denne hjælp"
+
+msgid "Print the version"
+msgstr "Udskriv versionen"
+
+msgid "--help, --version, --config, --no-config, --cache-info and --clear-cache work only on the command line"
+msgstr "--help, --version, --config, --no-config, --cache-info og --clear-cache virker kun på kommandolinjen"
+
+msgid "A quote does not end"
+msgstr "Et citationstegn bliver ikke lukket"
+
+msgid "Line {line}: {error}"
+msgstr "Linje {line}: {error}"
+
+msgid "The configuration file {path} cannot be used: {error}"
+msgstr "Konfigurationsfilen {path} kan ikke bruges: {error}"
+
+msgid "Network error: {error}"
+msgstr "Netværksfejl: {error}"
+
+msgid "File error: {error}"
+msgstr "Filfejl: {error}"
+
+msgid "Invalid regular expression '{pattern}': {error}"
+msgstr "Ugyldigt regulært udtryk »{pattern}«: {error}"
+
+msgid "The clock of the computer is wrong: {error}"
+msgstr "Computerens ur går forkert: {error}"
+
+msgid "Invalid JSON: {error}"
+msgstr "Ugyldig JSON: {error}"
+
+msgid "It is a symbolic link in a directory where everybody can write"
+msgstr "Det er et symbolsk link i en mappe, hvor alle kan skrive"
+
+msgid "The address of the mirror status must start with https://"
+msgstr "Adressen på spejlstatus skal begynde med https://"
+
+msgid "{option} must be between {min} and {max}"
+msgstr "{option} skal være mellem {min} og {max}"
+
+msgid "'{value}' is not possible for {option}, only: {values}"
+msgstr "»{value}« er ikke muligt for {option}, kun: {values}"
+
+msgid "--save needs the name of a file"
+msgstr "--save skal bruge navnet på en fil"
+
+msgid "The directory {path} does not exist"
+msgstr "Mappen {path} findes ikke"
+
+msgid "The file {path} is read-only"
+msgstr "Filen {path} er skrivebeskyttet"
+
+msgid "There is no mirror in '{country}', --list-countries shows all countries"
+msgstr "Der er intet spejl i '{country}', --list-countries viser alle lande"
+
+msgid "{error}. The mirror status from {hours} h ago is used instead."
+msgstr "{error}. I stedet bruges spejlstatus fra {hours} timer siden."
+
+msgid "Warning"
+msgstr "Advarsel"
+
+msgid "The answer of the server has no mirrors"
+msgstr "Serverens svar indeholder ingen spejle"
+
+msgid "The answer of the server is too large"
+msgstr "Serverens svar er for stort"
+
+msgid "Testing mirrors..."
+msgstr "Tester spejle …"
+
+msgid "None of the {count} mirrors could be tested"
+msgstr "Ingen af de {count} spejle kunne testes"
+
+msgid "The previous list is in {path}"
+msgstr "Den forrige liste er i {path}"
+
+msgid "Unknown"
+msgstr "Ukendt"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "No"
+msgstr "Nej"
+
+msgid "Protocol"
+msgstr "Protokol"
+
+msgid "Country"
+msgstr "Land"
+
+msgid "{hours} h ago"
+msgstr "for {hours} t siden"
+
+msgid "Last sync"
+msgstr "Seneste synkronisering"
+
+msgid "Completion"
+msgstr "Fuldstændighed"
+
+msgid "Delay"
+msgstr "Forsinkelse"
+
+msgid "Score"
+msgstr "Vurdering"
+
+msgid "Active"
+msgstr "Aktiv"
+
+msgid "ISO images"
+msgstr "ISO-aftryk"
+
+msgid "Average response time"
+msgstr "Gennemsnitlig svartid"
+
+msgid "Variation of the response time"
+msgstr "Variation i svartiden"
+
+msgid "Details"
+msgstr "Detaljer"
+
+msgid "Mirrors"
+msgstr "Spejle"
+
+msgid "Cache deleted"
+msgstr "Cachen er slettet"
+
+msgid "Size"
+msgstr "Størrelse"
+
+msgid "Age"
+msgstr "Alder"
+
+msgid "Version"
+msgstr "Version"
+
+msgid "No cache found"
+msgstr "Ingen cache fundet"
+
+msgid "The server did not answer in time, --connection-timeout and --download-timeout give it more"
+msgstr "Serveren svarede ikke i tide, --connection-timeout og --download-timeout giver den mere tid"
+
+msgid "Error"
+msgstr "Fejl"
+
+msgid "No mirror matches the options, {path} is unchanged"
+msgstr "Intet spejl passer til tilvalgene, {path} er uændret"
+
+msgid "Saved {count} of {matching} matching mirrors to {path}"
+msgstr "Gemte {count} af {matching} passende spejle i {path}"
+
+msgid "No mirror matches the options"
+msgstr "Intet spejl passer til tilvalgene"

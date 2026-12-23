@@ -1,0 +1,303 @@
+# SPDX-FileCopyrightText: 2026 Marc Jose <marc@hahn-jose.de>
+# SPDX-License-Identifier: MIT
+#
+# Translated by machine. No speaker of the language has reviewed the texts yet: corrections
+# are welcome, see "Translations" in CONTRIBUTING.md.
+msgid ""
+msgstr ""
+"Project-Id-Version: minamo\n"
+"PO-Revision-Date: 2026-12-22 00:00+0100\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Italian\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Neither XDG_CACHE_HOME nor HOME is set, so there is no place for the cache"
+msgstr "Né XDG_CACHE_HOME né HOME sono impostate, quindi non c’è un posto per la cache"
+
+msgid "Cannot create the directory {path}: {error}"
+msgstr "Impossibile creare la cartella {path}: {error}"
+
+msgid "Cannot read {path}: {error}"
+msgstr "Impossibile leggere {path}: {error}"
+
+msgid "The cache {path} is damaged; minamo --clear-cache deletes it: {error}"
+msgstr "La cache {path} è danneggiata; minamo --clear-cache la elimina: {error}"
+
+msgid "Cannot write {path}: {error}"
+msgstr "Impossibile scrivere {path}: {error}"
+
+msgid "Cannot delete {path}: {error}"
+msgstr "Impossibile eliminare {path}: {error}"
+
+msgid "Usage"
+msgstr "Uso"
+
+msgid "Examples"
+msgstr "Esempi"
+
+msgid "The ten fastest HTTPS mirrors in Germany that synchronized in the last 12 hours"
+msgstr "I dieci mirror HTTPS più veloci in Germania sincronizzati nelle ultime 12 ore"
+
+msgid "Save a mirrorlist for pacman"
+msgstr "Salvare una mirrorlist per pacman"
+
+msgid "Show the countries and how many mirrors each has"
+msgstr "Mostra i paesi e quanti mirror ha ciascuno"
+
+msgid "Retrieve and filter a list of the latest Arch Linux mirrors"
+msgstr "Recupera e filtra un elenco dei mirror aggiornati di Arch Linux"
+
+msgid "Filter"
+msgstr "Filtri"
+
+msgid "Only mirrors in this country, by name or code; can be repeated"
+msgstr "Solo mirror in questo paese, per nome o codice; ripetibile"
+
+msgid "Only these protocols: http, https, ftp or rsync; can be repeated (default: all but rsync, which pacman cannot use)"
+msgstr "Solo questi protocolli: http, https, ftp o rsync; ripetibile (predefinito: tutti tranne rsync, che pacman non può usare)"
+
+msgid "Only mirrors whose last sync is at most this many hours ago (0-8760, default: 24)"
+msgstr "Solo mirror la cui ultima sincronizzazione risale al massimo a questo numero di ore fa (0-8760, predefinito: 24)"
+
+msgid "Only mirrors that are at most this many hours behind (0-720)"
+msgstr "Solo mirror in ritardo al massimo di questo numero di ore (0-720)"
+
+msgid "How complete a mirror must be at least, in percent (0-100, default: 100)"
+msgstr "Quanto deve essere completo almeno un mirror, in percentuale (0-100, predefinito: 100)"
+
+msgid "Only mirrors whose address matches this regular expression"
+msgstr "Solo mirror il cui indirizzo corrisponde a questa espressione regolare"
+
+msgid "No mirrors whose address matches this regular expression"
+msgstr "Nessun mirror il cui indirizzo corrisponde a questa espressione regolare"
+
+msgid "Only mirrors with {version}"
+msgstr "Solo mirror con {version}"
+
+msgid "Only mirrors with ISO images"
+msgstr "Solo mirror con immagini ISO"
+
+msgid "Order and number"
+msgstr "Ordine e numero"
+
+msgid "Sort by age, rate (tested download speed), score, country, delay, duration (response time) or duration-std (its variation) (default: score)"
+msgstr "Ordina per age (ultima sincronizzazione), rate (velocità misurata), score (punteggio), country (paese), delay (ritardo), duration (tempo di risposta) o duration-std (la sua variazione) (predefinito: score)"
+
+msgid "Return at most this many mirrors (1-1000)"
+msgstr "Restituisci al massimo questo numero di mirror (1-1000)"
+
+msgid "Test the mirrors and keep only this many of the fastest (1-1000)"
+msgstr "Prova i mirror e tieni solo questo numero dei più veloci (1-1000)"
+
+msgid "Keep only this many mirrors with the most recent sync (1-1000)"
+msgstr "Tieni solo questo numero di mirror con la sincronizzazione più recente (1-1000)"
+
+msgid "Keep only this many mirrors with the best score (1-1000)"
+msgstr "Tieni solo questo numero di mirror con il punteggio migliore (1-1000)"
+
+msgid "How many mirrors to test at the same time (1-100, default: 5)"
+msgstr "Quanti mirror provare contemporaneamente (1-100, predefinito: 5)"
+
+msgid "Output"
+msgstr "Output"
+
+msgid "Save the mirrorlist to a file instead of printing it"
+msgstr "Salva la mirrorlist in un file invece di mostrarla"
+
+msgid "Show the details of each mirror instead of a mirrorlist"
+msgstr "Mostra i dettagli di ogni mirror invece di una mirrorlist"
+
+msgid "Print only the mirrorlist and errors"
+msgstr "Mostra solo la mirrorlist e gli errori"
+
+msgid "Report each step on standard error"
+msgstr "Segnala ogni passo sullo standard error"
+
+msgid "Network and cache"
+msgstr "Rete e cache"
+
+msgid "How long to wait for a connection, in seconds (1-300, default: 5)"
+msgstr "Quanto attendere una connessione, in secondi (1-300, predefinito: 5)"
+
+msgid "How long to wait for a download, in seconds (1-600, default: 5)"
+msgstr "Quanto attendere un download, in secondi (1-600, predefinito: 5)"
+
+msgid "The HTTPS address of the mirror status (default: {url})"
+msgstr "L’indirizzo HTTPS dello stato dei mirror (predefinito: {url})"
+
+msgid "How long the cached mirror status is valid, in seconds (60-86400, default: 300)"
+msgstr "Per quanto è valido lo stato dei mirror nella cache, in secondi (60-86400, predefinito: 300)"
+
+msgid "Show what is in the cache and exit"
+msgstr "Mostra il contenuto della cache ed esci"
+
+msgid "Delete the cache and exit"
+msgstr "Elimina la cache ed esci"
+
+msgid "Options"
+msgstr "Opzioni"
+
+msgid "Read the options from this file instead of the usual ones"
+msgstr "Legge le opzioni da questo file invece che da quello abituale"
+
+msgid "Read no configuration file"
+msgstr "Non leggere alcun file di configurazione"
+
+msgid "Print this help"
+msgstr "Mostra questo aiuto"
+
+msgid "Print the version"
+msgstr "Mostra la versione"
+
+msgid "--help, --version, --config, --no-config, --cache-info and --clear-cache work only on the command line"
+msgstr "--help, --version, --config, --no-config, --cache-info e --clear-cache funzionano solo sulla riga di comando"
+
+msgid "A quote does not end"
+msgstr "Una virgoletta non è chiusa"
+
+msgid "Line {line}: {error}"
+msgstr "Riga {line}: {error}"
+
+msgid "The configuration file {path} cannot be used: {error}"
+msgstr "Il file di configurazione {path} non è utilizzabile: {error}"
+
+msgid "Network error: {error}"
+msgstr "Errore di rete: {error}"
+
+msgid "File error: {error}"
+msgstr "Errore di file: {error}"
+
+msgid "Invalid regular expression '{pattern}': {error}"
+msgstr "Espressione regolare «{pattern}» non valida: {error}"
+
+msgid "The clock of the computer is wrong: {error}"
+msgstr "L’orologio del computer è sbagliato: {error}"
+
+msgid "Invalid JSON: {error}"
+msgstr "JSON non valido: {error}"
+
+msgid "It is a symbolic link in a directory where everybody can write"
+msgstr "È un collegamento simbolico in una directory in cui tutti possono scrivere"
+
+msgid "The address of the mirror status must start with https://"
+msgstr "L’indirizzo dello stato dei mirror deve iniziare con https://"
+
+msgid "{option} must be between {min} and {max}"
+msgstr "{option} deve essere compreso tra {min} e {max}"
+
+msgid "'{value}' is not possible for {option}, only: {values}"
+msgstr "«{value}» non è possibile per {option}, solo: {values}"
+
+msgid "--save needs the name of a file"
+msgstr "--save richiede il nome di un file"
+
+msgid "The directory {path} does not exist"
+msgstr "La cartella {path} non esiste"
+
+msgid "The file {path} is read-only"
+msgstr "Il file {path} è in sola lettura"
+
+msgid "There is no mirror in '{country}', --list-countries shows all countries"
+msgstr "Non c’è alcun mirror in «{country}», --list-countries mostra tutti i paesi"
+
+msgid "{error}. The mirror status from {hours} h ago is used instead."
+msgstr "{error}. Al suo posto si usa lo stato dei mirror di {hours} h fa."
+
+msgid "Warning"
+msgstr "Avviso"
+
+msgid "The answer of the server has no mirrors"
+msgstr "La risposta del server non contiene mirror"
+
+msgid "The answer of the server is too large"
+msgstr "La risposta del server è troppo grande"
+
+msgid "Testing mirrors..."
+msgstr "Prova dei mirror…"
+
+msgid "None of the {count} mirrors could be tested"
+msgstr "Non è stato possibile provare nessuno dei {count} mirror"
+
+msgid "The previous list is in {path}"
+msgstr "La lista precedente è in {path}"
+
+msgid "Unknown"
+msgstr "Sconosciuto"
+
+msgid "Yes"
+msgstr "Sì"
+
+msgid "No"
+msgstr "No"
+
+msgid "Protocol"
+msgstr "Protocollo"
+
+msgid "Country"
+msgstr "Paese"
+
+msgid "{hours} h ago"
+msgstr "{hours} h fa"
+
+msgid "Last sync"
+msgstr "Ultima sincronizzazione"
+
+msgid "Completion"
+msgstr "Completezza"
+
+msgid "Delay"
+msgstr "Ritardo"
+
+msgid "Score"
+msgstr "Punteggio"
+
+msgid "Active"
+msgstr "Attivo"
+
+msgid "ISO images"
+msgstr "Immagini ISO"
+
+msgid "Average response time"
+msgstr "Tempo medio di risposta"
+
+msgid "Variation of the response time"
+msgstr "Variazione del tempo di risposta"
+
+msgid "Details"
+msgstr "Dettagli"
+
+msgid "Mirrors"
+msgstr "Mirror"
+
+msgid "Cache deleted"
+msgstr "Cache eliminata"
+
+msgid "Size"
+msgstr "Dimensione"
+
+msgid "Age"
+msgstr "Età"
+
+msgid "Version"
+msgstr "Versione"
+
+msgid "No cache found"
+msgstr "Nessuna cache trovata"
+
+msgid "The server did not answer in time, --connection-timeout and --download-timeout give it more"
+msgstr "Il server non ha risposto in tempo, --connection-timeout e --download-timeout gliene danno di più"
+
+msgid "Error"
+msgstr "Errore"
+
+msgid "No mirror matches the options, {path} is unchanged"
+msgstr "Nessun mirror corrisponde alle opzioni, {path} resta invariato"
+
+msgid "Saved {count} of {matching} matching mirrors to {path}"
+msgstr "Salvati {count} mirror su {matching} corrispondenti in {path}"
+
+msgid "No mirror matches the options"
+msgstr "Nessun mirror corrisponde alle opzioni"

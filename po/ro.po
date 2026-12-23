@@ -1,0 +1,303 @@
+# SPDX-FileCopyrightText: 2026 Marc Jose <marc@hahn-jose.de>
+# SPDX-License-Identifier: MIT
+#
+# Translated by machine. No speaker of the language has reviewed the texts yet: corrections
+# are welcome, see "Translations" in CONTRIBUTING.md.
+msgid ""
+msgstr ""
+"Project-Id-Version: minamo\n"
+"PO-Revision-Date: 2026-12-22 00:00+0100\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Romanian\n"
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Neither XDG_CACHE_HOME nor HOME is set, so there is no place for the cache"
+msgstr "Nici XDG_CACHE_HOME, nici HOME nu sunt setate, deci nu există loc pentru cache"
+
+msgid "Cannot create the directory {path}: {error}"
+msgstr "Directorul {path} nu poate fi creat: {error}"
+
+msgid "Cannot read {path}: {error}"
+msgstr "{path} nu poate fi citit: {error}"
+
+msgid "The cache {path} is damaged; minamo --clear-cache deletes it: {error}"
+msgstr "Cache-ul {path} este deteriorat; minamo --clear-cache îl șterge: {error}"
+
+msgid "Cannot write {path}: {error}"
+msgstr "{path} nu poate fi scris: {error}"
+
+msgid "Cannot delete {path}: {error}"
+msgstr "{path} nu poate fi șters: {error}"
+
+msgid "Usage"
+msgstr "Utilizare"
+
+msgid "Examples"
+msgstr "Exemple"
+
+msgid "The ten fastest HTTPS mirrors in Germany that synchronized in the last 12 hours"
+msgstr "Cele mai rapide zece oglinzi HTTPS din Germania sincronizate în ultimele 12 ore"
+
+msgid "Save a mirrorlist for pacman"
+msgstr "Salvează o listă de oglinzi pentru pacman"
+
+msgid "Show the countries and how many mirrors each has"
+msgstr "Afișează țările și câte oglinzi are fiecare"
+
+msgid "Retrieve and filter a list of the latest Arch Linux mirrors"
+msgstr "Obține și filtrează o listă a oglinzilor actualizate Arch Linux"
+
+msgid "Filter"
+msgstr "Filtre"
+
+msgid "Only mirrors in this country, by name or code; can be repeated"
+msgstr "Doar oglinzi din această țară, după nume sau cod; se poate repeta"
+
+msgid "Only these protocols: http, https, ftp or rsync; can be repeated (default: all but rsync, which pacman cannot use)"
+msgstr "Doar aceste protocoale: http, https, ftp sau rsync; se poate repeta (implicit: toate în afară de rsync, pe care pacman nu îl poate folosi)"
+
+msgid "Only mirrors whose last sync is at most this many hours ago (0-8760, default: 24)"
+msgstr "Doar oglinzi a căror ultimă sincronizare a fost cu cel mult atâtea ore în urmă (0-8760, implicit: 24)"
+
+msgid "Only mirrors that are at most this many hours behind (0-720)"
+msgstr "Doar oglinzi rămase în urmă cu cel mult atâtea ore (0-720)"
+
+msgid "How complete a mirror must be at least, in percent (0-100, default: 100)"
+msgstr "Cât de completă trebuie să fie cel puțin o oglindă, în procente (0-100, implicit: 100)"
+
+msgid "Only mirrors whose address matches this regular expression"
+msgstr "Doar oglinzi a căror adresă se potrivește cu această expresie regulată"
+
+msgid "No mirrors whose address matches this regular expression"
+msgstr "Nicio oglindă a cărei adresă se potrivește cu această expresie regulată"
+
+msgid "Only mirrors with {version}"
+msgstr "Doar oglinzi cu {version}"
+
+msgid "Only mirrors with ISO images"
+msgstr "Doar oglinzi cu imagini ISO"
+
+msgid "Order and number"
+msgstr "Ordine și număr"
+
+msgid "Sort by age, rate (tested download speed), score, country, delay, duration (response time) or duration-std (its variation) (default: score)"
+msgstr "Sortează după age (ultima sincronizare), rate (viteza măsurată), score (scor), country (țară), delay (întârziere), duration (timp de răspuns) sau duration-std (variația acestuia) (implicit: score)"
+
+msgid "Return at most this many mirrors (1-1000)"
+msgstr "Returnează cel mult atâtea oglinzi (1-1000)"
+
+msgid "Test the mirrors and keep only this many of the fastest (1-1000)"
+msgstr "Testează oglinzile și păstrează doar atâtea dintre cele mai rapide (1-1000)"
+
+msgid "Keep only this many mirrors with the most recent sync (1-1000)"
+msgstr "Păstrează doar atâtea oglinzi cu cea mai recentă sincronizare (1-1000)"
+
+msgid "Keep only this many mirrors with the best score (1-1000)"
+msgstr "Păstrează doar atâtea oglinzi cu cel mai bun scor (1-1000)"
+
+msgid "How many mirrors to test at the same time (1-100, default: 5)"
+msgstr "Câte oglinzi să fie testate simultan (1-100, implicit: 5)"
+
+msgid "Output"
+msgstr "Ieșire"
+
+msgid "Save the mirrorlist to a file instead of printing it"
+msgstr "Salvează lista de oglinzi într-un fișier în loc să o afișeze"
+
+msgid "Show the details of each mirror instead of a mirrorlist"
+msgstr "Afișează detaliile fiecărei oglinzi în locul unei liste"
+
+msgid "Print only the mirrorlist and errors"
+msgstr "Afișează doar lista de oglinzi și erorile"
+
+msgid "Report each step on standard error"
+msgstr "Raportează fiecare pas la ieșirea de erori"
+
+msgid "Network and cache"
+msgstr "Rețea și cache"
+
+msgid "How long to wait for a connection, in seconds (1-300, default: 5)"
+msgstr "Cât să se aștepte o conexiune, în secunde (1-300, implicit: 5)"
+
+msgid "How long to wait for a download, in seconds (1-600, default: 5)"
+msgstr "Cât să se aștepte o descărcare, în secunde (1-600, implicit: 5)"
+
+msgid "The HTTPS address of the mirror status (default: {url})"
+msgstr "Adresa HTTPS a stării oglinzilor (implicit: {url})"
+
+msgid "How long the cached mirror status is valid, in seconds (60-86400, default: 300)"
+msgstr "Cât timp este valabilă starea oglinzilor din cache, în secunde (60-86400, implicit: 300)"
+
+msgid "Show what is in the cache and exit"
+msgstr "Afișează conținutul cache-ului și ieși"
+
+msgid "Delete the cache and exit"
+msgstr "Șterge cache-ul și ieși"
+
+msgid "Options"
+msgstr "Opțiuni"
+
+msgid "Read the options from this file instead of the usual ones"
+msgstr "Citește opțiunile din acest fișier în locul celui obișnuit"
+
+msgid "Read no configuration file"
+msgstr "Nu citi niciun fișier de configurare"
+
+msgid "Print this help"
+msgstr "Afișează acest ajutor"
+
+msgid "Print the version"
+msgstr "Afișează versiunea"
+
+msgid "--help, --version, --config, --no-config, --cache-info and --clear-cache work only on the command line"
+msgstr "--help, --version, --config, --no-config, --cache-info și --clear-cache funcționează doar în linia de comandă"
+
+msgid "A quote does not end"
+msgstr "Ghilimelele nu sunt închise"
+
+msgid "Line {line}: {error}"
+msgstr "Linia {line}: {error}"
+
+msgid "The configuration file {path} cannot be used: {error}"
+msgstr "Fișierul de configurare {path} nu poate fi folosit: {error}"
+
+msgid "Network error: {error}"
+msgstr "Eroare de rețea: {error}"
+
+msgid "File error: {error}"
+msgstr "Eroare de fișier: {error}"
+
+msgid "Invalid regular expression '{pattern}': {error}"
+msgstr "Expresie regulată nevalidă „{pattern}”: {error}"
+
+msgid "The clock of the computer is wrong: {error}"
+msgstr "Ceasul calculatorului este greșit: {error}"
+
+msgid "Invalid JSON: {error}"
+msgstr "JSON nevalid: {error}"
+
+msgid "It is a symbolic link in a directory where everybody can write"
+msgstr "Este o legătură simbolică într-un director în care poate scrie oricine"
+
+msgid "The address of the mirror status must start with https://"
+msgstr "Adresa stării oglinzilor trebuie să înceapă cu https://"
+
+msgid "{option} must be between {min} and {max}"
+msgstr "{option} trebuie să fie între {min} și {max}"
+
+msgid "'{value}' is not possible for {option}, only: {values}"
+msgstr "„{value}” nu este posibil pentru {option}, doar: {values}"
+
+msgid "--save needs the name of a file"
+msgstr "--save are nevoie de numele unui fișier"
+
+msgid "The directory {path} does not exist"
+msgstr "Directorul {path} nu există"
+
+msgid "The file {path} is read-only"
+msgstr "Fișierul {path} este doar în citire"
+
+msgid "There is no mirror in '{country}', --list-countries shows all countries"
+msgstr "Nu există nicio oglindă în „{country}”, --list-countries arată toate țările"
+
+msgid "{error}. The mirror status from {hours} h ago is used instead."
+msgstr "{error}. În schimb se folosește starea oglinzilor de acum {hours} h."
+
+msgid "Warning"
+msgstr "Avertisment"
+
+msgid "The answer of the server has no mirrors"
+msgstr "Răspunsul serverului nu conține oglinzi"
+
+msgid "The answer of the server is too large"
+msgstr "Răspunsul serverului este prea mare"
+
+msgid "Testing mirrors..."
+msgstr "Se testează oglinzile…"
+
+msgid "None of the {count} mirrors could be tested"
+msgstr "Niciuna dintre cele {count} oglinzi nu a putut fi testată"
+
+msgid "The previous list is in {path}"
+msgstr "Lista anterioară este în {path}"
+
+msgid "Unknown"
+msgstr "Necunoscut"
+
+msgid "Yes"
+msgstr "Da"
+
+msgid "No"
+msgstr "Nu"
+
+msgid "Protocol"
+msgstr "Protocol"
+
+msgid "Country"
+msgstr "Țară"
+
+msgid "{hours} h ago"
+msgstr "acum {hours} h"
+
+msgid "Last sync"
+msgstr "Ultima sincronizare"
+
+msgid "Completion"
+msgstr "Completitudine"
+
+msgid "Delay"
+msgstr "Întârziere"
+
+msgid "Score"
+msgstr "Scor"
+
+msgid "Active"
+msgstr "Activă"
+
+msgid "ISO images"
+msgstr "Imagini ISO"
+
+msgid "Average response time"
+msgstr "Timp mediu de răspuns"
+
+msgid "Variation of the response time"
+msgstr "Variația timpului de răspuns"
+
+msgid "Details"
+msgstr "Detalii"
+
+msgid "Mirrors"
+msgstr "Oglinzi"
+
+msgid "Cache deleted"
+msgstr "Cache-ul a fost șters"
+
+msgid "Size"
+msgstr "Dimensiune"
+
+msgid "Age"
+msgstr "Vechime"
+
+msgid "Version"
+msgstr "Versiune"
+
+msgid "No cache found"
+msgstr "Nu s-a găsit niciun cache"
+
+msgid "The server did not answer in time, --connection-timeout and --download-timeout give it more"
+msgstr "Serverul nu a răspuns la timp, --connection-timeout și --download-timeout îi dau mai mult timp"
+
+msgid "Error"
+msgstr "Eroare"
+
+msgid "No mirror matches the options, {path} is unchanged"
+msgstr "Nicio oglindă nu corespunde opțiunilor, {path} rămâne neschimbat"
+
+msgid "Saved {count} of {matching} matching mirrors to {path}"
+msgstr "S-au salvat {count} din {matching} oglinzi potrivite în {path}"
+
+msgid "No mirror matches the options"
+msgstr "Nicio oglindă nu corespunde opțiunilor"

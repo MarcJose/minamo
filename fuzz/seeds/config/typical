@@ -1,0 +1,6 @@
+# The nearest mirrors
+--country "Germany,France"
+--protocol https --age 12
+
+--sort delay
+--number 10
