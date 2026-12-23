@@ -80,7 +80,7 @@ tools/aur.py 1.2.0
 ```
 
 This sets the version and the checksums, from the `SHA256SUMS` and `SHA512SUMS` of the release, once
-`cosign` has checked their signatures, and writes every `.SRCINFO` with `makepkg`. Before the first release, the checksums are only zeros.
+`cosign` has checked their signatures, and writes every `.SRCINFO` with `makepkg`.
 Pre-releases stay out, as pacman would order them after the release. The CI builds both packages with
 `tests/aur.sh`, installs them and starts the program.
 
