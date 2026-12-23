@@ -7,7 +7,7 @@ use crate::i18n::tr;
 use std::env;
 use std::fs;
 use std::io::{Error, ErrorKind, Result, Write as _};
-use std::os::unix::fs::MetadataExt;
+use std::os::unix::fs::{MetadataExt, OpenOptionsExt, PermissionsExt};
 use std::path::{Path, PathBuf};
 use std::time::{SystemTime, UNIX_EPOCH};
 
@@ -100,6 +100,19 @@ pub fn check_writable_beside(target: &Path) -> Result<()> {
 ///
 /// If the file cannot be written. The old one then stays as it is.
 pub fn replace_file(path: &Path, content: &str) -> Result<()> {
+    replace(path, content, false)
+}
+
+/// Like [`replace_file`], but only the owner can read the new file, whatever held for the old one.
+///
+/// # Errors
+///
+/// If the file cannot be written. The old one then stays as it is.
+pub fn replace_private_file(path: &Path, content: &str) -> Result<()> {
+    replace(path, content, true)
+}
+
+fn replace(path: &Path, content: &str, private: bool) -> Result<()> {
     let target = target_of(path)?;
     let old = fs::metadata(&target).ok();
     // Such as /dev/stdout
@@ -109,11 +122,26 @@ pub fn replace_file(path: &Path, content: &str) -> Result<()> {
 
     let new = name_beside(&target);
     let write = || {
-        let mut file = fs::File::create_new(&new)?;
+        // Nobody else reads it before it has the permissions of the old one
+        let mode = if private || old.is_some() {
+            0o600
+        } else {
+            0o666
+        };
+        let mut file = fs::OpenOptions::new()
+            .write(true)
+            .create_new(true)
+            .mode(mode)
+            .open(&new)?;
         file.write_all(content.as_bytes())?;
         if let Some(old) = &old {
             let _ = std::os::unix::fs::fchown(&file, Some(old.uid()), Some(old.gid()));
-            file.set_permissions(old.permissions())?;
+            let permissions = if private {
+                fs::Permissions::from_mode(0o600)
+            } else {
+                old.permissions()
+            };
+            file.set_permissions(permissions)?;
         }
         file.sync_all()?;
         fs::rename(&new, &target)

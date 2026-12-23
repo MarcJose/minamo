@@ -29,6 +29,7 @@ use minamo::{
     cache::{PersistentCache, clear_cache, get_cache_stats, load_cache, save_cache},
     check_countries,
     cli::{build_cli, parse_args},
+    error::without_secrets,
     files::{replace_file, target_of},
     filter_mirrors,
     i18n::{self, tr, tr_with},
@@ -159,7 +160,10 @@ async fn ask_server(
     cached: Option<PersistentCache>,
     current_time: u64,
 ) -> Result<PersistentCache> {
-    info!("Fetching mirror data from: {}", config.url);
+    info!(
+        "Fetching mirror data from: {}",
+        without_secrets(&config.url)
+    );
     let mut request_builder = client.get(&config.url);
     // Without one that a damaged cache cannot give, the server sends everything again
     let etag = cached.as_ref().and_then(|cache| cache.etag.as_ref());
@@ -698,7 +702,13 @@ async fn run() -> Result<()> {
     config.validate()?;
 
     info!("Starting minamo with configuration");
-    debug!("Configuration: {:#?}", config);
+    debug!(
+        "Configuration: {:#?}",
+        Config {
+            url: without_secrets(&config.url),
+            ..config.clone()
+        }
+    );
 
     // Before the mirrors are tested, which can take a while
     if let Some(save_path) = &config.save_path {

@@ -3,6 +3,7 @@
 
 //! The errors of minamo.
 
+use crate::DEFAULT_URL;
 use crate::i18n::tr_with;
 use thiserror::Error;
 
@@ -11,7 +12,7 @@ use thiserror::Error;
 pub enum MinamoError {
     /// A request failed.
     #[error("{}", tr_with("Network error: {error}", &[("error", &.0)]))]
-    Network(#[from] reqwest::Error),
+    Network(#[source] reqwest::Error),
 
     /// The network is at fault, but not a single request.
     #[error("{}", tr_with("Network error: {error}", &[("error", &.0)]))]
@@ -46,6 +47,42 @@ pub enum MinamoError {
     /// Something is no valid JSON.
     #[error("{}", tr_with("Invalid JSON: {error}", &[("error", &.0)]))]
     Json(#[from] serde_json::Error),
+}
+
+/// Messages end up in logs and bug reports, so the address loses what can be secret.
+impl From<reqwest::Error> for MinamoError {
+    fn from(mut error: reqwest::Error) -> Self {
+        if let Some(url) = error.url_mut() {
+            hide_secrets(url);
+        }
+        Self::Network(error)
+    }
+}
+
+/// Leaves only the server of an address that is not the one of Arch Linux. Everything else, the
+/// path too, can be a password or a token.
+fn hide_secrets(url: &mut reqwest::Url) {
+    if url.as_str() == DEFAULT_URL {
+        return;
+    }
+    // These fail only for an address without a server, which has no user either
+    let _ = url.set_username("");
+    let _ = url.set_password(None);
+    url.set_path("...");
+    url.set_query(None);
+    url.set_fragment(None);
+}
+
+/// An address as messages may show it, such as `https://example.org/...`.
+#[must_use]
+pub fn without_secrets(url: &str) -> String {
+    reqwest::Url::parse(url).map_or_else(
+        |_| String::from("..."),
+        |mut url| {
+            hide_secrets(&mut url);
+            url.into()
+        },
+    )
 }
 
 impl MinamoError {

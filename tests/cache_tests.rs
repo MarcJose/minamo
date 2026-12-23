@@ -2,8 +2,10 @@
 // SPDX-License-Identifier: MIT
 
 use minamo::Mirror;
-use minamo::cache::{CacheStats, PersistentCache};
+use minamo::cache::{CacheStats, PersistentCache, save_cache};
 use std::env;
+use std::fs;
+use std::os::unix::fs::PermissionsExt;
 use std::time::{SystemTime, UNIX_EPOCH};
 use tempfile::TempDir;
 
@@ -27,6 +29,25 @@ fn create_test_mirror() -> Mirror {
         ipv6: true,
         details: "Test mirror".to_string(),
     }
+}
+
+#[test]
+fn only_the_owner_can_read_the_cache() {
+    let mode = |path: &std::path::Path| fs::metadata(path).unwrap().permissions().mode() & 0o777;
+    let home = TempDir::new().unwrap();
+    let directory = home.path().join("cache/minamo");
+    let file = directory.join("mirrors.json");
+    let cache = PersistentCache::new(URL.to_string(), Vec::new(), 1, None);
+    unsafe { env::set_var("XDG_CACHE_HOME", home.path().join("cache")) };
+
+    save_cache(&cache).unwrap();
+    assert_eq!((mode(&directory), mode(&file)), (0o700, 0o600));
+
+    // Also if everybody could read an older one
+    fs::set_permissions(&file, fs::Permissions::from_mode(0o644)).unwrap();
+    save_cache(&cache).unwrap();
+    assert_eq!(mode(&file), 0o600);
+    unsafe { env::remove_var("XDG_CACHE_HOME") };
 }
 
 #[test]

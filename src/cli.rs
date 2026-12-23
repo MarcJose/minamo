@@ -5,14 +5,11 @@
 
 use crate::config::{load_config_from_file, unusable};
 use crate::i18n::{tr, tr_with};
-use crate::{Config, Result};
+use crate::{Config, DEFAULT_URL, Result};
 use clap::builder::Styles;
 use clap::error::ErrorKind;
 use clap::{Arg, ArgAction, Command, value_parser};
 use std::path::PathBuf;
-
-/// The address of the mirror status without `--url`.
-const DEFAULT_URL: &str = "https://archlinux.org/api/v1/mirrors/status/";
 
 /// What `--sort` accepts.
 pub const SORT_METHODS: [&str; 7] = [
