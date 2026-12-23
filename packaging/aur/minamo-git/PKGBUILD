@@ -6,7 +6,7 @@
 # The newest state of main, built from source.
 
 pkgname=minamo-git
-pkgver=0.0.0.r0.g0000000
+pkgver=0.1.0.r0.gfb76aba
 pkgrel=1
 pkgdesc='Retrieve, filter and sort Arch Linux mirrors for pacman (newest state of main)'
 arch=('x86_64')
