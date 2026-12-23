@@ -69,17 +69,17 @@ test the mirrors from your computer.
 
 ## Install
 
-Both ways build minamo from source, with Rust 1.100 or newer.
-
 ### As a package
 
-This way, pacman knows the files and can remove them again. It builds the newest state of `main`:
+This way, pacman knows the files and can remove them again. `minamo-bin` installs the latest release:
 
 ```sh
 git clone https://github.com/MarcJose/minamo.git
-cd minamo/packaging/aur/minamo-git
+cd minamo/packaging/aur/minamo-bin
 makepkg --syncdeps --install
 ```
+
+`minamo-git` next to it builds the newest state of `main` instead, with Rust 1.100 or newer.
 
 The package has the program, the man page, the [shell completions](shell_completions/README.md) for
 Bash, Zsh and fish, the service and timer of systemd, which stay off until you turn them on, and
@@ -87,7 +87,7 @@ their configuration in `/etc/minamo/config`.
 
 ### Without a package
 
-This needs a C compiler as well:
+This builds minamo from source, and needs Rust 1.100 or newer and a C compiler:
 
 ```sh
 git clone https://github.com/MarcJose/minamo.git

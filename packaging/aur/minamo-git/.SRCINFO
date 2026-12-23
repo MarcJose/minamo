@@ -1,6 +1,6 @@
 pkgbase = minamo-git
 	pkgdesc = Retrieve, filter and sort Arch Linux mirrors for pacman (newest state of main)
-	pkgver = 0.0.0.r0.g0000000
+	pkgver = 0.1.0.r0.gfb76aba
 	pkgrel = 1
 	url = https://github.com/MarcJose/minamo
 	arch = x86_64
@@ -9,7 +9,7 @@ pkgbase = minamo-git
 	makedepends = cargo
 	depends = glibc
 	depends = libgcc
-	provides = minamo=0.0.0.r0.g0000000
+	provides = minamo=0.1.0.r0.gfb76aba
 	conflicts = minamo
 	options = !lto
 	options = !debug
