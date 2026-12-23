@@ -184,8 +184,11 @@ impl Mirror {
     }
 }
 
+/// The address of the mirror status without `--url`.
+pub const DEFAULT_URL: &str = "https://archlinux.org/api/v1/mirrors/status/";
+
 /// The options, from the command line, the configuration file or by default.
-#[derive(Debug)]
+#[derive(Debug, Clone)]
 #[allow(clippy::struct_excessive_bools)]
 pub struct Config {
     /// Connection timeout in seconds (1-300)
@@ -256,7 +259,7 @@ impl Default for Config {
             download_timeout: 5,
             list_countries: false,
             cache_timeout: 300,
-            url: "https://archlinux.org/api/v1/mirrors/status/".to_string(),
+            url: DEFAULT_URL.to_string(),
             save_path: None,
             sort: None,
             threads: None,

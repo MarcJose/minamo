@@ -83,6 +83,11 @@ error.
 minamo keeps the mirror status for five minutes. If the server does not answer afterwards, it warns
 and works with the older copy. `--age` still leaves out the mirrors that are too old.
 
+An address for `--url` can have a password or a token. The messages and the log therefore show only
+its server, the header of the mirrorlist leaves it out, and only you can read the cache. While minamo
+runs, other users can see its command line, so such an address belongs in a configuration file that
+only you can read.
+
 ## Language
 
 The help, the messages and the details of the mirrors appear in the language of your system, as far
@@ -121,8 +126,8 @@ last one counts, except for those that take several values.
 ## Updating the mirrorlist weekly
 
 minamo comes with a service and a timer that write `/etc/pacman.d/mirrorlist` once a week. The
-service takes its options from `/etc/minamo/config`: ten mirrors over HTTPS, until you change it. A
-package of Arch Linux brings that file. If you built minamo from source, put it there first:
+service takes its options from `/etc/minamo/config`: ten mirrors over HTTPS, until you change it. The
+package brings that file. If you installed minamo without a package, put it there first:
 
 ```sh
 sudo install -Dm644 /usr/local/share/doc/minamo/minamo.conf /etc/minamo/config

@@ -327,6 +327,27 @@ fn an_old_cache_helps_while_the_server_does_not_answer() {
 }
 
 #[test]
+fn what_an_address_can_hide_stays_out_of_the_messages() {
+    // In parts, as scanners for secrets take a whole one for real
+    let user = "user:secret";
+    let url = &format!("https://{user}@127.0.0.1:9/secret/?token=secret#secret");
+    let output = run_minamo_command(&["--verbose", "--url", url]).unwrap();
+    assert_eq!(output.status.code(), Some(1));
+    let messages = text(&output.stderr);
+    assert!(messages.contains("Configuration: Config"), "{messages}");
+    // The configuration, the request and the error
+    assert!(
+        messages.matches("https://127.0.0.1:9/...").count() >= 3,
+        "{messages}"
+    );
+    assert!(!messages.contains("secret"), "{messages}");
+    // The usual address has nothing to hide
+    let usual = Config::default().url;
+    assert_eq!(minamo::error::without_secrets(&usual), usual);
+    assert_eq!(minamo::error::without_secrets("secret"), "...");
+}
+
+#[test]
 fn an_unknown_country_is_an_error() {
     let home = home_with_three();
     for country in ["Germny", "France,Atlantis", "France, ,xx"] {

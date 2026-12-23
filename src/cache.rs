@@ -4,16 +4,17 @@
 //! The mirror status on disk, in `$XDG_CACHE_HOME/minamo/mirrors.json` or `~/.cache/minamo`.
 //!
 //! With the data come its address, its age and its `ETag`, so that the server need not send again
-//! what has not changed.
+//! what has not changed. The address can have a password or a token, so only the owner can read it.
 
 use crate::i18n::{tr, tr_with};
 use crate::{
     MinamoError, Mirror, Result,
-    files::{replace_file, user_directory},
+    files::{replace_private_file, user_directory},
     one_line, one_line_if_any,
 };
 use serde::{Deserialize, Serialize};
 use std::fs;
+use std::os::unix::fs::DirBuilderExt;
 use std::path::PathBuf;
 use tracing::{debug, info};
 
@@ -112,12 +113,16 @@ pub fn get_cache_dir() -> Result<PathBuf> {
         debug!("Using existing cache directory: {}", minamo_cache.display());
     } else {
         debug!("Creating cache directory: {}", minamo_cache.display());
-        fs::create_dir_all(&minamo_cache).map_err(|e| {
-            MinamoError::cache(tr_with(
-                "Cannot create the directory {path}: {error}",
-                &[("path", &minamo_cache.display()), ("error", &e)],
-            ))
-        })?;
+        fs::DirBuilder::new()
+            .recursive(true)
+            .mode(0o700)
+            .create(&minamo_cache)
+            .map_err(|e| {
+                MinamoError::cache(tr_with(
+                    "Cannot create the directory {path}: {error}",
+                    &[("path", &minamo_cache.display()), ("error", &e)],
+                ))
+            })?;
         info!("Created cache directory: {}", minamo_cache.display());
     }
 
@@ -187,7 +192,7 @@ pub fn save_cache(cache: &PersistentCache) -> Result<()> {
 
     let content = serde_json::to_string_pretty(cache)?;
 
-    replace_file(&cache_file, &content).map_err(|e| {
+    replace_private_file(&cache_file, &content).map_err(|e| {
         MinamoError::cache(tr_with(
             "Cannot write {path}: {error}",
             &[("path", &cache_file.display()), ("error", &e)],
