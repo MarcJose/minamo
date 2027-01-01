@@ -126,8 +126,8 @@ Crates (159):
   sync_wrapper 1.0.3: Apache-2.0
   synstructure 0.14.0: MIT
   terminal_size 0.4.4: MIT OR Apache-2.0
-  thiserror 2.0.21: MIT OR Apache-2.0
-  thiserror-impl 2.0.21: MIT OR Apache-2.0
+  thiserror 2.0.24: MIT OR Apache-2.0
+  thiserror-impl 2.0.24: MIT OR Apache-2.0
   thread_local 1.1.10: MIT OR Apache-2.0
   tinystr 0.8.5: Unicode-3.0
   tinyvec 1.13.3: Zlib OR Apache-2.0 OR MIT
